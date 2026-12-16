@@ -5,8 +5,8 @@ risk** in Footing's latest live flood forecast. This repo builds what the map re
 
 | What | Where | Updated |
 |---|---|---|
-| `footing_districts.json`: Districts above normal in Footing's latest run, each with its 6 most flagged places | published to GitHub Pages by the `footing feed` workflow, **never committed** (only the latest run is public) | once per Footing run (4 a day) |
-| `tiles/{z}/{x}/{y}.pbf`: District outlines, zoom 0–8, layer `districts`, property `uid` | branch `tiles`, published with the feed | only when Footing's divisions change |
+| `footing_districts.json`: Districts and Localities above normal in Footing's latest run, each with its class (flagged ÷ usual high: < 1.5×, 1.5–3×, ≥ 3×); Districts with their 6 most flagged places | published to GitHub Pages by the `footing feed` workflow, **never committed** (only the latest run is public) | once per Footing run (4 a day) |
+| `tiles/{z}/{x}/{y}.pbf`: outlines, layers `districts` (zoom 0–8) and `localities` (zoom 6–8), property `uid` | branch `tiles`, published with the feed | only when Footing's divisions change |
 | `build_feed.py` | main | — |
 
 **Read on the map as:** `https://floodlink.github.io/footing-feed/footing_districts.json` and
@@ -17,7 +17,8 @@ risk** in Footing's latest live flood forecast. This repo builds what the map re
 For every place, Footing counts the buildings the forecast water reaches (90 m cells, forecast tier *certain*) and compares
 that with what the same place reaches in ordinary weather (its high normal, the 95th percentile over 52 ordinary fortnights).
 A place is **above normal** when it exceeds that high normal by **at least 10 buildings and at least 5 %**. It is a yes/no,
-**not a severity or damage forecast**. The map therefore uses one colour, with no grades.
+**not a severity or damage forecast**. The map's three shades show how unusual it is (flagged ÷ usual high), not how bad:
+Footing tested whether a larger excess means more damage and it does not (Spearman ρ 0.13, 95 % CI −0.09 … 0.33).
 
 ## How it updates
 

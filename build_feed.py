@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
 """FloodLink map feed from the Footing API (owner 2026-12-15: a dedicated FloodLink repo reads Footing's output; the map shades
-the Districts holding places above normal). Fetches every Locality above normal at `certain` in Footing's latest run
-(GET /api/v1/flood/above-normal, paged), groups them by their District, writes footing_districts.json:
-  {"run": {...}, "generated": ISO time, "districts": {district_uid: {"name", "region", "iso3", "localities": n,
-   "places": [{name, flagged, normal_high}, … the 6 most flagged]}}}
-Only what the map's popup shows (owner 2026-12-16: the public file carries no more of Footing's output than the map does).
-The map joins it to the district tiles by uid (districts.pmtiles, property `uid`). No key in the browser: the key lives in
-the repo's secret FOOTING_API_KEY.
+the Districts holding places above normal; 2026-12-16: Localities from zoom 6, shaded by how unusual). Fetches every Locality
+above normal at `certain` in Footing's latest run (GET /api/v1/flood/above-normal, paged), writes footing_districts.json:
+  {"run", "generated", "definition", "classes": [1.5, 3], "attribution",
+   "districts": {district_uid: {"name", "region", "iso3", "localities": n, "c": highest class of its places,
+                                "places": [{name, flagged, normal_high, c}, … the 6 most flagged]}},
+   "places": {locality_uid: {"n": name, "d": district_uid, "f": flagged, "h": normal_high, "c": class}}}
+CLASS = how unusual, flagged ÷ high normal (N95): 1 below 1.5×, 2 from 1.5× to 3×, 3 from 3× (and a place that reaches no
+building in ordinary weather, N95 = 0). Descriptive only: the size of the excess does not rank damage (FLOOD_METHOD §27.15 F2,
+ρ 0.13, CI −0.09…0.33); the classes follow the live spread (2026121506: 63 % / 28 % / 8 % of places above normal).
+Only what the map's popups show (owner 2026-12-16: the public file carries no more of Footing's output than the map does).
+The map joins it to the tiles (place_tiles.py, layers districts + localities, property `uid`). No key in the browser: the key
+lives in the repo's secret FOOTING_API_KEY.
 Runs hourly in FloodLink's footing-feed repo (GitHub Actions), which publishes it to GitHub Pages and never commits it (only
 the latest run is public, no archive). --published URL: stop (exit code 3) when the feed already published there holds
 Footing's latest run.
@@ -15,6 +20,13 @@ Footing's latest run.
 import argparse, datetime as dt, json, os, sys, urllib.parse, urllib.request
 
 PAGE, MAX_PLACES = 1000, 6
+CLASSES = (1.5, 3.0)             # flagged ÷ N95 boundaries of classes 1 | 2 | 3
+
+
+def klass(flagged, n95):
+    if not n95: return 3
+    r = flagged / n95
+    return 1 if r < CLASSES[0] else 2 if r < CLASSES[1] else 3
 
 
 def fetch(base, key, offset, limit=PAGE):
@@ -25,21 +37,23 @@ def fetch(base, key, offset, limit=PAGE):
 
 
 def group(pages):
-    run, out = pages[0]["run"], {}
+    run, out, places = pages[0]["run"], {}, {}
     for p in (x for pg in pages for x in pg["places"]):
         d = p.get("district") or {"uid": p["uid"], "name": p["name"]}          # a District standing in as Locality
         t = p["tiers"]["certain"]
+        c = klass(t["flagged_buildings"], t["normal_high"])
         e = out.setdefault(d["uid"], {"name": d["name"], "region": (p.get("region") or {}).get("name"), "iso3": p["country"],
-                                      "localities": 0, "places": []})
-        e["localities"] += 1
-        e["places"].append({"name": p["name"], "flagged": t["flagged_buildings"], "normal_high": t["normal_high"]})
+                                      "localities": 0, "c": 1, "places": []})
+        e["localities"] += 1; e["c"] = max(e["c"], c)
+        e["places"].append({"name": p["name"], "flagged": t["flagged_buildings"], "normal_high": t["normal_high"], "c": c})
+        places[p["uid"]] = {"n": p["name"], "d": d["uid"], "f": t["flagged_buildings"], "h": t["normal_high"], "c": c}
     for e in out.values():
         e["places"] = sorted(e["places"], key=lambda x: -x["flagged"])[:MAX_PLACES]
     return {"run": run, "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
             "definition": "Districts holding at least one locality above its normal flood risk (Footing, experimental): "
                           "buildings within reach of the forecast water ≥ 10 and ≥ 5 % above the place's high ordinary-weather "
                           "normal. Not a severity or damage forecast.",
-            "attribution": pages[0].get("attribution"), "districts": out}
+            "classes": list(CLASSES), "attribution": pages[0].get("attribution"), "districts": out, "places": places}
 
 
 def main():

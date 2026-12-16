@@ -8,6 +8,11 @@ on:
   schedule:
     - cron: "20 * * * *"
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Publish even if Footing's latest run is already published (after a change to the feed or tiles)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -37,7 +42,11 @@ jobs:
         run: |
           mkdir -p _site
           set +e
-          python3 build_feed.py --out _site/footing_districts.json --published "$PUBLISHED"
+          if [ "${{ inputs.force }}" = "true" ]; then
+            python3 build_feed.py --out _site/footing_districts.json
+          else
+            python3 build_feed.py --out _site/footing_districts.json --published "$PUBLISHED"
+          fi
           code=$?
           set -e
           if [ $code -eq 3 ]; then echo "new=false" >> "$GITHUB_OUTPUT"; exit 0; fi
