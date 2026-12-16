@@ -5,9 +5,10 @@ above normal at `certain` in Footing's latest run (GET /api/v1/flood/above-norma
   {"run", "generated", "definition", "classes": [1.5, 3], "attribution",
    "districts": {district_uid: {"name", "region", "iso3", "localities": n, "c": highest class of its places,
                                 "places": [{name, flagged, normal_high, c}, … the 6 most flagged]}},
-   "places": {locality_uid: {"n": name, "d": district_uid, "f": flagged, "h": normal_high, "c": class, "p": [lon, lat]}}}
+   "places": {locality_uid: {"n": name, "d": district_uid, "f": flagged, "h": normal_high, "c": class, "p": [lon, lat], "i": id}}}
 "p" = a point inside the place (--centroids centroids.json from place_tiles.py): the map draws Localities as dots from far
-away (owner 2026-12-16); a place without an outline has no "p".
+away (owner 2026-12-16); "i" = the place's integer id in the far-view tiles (layer localities_far); a place without an
+outline has neither.
 CLASS = how unusual, flagged ÷ high normal (N95): 1 below 1.5×, 2 from 1.5× to 3×, 3 from 3× (and a place that reaches no
 building in ordinary weather, N95 = 0). Descriptive only: the size of the excess does not rank damage (FLOOD_METHOD §27.15 F2,
 ρ 0.13, CI −0.09…0.33); the classes follow the live spread (2026121506: 63 % / 28 % / 8 % of places above normal).
@@ -49,7 +50,9 @@ def group(pages, points=None):
         e["localities"] += 1; e["c"] = max(e["c"], c)
         e["places"].append({"name": p["name"], "flagged": t["flagged_buildings"], "normal_high": t["normal_high"], "c": c})
         places[p["uid"]] = {"n": p["name"], "d": d["uid"], "f": t["flagged_buildings"], "h": t["normal_high"], "c": c}
-        if p["uid"] in points: places[p["uid"]]["p"] = points[p["uid"]]
+        if p["uid"] in points:
+            v = points[p["uid"]]; places[p["uid"]]["p"] = v[:2]
+            if len(v) > 2: places[p["uid"]]["i"] = v[2]
     for e in out.values():
         e["places"] = sorted(e["places"], key=lambda x: -x["flagged"])[:MAX_PLACES]
     return {"run": run, "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
