@@ -1,17 +1,16 @@
 # Footing feed for FloodLink
 
 Experimental. The FloodLink map (floodlink.org) shades the **Districts holding at least one place above its normal flood
-risk** in Footing's latest live flood forecast. This repo carries what the map reads; nothing here is edited by hand.
+risk** in Footing's latest live flood forecast. This repo builds what the map reads; nothing here is edited by hand.
 
-| File | What | Updated |
+| What | Where | Updated |
 |---|---|---|
-| `footing_districts.json` (main) | Districts above normal in Footing's latest run, with their places | by the `footing feed` workflow, once per Footing run (4 a day) |
-| `tiles/{z}/{x}/{y}.pbf` (gh-pages, served by GitHub Pages) | District outlines, zoom 0–8, property `uid` | only when Footing's divisions change |
-| `build_feed.py` | the script the workflow runs | — |
+| `footing_districts.json`: Districts above normal in Footing's latest run, each with its 6 most flagged places | published to GitHub Pages by the `footing feed` workflow, **never committed** (only the latest run is public) | once per Footing run (4 a day) |
+| `tiles/{z}/{x}/{y}.pbf`: District outlines, zoom 0–8, layer `districts`, property `uid` | branch `tiles`, published with the feed | only when Footing's divisions change |
+| `build_feed.py` | main | — |
 
-**Read on the map as:** `https://raw.githubusercontent.com/FloodLink/footing-feed/main/footing_districts.json` and
-`https://floodlink.github.io/footing-feed/tiles/{z}/{x}/{y}.pbf`. The feed and the tiles join on `uid`
-(`ISO3:district:<source id>`).
+**Read on the map as:** `https://floodlink.github.io/footing-feed/footing_districts.json` and
+`https://floodlink.github.io/footing-feed/tiles/{z}/{x}/{y}.pbf`. They join on `uid` (`ISO3:district:<source id>`).
 
 ## What "above normal" means
 
@@ -22,7 +21,7 @@ A place is **above normal** when it exceeds that high normal by **at least 10 bu
 
 ## How it updates
 
-The workflow runs hourly. It asks Footing's API for the latest run and stops if the feed already holds it. The API key is
+The workflow runs hourly. It asks Footing's API for the latest run and stops if the published feed already holds it. The API key is
 the repository secret `FOOTING_API_KEY`; it never reaches the browser. If the feed is older than 48 h, the map hides the
 layer.
 

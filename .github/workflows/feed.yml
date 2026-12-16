@@ -1,6 +1,7 @@
-# Footing → FloodLink feed. Footing's live flood runs start 02:30 / 08:30 / 14:30 / 20:30 UTC and finish ~70 min later;
-# this checks hourly and commits footing_districts.json only when Footing has a new run (build_feed.py --if-new).
-# Only main is checked out without the tiles (they live on gh-pages, served by GitHub Pages).
+# Footing → FloodLink feed. Footing's live flood runs start 02:30 / 08:30 / 14:30 / 20:30 UTC and finish ~70 min later.
+# Hourly: if Footing has a run newer than the one published, build footing_districts.json and publish it with the district
+# tiles (branch `tiles`) to GitHub Pages. The feed is never committed: only the latest run is public, no archive
+# (owner 2026-12-16; Footing keeps its own history privately).
 name: footing feed
 
 on:
@@ -9,27 +10,55 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
 
 concurrency:
-  group: feed
+  group: pages
   cancel-in-progress: false
+
+env:
+  PUBLISHED: https://floodlink.github.io/footing-feed/footing_districts.json
 
 jobs:
   feed:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch Footing's latest run
+      - name: Fetch Footing's latest run (stops here when it is already published)
+        id: build
         env:
           FOOTING_API_KEY: ${{ secrets.FOOTING_API_KEY }}
-        run: python3 build_feed.py --out footing_districts.json --if-new
-      - name: Commit when it changed
         run: |
-          if [ -z "$(git status --porcelain -- footing_districts.json)" ]; then echo "no change"; exit 0; fi
-          git config user.name "footing-feed"
-          git config user.email "footing-feed@users.noreply.github.com"
-          git add footing_districts.json
-          git commit -m "Footing run $(python3 -c 'import json;print(json.load(open("footing_districts.json"))["run"]["cycle"])')"
-          git push
+          mkdir -p _site
+          set +e
+          python3 build_feed.py --out _site/footing_districts.json --published "$PUBLISHED"
+          code=$?
+          set -e
+          if [ $code -eq 3 ]; then echo "new=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          [ $code -eq 0 ] || exit $code
+          echo "new=true" >> "$GITHUB_OUTPUT"
+      - name: District tiles
+        if: steps.build.outputs.new == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: tiles
+          path: _tiles
+      - name: Assemble the site
+        if: steps.build.outputs.new == 'true'
+        run: |
+          mv _tiles/tiles _site/tiles
+          touch _site/.nojekyll
+          printf 'Footing feed for the FloodLink map (experimental). See https://github.com/FloodLink/footing-feed\n' > _site/index.txt
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.build.outputs.new == 'true'
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        if: steps.build.outputs.new == 'true'
+        id: deploy

@@ -3,16 +3,18 @@
 the Districts holding places above normal). Fetches every Locality above normal at `certain` in Footing's latest run
 (GET /api/v1/flood/above-normal, paged), groups them by their District, writes footing_districts.json:
   {"run": {...}, "generated": ISO time, "districts": {district_uid: {"name", "region", "iso3", "localities": n,
-   "flagged": Σ flagged buildings, "places": [{name, flagged, normal_typical, normal_high, excess}, … most flagged first]}}}
+   "places": [{name, flagged, normal_high}, … the 6 most flagged]}}}
+Only what the map's popup shows (owner 2026-12-16: the public file carries no more of Footing's output than the map does).
 The map joins it to the district tiles by uid (districts.pmtiles, property `uid`). No key in the browser: the key lives in
 the repo's secret FOOTING_API_KEY.
-Runs hourly in FloodLink's footing-feed repo (GitHub Actions); --if-new asks for one place first and stops when the feed
-already holds Footing's latest run, so the repo gets one commit per Footing run (4 a day).
-  FOOTING_API_KEY=… python build_feed.py [--out footing_districts.json] [--base https://app.footing.land] [--if-new]
+Runs hourly in FloodLink's footing-feed repo (GitHub Actions), which publishes it to GitHub Pages and never commits it (only
+the latest run is public, no archive). --published URL: stop (exit code 3) when the feed already published there holds
+Footing's latest run.
+  FOOTING_API_KEY=… python build_feed.py [--out footing_districts.json] [--base https://app.footing.land] [--published URL]
 """
 import argparse, datetime as dt, json, os, sys, urllib.parse, urllib.request
 
-PAGE, MAX_PLACES = 1000, 25
+PAGE, MAX_PLACES = 1000, 6
 
 
 def fetch(base, key, offset, limit=PAGE):
@@ -28,10 +30,9 @@ def group(pages):
         d = p.get("district") or {"uid": p["uid"], "name": p["name"]}          # a District standing in as Locality
         t = p["tiers"]["certain"]
         e = out.setdefault(d["uid"], {"name": d["name"], "region": (p.get("region") or {}).get("name"), "iso3": p["country"],
-                                      "localities": 0, "flagged": 0, "places": []})
-        e["localities"] += 1; e["flagged"] += t["flagged_buildings"]
-        e["places"].append({"name": p["name"], "kind": p["kind"], "flagged": t["flagged_buildings"], "normal_typical": t["normal_typical"],
-                            "normal_high": t["normal_high"], "excess": t["excess"]})
+                                      "localities": 0, "places": []})
+        e["localities"] += 1
+        e["places"].append({"name": p["name"], "flagged": t["flagged_buildings"], "normal_high": t["normal_high"]})
     for e in out.values():
         e["places"] = sorted(e["places"], key=lambda x: -x["flagged"])[:MAX_PLACES]
     return {"run": run, "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
@@ -43,13 +44,17 @@ def group(pages):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--out", default="footing_districts.json"); ap.add_argument("--base", default="https://app.footing.land")
-    ap.add_argument("--if-new", action="store_true", help="stop when --out already holds Footing's latest run")
+    ap.add_argument("--published", help="URL of the feed already published; exit 3 if it holds Footing's latest run")
     a = ap.parse_args(); key = os.environ.get("FOOTING_API_KEY") or sys.exit("FOOTING_API_KEY is not set")
-    if a.if_new and os.path.exists(a.out):
-        have = (json.load(open(a.out)).get("run") or {}).get("cycle")
+    if a.published:
+        try:
+            with urllib.request.urlopen(f"{a.published}?ts={dt.datetime.now().timestamp():.0f}", timeout=30) as r:
+                have = (json.load(r).get("run") or {}).get("cycle")
+        except Exception as ex:          # nothing published yet (404) or unreadable: build it
+            have = None; print(f"published feed not read ({ex}); building")
         latest = fetch(a.base, key, 0, limit=1)["run"]["cycle"]
         if have == latest:
-            print(f"{latest}: already in {a.out}, nothing to do"); return
+            print(f"{latest}: already published, nothing to do"); sys.exit(3)
     pages = [fetch(a.base, key, 0)]
     while sum(len(p["places"]) for p in pages) < pages[0]["count"]:
         pages.append(fetch(a.base, key, PAGE * len(pages)))
