@@ -68,6 +68,10 @@ jobs:
         if: steps.build.outputs.new == 'true'
         with:
           path: _site
+      - name: Let GitHub register the upload
+        # 2026-12-16: deploy-pages found no artifact 0.8 s after a 226 MB upload finished; a re-run then found two
+        if: steps.build.outputs.new == 'true'
+        run: sleep 20
       - uses: actions/deploy-pages@v4
         if: steps.build.outputs.new == 'true'
         id: deploy
