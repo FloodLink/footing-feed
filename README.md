@@ -16,7 +16,8 @@ risk** in Footing's latest live flood forecast. This repo builds what the map re
 ## What "above normal" means
 
 For every place, Footing counts the buildings the forecast water reaches (90 m cells, forecast tier *certain*) and compares
-that with what the same place reaches in ordinary weather (its high normal, the 95th percentile over 52 ordinary fortnights).
+that with what the same place reaches in ordinary weather (its high normal: the 95th percentile over 52 ordinary 6-day
+windows of ERA5 weather, 2017–18, one every 14 days, run through the same model as the live 6-day forecast).
 A place is **above normal** when it exceeds that high normal by **at least 10 buildings and at least 5 %**. It is a yes/no,
 **not a severity or damage forecast**. The map's three shades show how unusual it is (flagged ÷ usual high), not how bad:
 Footing tested whether a larger excess means more damage and it does not (Spearman ρ 0.13, 95 % CI −0.09 … 0.33).
