@@ -1,1 +1,1 @@
-Place outlines for the FloodLink map (Footing, experimental): tiles/{z}/{x}/{y}.pbf, layers "districts" (zoom 0-8) and "localities" (zoom 6-8), property uid. See the main branch README.
+Place outlines for the FloodLink map (Footing, experimental): tiles/{z}/{x}/{y}.pbf, layers "districts" (zoom 0-8, uid), "localities" (zoom 6-8, uid) and "localities_far" (zoom 0-5, integer i from centroids.json). See the main branch README.
