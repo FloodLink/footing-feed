@@ -1,7 +1,8 @@
 # Footing → FloodLink feed. Footing's live flood runs start 02:30 / 08:30 / 14:30 / 20:30 UTC and finish ~70 min later.
 # Hourly: if Footing has a run newer than the one published, build footing_districts.json and publish it with the district
-# tiles (branch `tiles`) to GitHub Pages. The feed is never committed: only the latest run is public, no archive
-# (owner 2026-12-16; Footing keeps its own history privately).
+# tiles (branch `tiles`) to GitHub Pages. Past runs (owner 2026-12-17: the map's timeline, last 30 days public) are kept on
+# branch `frames` as ONE commit replaced each time (frames.py) and published under frames/; the full history stays private
+# on Footing's server.
 name: footing feed
 
 on:
@@ -15,7 +16,7 @@ on:
         default: false
 
 permissions:
-  contents: read
+  contents: write      # replaces branch `frames` (past runs)
   pages: write
   id-token: write
 
@@ -58,10 +59,27 @@ jobs:
         with:
           ref: tiles
           path: _tiles
+      - name: Past runs
+        if: steps.build.outputs.new == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: frames
+          path: _frames
+      - name: Add this run to the past runs (last 30 days, branch frames)
+        if: steps.build.outputs.new == 'true'
+        run: |
+          python3 frames.py --feed _site/footing_districts.json --dir _frames/frames --days 30
+          cd _frames
+          git checkout -q --orphan next
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Footing past runs, last 30 days"
+          git push -q -f origin next:frames
       - name: Assemble the site
         if: steps.build.outputs.new == 'true'
         run: |
           mv _tiles/tiles _site/tiles
+          cp -r _frames/frames _site/frames
           touch _site/.nojekyll
           printf 'Footing feed for the FloodLink map (experimental). See https://github.com/FloodLink/footing-feed\n' > _site/index.txt
       - uses: actions/upload-pages-artifact@v3

@@ -5,13 +5,16 @@ risk** in Footing's latest live flood forecast. This repo builds what the map re
 
 | What | Where | Updated |
 |---|---|---|
-| `footing_districts.json`: Districts and Localities above normal in Footing's latest run, each with its class (flagged ÷ usual high: < 1.5×, 1.5–3×, ≥ 3×); Districts with their 6 most flagged places | published to GitHub Pages by the `footing feed` workflow, **never committed** (only the latest run is public) | once per Footing run (4 a day) |
+| `footing_districts.json`: Districts and Localities above normal in Footing's latest run, each with its class (flagged ÷ usual high: < 1.5×, 1.5–3×, ≥ 3×); Districts with their 6 most flagged places | published to GitHub Pages by the `footing feed` workflow, never committed | once per Footing run (4 a day) |
+| `frames/<cycle>.json` + `frames/index.json`: the same feed for every run of the **last 30 days**, for the map's timeline (play button); each run kept as first published | branch `frames` (one commit, replaced each run), published with the feed | once per Footing run |
 | `tiles/{z}/{x}/{y}.pbf`: outlines, layers `districts` (zoom 0–8) and `localities` (zoom 6–8), property `uid`, and `localities_far` (zoom 0–5, integer `i`) | branch `tiles`, published with the feed | only when Footing's divisions change |
 | `centroids.json`: a point inside every Locality and its far-view id (uid → [lon, lat, i]); the workflow copies the points of the places above normal into the feed, so the map shows them as dots from far away | main | with the tiles |
-| `build_feed.py` | main | — |
+| `build_feed.py`, `frames.py` | main | — |
 
 **Read on the map as:** `https://floodlink.github.io/footing-feed/footing_districts.json` and
 `https://floodlink.github.io/footing-feed/tiles/{z}/{x}/{y}.pbf`. They join on `uid` (`ISO3:district:<source id>`).
+Past runs: `https://floodlink.github.io/footing-feed/frames/index.json`. FloodLink's own past rain and alert points are not
+copied here: the timeline reads them from FloodLink/FloodLink's commit history.
 
 ## What "above normal" means
 
