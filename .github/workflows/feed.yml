@@ -53,12 +53,12 @@ jobs:
           if [ $code -eq 3 ]; then echo "new=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           [ $code -eq 0 ] || exit $code
           echo "new=true" >> "$GITHUB_OUTPUT"
-      - name: Rain, next 6 days (ECMWF, the same run; a failure leaves the rest published)
+      - name: Rain, next 6 days and each of its days (ECMWF, the same run; a failure leaves the rest published)
         if: steps.build.outputs.new == 'true'
         continue-on-error: true
         run: |
           python3 -m pip install -q numpy rasterio
-          python3 rain6d.py --feed _site/footing_districts.json --out _site/footing_rain6d.json
+          python3 rain6d.py --feed _site/footing_districts.json --out _site/footing_rain6d.json --days-out _site/footing_raindays.png
       - name: District tiles
         if: steps.build.outputs.new == 'true'
         uses: actions/checkout@v4
@@ -74,7 +74,8 @@ jobs:
       - name: Add this run to the past runs (last 30 days, branch frames)
         if: steps.build.outputs.new == 'true'
         run: |
-          python3 frames.py --feed _site/footing_districts.json --dir _frames/frames --rain _site/footing_rain6d.json --days 30
+          python3 frames.py --feed _site/footing_districts.json --dir _frames/frames --rain _site/footing_rain6d.json \
+            --raindays _site/footing_raindays.png --days 30
           cd _frames
           git checkout -q --orphan next
           git add -A
