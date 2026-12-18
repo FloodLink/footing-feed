@@ -15,7 +15,8 @@ only `load_gfs_grids`:
     on a sea cell takes the soil of the land around it (land_fill).
 tweepy is replaced by an empty stand-in and TWITTER_ENABLED is forced off, so this run cannot post.
 Writes into --state (the engine's files, read back next run for its transitions and 24 h cooldown):
-map_alerts.json (what a map reads), alerts_comparison_cluster.json.gz (every place's level, gzipped: ~1 MB a run against
+map_alerts.json (the flood alert dots), rain_alerts.json (the Low places with ≥ 5 mm: FloodLink's "Rain alerts"),
+rain_6h.json (the window's rain, 0.5°), alerts_comparison_cluster.json.gz (every place's level, gzipped: ~1 MB a run against
 10 MB), tweeted_alerts_cluster.json (dry-run registry), and appends one line to runs.jsonl: this run's levels beside FloodLink's
 live GFS map at the same moment, for the quiet-days comparison.
   python3 floodlink_ecmwf.py --state <dir>      (needs numpy, pandas, rasterio)
@@ -29,6 +30,7 @@ import numpy as np, rasterio
 HERE = Path(__file__).resolve().parent
 EC = "https://data.ecmwf.int/forecasts/{d}/{h}z/ifs/0p25/oper/{d}{h}0000-{f}h-oper-fc"
 SOURCE = "ECMWF IFS open data 0.25° (CC BY 4.0)"
+RAIN_ALERT_MM = 5.0     # FloodLink's map shows a Low place as a rain alert from 5 mm (LOW_LAYER_MIN_RAIN_MM)
 STEP = 3
 
 
@@ -109,6 +111,7 @@ def load_ecmwf_grids(forecast_hours):
     grids = {"APCP": np.stack(rain), "RAIN_1H": np.stack(rain), "SOILW_WINDOW": np.stack(soil), "SOILW": np.stack(soil),
              "_meta": {"window_steps": hours, "baseline_step": None, "has_baseline": False, "times_window": times,
                        "ecmwf": {"cycle": f"{cycle:%Y%m%d%H}", "from_step": s0, "to_step": ends[-1]}}}
+    load_ecmwf_grids.rain = np.nan_to_num(np.maximum(tp[ends[-1]] - tp[s0], 0))   # the window's total, for rain_6h.json
     load_ecmwf_grids.meta = grids["_meta"]["ecmwf"] | {
         "window_utc": [f"{cycle + timedelta(hours=s0):%Y-%m-%dT%H:%MZ}", f"{cycle + timedelta(hours=ends[-1]):%Y-%m-%dT%H:%MZ}"]}
     return grids, lats, lons, times
@@ -152,11 +155,25 @@ for name in ("map_alerts.json", "alerts_comparison_cluster.json"):
     if meta: d["ecmwf"] = meta
     d["shadow"] = "FloodLink rule on ECMWF, no tweets (footing-feed, floodlink_ecmwf.py)"
     if name.startswith("alerts_"):
+        rain_alerts = [x for x in d["alerts"] if x.get("dynamic_level") == "Low" and x.get("rain_6h_mm", 0) >= RAIN_ALERT_MM]
+        (state / "rain_alerts.json").write_text(json.dumps({k: v for k, v in d.items() if k != "alerts"} | {"alerts": rain_alerts},
+                                                           ensure_ascii=False, separators=(",", ":")))
         (state / (name + ".gz")).write_bytes(gzip.compress(json.dumps(d, ensure_ascii=False, separators=(",", ":")).encode(), 9))
         p.unlink()
     else:
         p.write_text(json.dumps(d, ensure_ascii=False, indent=1))
 (state / "alerts_comparison_cluster_1.json").unlink(missing_ok=True)
+
+# The window's rain for the map, in the layout of FloodLink's gfs_rain_6h.json (header + flat data, one time slice) at 0.5°
+# (mean of 2 × 2 cells, the −90 row dropped), mm with one decimal, < 0.2 mm = 0: ~0.6 MB against NOAA's 57 MB.
+r = load_ecmwf_grids.rain[:720].astype(np.float64).reshape(360, 2, 720, 2).mean(axis=(1, 3))
+r = np.where(r < 0.2, 0, np.round(r, 1))
+(state / "rain_6h.json").write_text(json.dumps({"header": {
+    "parameter": "rain_6h_mm", "parameterUnit": "mm", "nx": 720, "ny": 360, "tCount": 1, "tStepHours": meta["to_step"] - meta["from_step"],
+    "lo1": -179.875, "la1": 89.875, "dx": 0.5, "dy": 0.5, "forecastHours": meta["to_step"] - meta["from_step"],
+    "refTime": datetime.strptime(meta["cycle"], "%Y%m%d%H").strftime("%Y-%m-%dT%H:%M:%SZ"), "times": [meta["window_utc"][1]],
+    "window_utc": meta["window_utc"], "source": SOURCE},
+    "data": [int(v) if v == int(v) else float(v) for v in r.ravel()]}, separators=(",", ":")))
 
 
 def map_levels(alerts):
