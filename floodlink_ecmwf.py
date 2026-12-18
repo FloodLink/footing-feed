@@ -18,7 +18,10 @@ Writes into --state (the engine's files, read back next run for its transitions 
 map_alerts.json (the flood alert dots), rain_alerts.json (the Low places with ≥ 5 mm: FloodLink's "Rain alerts"),
 rain_6h.json (the window's rain, 0.5°), alerts_comparison_cluster.json.gz (every place's level, gzipped: ~1 MB a run against
 10 MB), tweeted_alerts_cluster.json (dry-run registry), and appends one line to runs.jsonl: this run's levels beside FloodLink's
-live GFS map at the same moment, for the quiet-days comparison.
+live GFS map at the same moment (its age, and which alert places the two share), for the quiet-days comparison.
+history/ (owner 2026-12-18: "store the alerts"): each run's map_alerts.json, rain_alerts.json and rain_6h.json under
+history/<run time>/, the last HISTORY_DAYS days, listed oldest first in history/index.json, for the map's timeline and the
+place-by-place comparison (~1 MB a run as files, ~0.1 MB compressed in git; the branch is one commit, replaced each run).
   python3 floodlink_ecmwf.py --state <dir>      (needs numpy, pandas, rasterio)
 """
 import argparse, gzip, json, os, sys, tempfile, time, types, urllib.request, warnings
@@ -32,6 +35,7 @@ EC = "https://data.ecmwf.int/forecasts/{d}/{h}z/ifs/0p25/oper/{d}{h}0000-{f}h-op
 SOURCE = "ECMWF IFS open data 0.25° (CC BY 4.0)"
 RAIN_ALERT_MM = 5.0     # FloodLink's map shows a Low place as a rain alert from 5 mm (LOW_LAYER_MIN_RAIN_MM)
 STEP = 3
+HISTORY_DAYS = 30
 
 
 def get(url, rng=None, tries=6):
@@ -79,6 +83,17 @@ def published(cycle, f):
         return False
 
 
+def release_time(cycle):
+    """When ECMWF published the run (Last-Modified of its first step's index; all steps carry the same time)."""
+    try:
+        req = urllib.request.Request(EC.format(d=cycle.strftime("%Y%m%d"), h=cycle.strftime("%H"), f=0) + ".index", method="HEAD",
+                                     headers={"User-Agent": "footing-feed (FloodLink shadow)"})
+        lm = urllib.request.urlopen(req, timeout=30).headers.get("Last-Modified")
+        return datetime.strptime(lm, "%a, %d %b %Y %H:%M:%S GMT").strftime("%Y-%m-%dT%H:%MZ") if lm else None
+    except Exception:
+        return None
+
+
 def newest_run(now, hours):
     """The newest run (00/06/12/18 UTC, up to 2 days back) whose last step for the window is out, and the window start."""
     c = now.replace(minute=0, second=0, microsecond=0, hour=now.hour // 6 * 6)
@@ -113,7 +128,8 @@ def load_ecmwf_grids(forecast_hours):
                        "ecmwf": {"cycle": f"{cycle:%Y%m%d%H}", "from_step": s0, "to_step": ends[-1]}}}
     load_ecmwf_grids.rain = np.nan_to_num(np.maximum(tp[ends[-1]] - tp[s0], 0))   # the window's total, for rain_6h.json
     load_ecmwf_grids.meta = grids["_meta"]["ecmwf"] | {
-        "window_utc": [f"{cycle + timedelta(hours=s0):%Y-%m-%dT%H:%MZ}", f"{cycle + timedelta(hours=ends[-1]):%Y-%m-%dT%H:%MZ}"]}
+        "window_utc": [f"{cycle + timedelta(hours=s0):%Y-%m-%dT%H:%MZ}", f"{cycle + timedelta(hours=ends[-1]):%Y-%m-%dT%H:%MZ}"],
+        "published_utc": release_time(cycle)}
     return grids, lats, lons, times
 
 
@@ -184,13 +200,50 @@ def map_levels(alerts):
     return lv
 
 
-line = {"at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "ecmwf": meta,
-        "map": map_levels(json.loads((state / "map_alerts.json").read_text())["alerts"])}
+def places(alerts):          # the alert places on the map (name, country) → level
+    return {(x.get("name"), x.get("country")): x.get("map_level") for x in alerts if not x.get("resolved")}
+
+
+now = datetime.now(timezone.utc)
+ec_alerts = json.loads((state / "map_alerts.json").read_text())["alerts"]
+line = {"at": now.strftime("%Y-%m-%dT%H:%MZ"), "ecmwf": meta, "map": map_levels(ec_alerts)}
 try:                                                                    # FloodLink's live GFS map, read-only
     g = json.loads(get("https://raw.githubusercontent.com/FloodLink/FloodLink/main/map_alerts.json", tries=2))
     line["gfs"] = {"timestamp": g.get("timestamp"), "map": map_levels(g.get("alerts", []))}
+    try:
+        line["gfs"]["age_h"] = round((now - datetime.fromisoformat(g["timestamp"].replace("Z", "+00:00"))).total_seconds() / 3600, 1)
+    except Exception:
+        pass
+    e_pl, g_pl = places(ec_alerts), places(g.get("alerts", []))       # GFS's map may be hours older: see age_h
+    line["places"] = {"both": len(e_pl.keys() & g_pl.keys()), "ecmwf_only": len(e_pl.keys() - g_pl.keys()),
+                      "gfs_only": len(g_pl.keys() - e_pl.keys())}
 except Exception as e:
     line["gfs"] = {"error": str(e)[:120]}
 with open(state / "runs.jsonl", "a") as f:
     f.write(json.dumps(line) + "\n")
-print(f"floodlink_ecmwf: {json.dumps(line)}")
+
+# This run's files, kept HISTORY_DAYS days (the map's timeline replays them; index.json lists them oldest first).
+hist = state / "history"
+run_id = now.strftime("%Y%m%dT%H%MZ")
+(hist / run_id).mkdir(parents=True, exist_ok=True)
+(hist / run_id / "map_alerts.json").write_text(json.dumps(json.loads((state / "map_alerts.json").read_text()), ensure_ascii=False,
+                                                          separators=(",", ":")))
+for name in ("rain_alerts.json", "rain_6h.json"):
+    (hist / run_id / name).write_bytes((state / name).read_bytes())
+cut = (now - timedelta(days=HISTORY_DAYS)).strftime("%Y%m%dT%H%MZ")
+runs = []
+for d in sorted(x for x in hist.iterdir() if x.is_dir()):
+    if d.name < cut:
+        for f in d.iterdir():
+            f.unlink()
+        d.rmdir(); continue
+    try:
+        m = json.loads((d / "map_alerts.json").read_text())
+        n_rain = len(json.loads((d / "rain_alerts.json").read_text())["alerts"])
+    except Exception:
+        continue
+    runs.append({"id": d.name, "at": datetime.strptime(d.name, "%Y%m%dT%H%MZ").strftime("%Y-%m-%dT%H:%MZ"), "ecmwf": m.get("ecmwf"),
+                 "map": map_levels(m.get("alerts", [])), "rain_alerts": n_rain})
+(hist / "index.json").write_text(json.dumps({"days": HISTORY_DAYS, "files": ["map_alerts.json", "rain_alerts.json", "rain_6h.json"],
+                                             "runs": runs}, separators=(",", ":")))
+print(f"floodlink_ecmwf: {json.dumps(line)} · history {len(runs)} runs")

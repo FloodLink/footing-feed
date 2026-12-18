@@ -2,8 +2,10 @@
 # thresholds, no tweets. Started every 3 h by Footing's server (workflow_dispatch: GitHub's own schedule ran 5–25 % of
 # FloodLink's runs in Dec 2026); the cron below is only the fallback. Output and state live on branch `alerts` as ONE commit,
 # replaced each run, so the repo does not grow: map_alerts.json (read as
-# https://raw.githubusercontent.com/FloodLink/footing-feed/alerts/map_alerts.json), the engine's state, and runs.jsonl
-# (each run beside FloodLink's live GFS map, for the quiet-days comparison).
+# https://raw.githubusercontent.com/FloodLink/footing-feed/alerts/map_alerts.json), the engine's state, runs.jsonl
+# (each run beside FloodLink's live GFS map, for the quiet-days comparison) and history/ (each run's alerts and rain, last 30
+# days, for the map's timeline). The new commit is made on top of the fetched one's files, so a push sends only this run's
+# new files, not the whole history again.
 name: floodlink alerts (ECMWF shadow)
 
 on:
@@ -26,12 +28,14 @@ jobs:
       - uses: actions/checkout@v4
       - name: Last run's state (branch alerts, if any)
         run: |
-          mkdir -p _alerts
+          git init -q _alerts
+          cd _alerts
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
           if git ls-remote --exit-code --heads origin alerts >/dev/null; then
             git fetch -q --depth 1 origin alerts
-            git --work-tree=_alerts checkout FETCH_HEAD -- .
+            git checkout -q FETCH_HEAD
           fi
-          ls -la _alerts
+          ls -la . history 2>/dev/null | head -20
       - name: Score FloodLink's places on the newest ECMWF run
         run: |
           python3 -m pip install -q numpy pandas rasterio tzdata
@@ -39,8 +43,8 @@ jobs:
       - name: Replace branch alerts with this run
         run: |
           cd _alerts
-          git init -q -b alerts
+          git checkout -q --orphan next
           git add -A
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -q -m "FloodLink alerts on ECMWF (shadow), $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" alerts:alerts
+          git push -q -f origin next:alerts
