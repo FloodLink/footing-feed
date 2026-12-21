@@ -15,7 +15,7 @@ on:
 
 permissions:
   contents: write      # replaces branch `alerts`
-  actions: write       # starts the on-time replay after each run
+  actions: write       # starts the on-time and stages replays after each run
 
 concurrency:
   group: alerts
@@ -57,3 +57,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run ontime.yml -R ${{ github.repository }} || echo "::warning::could not start ontime.yml"
+      - name: Start the stages replay (stages.yml)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run stages.yml -R ${{ github.repository }} || echo "::warning::could not start stages.yml"

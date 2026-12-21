@@ -1,0 +1,51 @@
+# The PROPOSED alert stages replayed on past GFS and ECMWF runs (owner 2026-12-21: always compared with today's method, by
+# source: GFS only, ECMWF only, either model, both must agree). floodlink_stages.py; nothing is posted. Each run scores the
+# model runs not cached yet (NOAA GFS and ECMWF open-data archives on AWS) and re-runs the stages on the whole cache.
+# Started after each ECMWF shadow run (alerts.yml), cron as fallback; the first run fills 30 days (max_runs 300, ~1.5 h).
+# Output on branch `stages` (one commit, replaced each run):
+# https://raw.githubusercontent.com/FloodLink/footing-feed/stages/stages/messages.json
+name: floodlink stages replay (proposed method)
+
+on:
+  schedule:
+    - cron: "35 1-23/3 * * *"
+  workflow_dispatch:
+    inputs:
+      max_runs:
+        description: "model runs to score in this run"
+        default: "16"
+
+permissions:
+  contents: write      # replaces branch `stages`
+
+concurrency:
+  group: stages
+  cancel-in-progress: false
+
+jobs:
+  stages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cached scores (branch stages, if any)
+        run: |
+          git init -q _stages
+          cd _stages
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git ls-remote --exit-code --heads origin stages >/dev/null; then
+            git fetch -q --depth 1 origin stages
+            git checkout -q FETCH_HEAD
+          fi
+      - name: Score new runs, replay the stages
+        run: |
+          python3 -m pip install -q numpy pandas pygrib
+          python3 -u floodlink_stages.py --state _stages --max-runs "${{ github.event.inputs.max_runs || '16' }}"
+      - name: Replace branch stages with this run
+        run: |
+          cd _stages
+          git checkout -q --orphan next
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "FloodLink stages replay, $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q -f origin next:stages
