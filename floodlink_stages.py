@@ -49,7 +49,7 @@ DEAD_BAND = 0.8
 VARIANTS = ("gfs", "ecmwf", "either", "both")
 
 
-def get(url, rng=None, tries=5):
+def get(url, rng=None, tries=12):      # the ECMWF bucket answers 503 to about half the requests at busy times (21 Dec)
     h = {"User-Agent": "footing-feed (FloodLink stages replay)"}
     if rng: h["Range"] = f"bytes={rng[0]}-{rng[1]}"
     for k in range(tries):
@@ -60,7 +60,7 @@ def get(url, rng=None, tries=5):
             if e.code in (403, 404) or k == tries - 1: raise
         except Exception:
             if k == tries - 1: raise
-        time.sleep(5 * 2 ** k)
+        time.sleep(min(5 * 2 ** k, 60))
 
 
 def decode(b):
