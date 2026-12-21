@@ -1,0 +1,52 @@
+# FloodLink's tweets as they WOULD have been sent with every run on time (owner 2026-12-21): FloodLink's own engine replayed
+# on each slot of its schedule (00, 03, … 21 UTC) on NOAA GFS from the AWS archive, starting from FloodLink's real state
+# (floodlink_ontime.py). Nothing is posted. Started after each ECMWF shadow run (alerts.yml), cron as fallback; the first
+# run fills 30 days (max_runs 300, ~2.5 h). Output on branch `ontime` (one commit, replaced each run):
+# https://raw.githubusercontent.com/FloodLink/footing-feed/ontime/ontime/tweets.json
+name: floodlink on-time replay (GFS, today's rules)
+
+on:
+  schedule:
+    - cron: "15 1-23/3 * * *"
+  workflow_dispatch:
+    inputs:
+      max_runs:
+        description: "slots to replay in this run (8 = one day)"
+        default: "8"
+
+permissions:
+  contents: write      # replaces branch `ontime`
+
+concurrency:
+  group: ontime
+  cancel-in-progress: false
+
+jobs:
+  ontime:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - name: Last run's state (branch ontime, if any)
+        run: |
+          git init -q _ontime
+          cd _ontime
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git ls-remote --exit-code --heads origin ontime >/dev/null; then
+            git fetch -q --depth 1 origin ontime
+            git checkout -q FETCH_HEAD
+          fi
+      - name: Replay FloodLink's engine on each slot due
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python3 -m pip install -q numpy pandas pygrib requests tzdata
+          python3 -u floodlink_ontime.py --state _ontime --max-runs "${{ github.event.inputs.max_runs || '8' }}"
+      - name: Replace branch ontime with this run
+        run: |
+          cd _ontime
+          git checkout -q --orphan next
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "FloodLink on-time replay, $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q -f origin next:ontime

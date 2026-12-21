@@ -15,6 +15,7 @@ on:
 
 permissions:
   contents: write      # replaces branch `alerts`
+  actions: write       # starts the on-time replay after each run
 
 concurrency:
   group: alerts
@@ -52,3 +53,7 @@ jobs:
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -q -m "FloodLink alerts on ECMWF (shadow), $(date -u +%Y-%m-%dT%H:%MZ)"
           git push -q -f origin next:alerts
+      - name: Start the on-time replay (ontime.yml)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run ontime.yml -R ${{ github.repository }} || echo "::warning::could not start ontime.yml"
