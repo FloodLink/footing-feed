@@ -19,8 +19,10 @@ Proposal: hydrology/floodlink/PROPOSAL_ALERT_STAGES.md (Footing repo).
    - Draining: the event's last window has ended → held HOLD_H (24 h, the floor until drainage times are measured),
      then "All clear" if nothing at Medium is forecast within 24 h. New Medium rain while draining → "Warning" again.
    - Observed rain ("Now") is not in this replay yet: there is no observed-rain source chosen.
-   Messages at the same publication for the same (country, region) and kind are ONE message, as FloodLink clusters today;
-   a thread = one region's event, from its first Warning to its All clear.
+   Messages: ONE thread per region-event (country + region, as FloodLink clusters today). It opens with "Warning" (its lead
+   is the region's first), "Upgrade" when the region's level rises (at once), "Update" naming towns that joined (at most
+   one per RATE_H = 6 h), and closes with "All clear" (or "Withdrawn" if no window ever started) when its last town is
+   clear. A single town dropping or clearing while others remain changes the map only.
 Writes <state>/stages/messages.json: {"from", "to", "variants": {name: {"messages": [...], "stats": {...}}}, "runs": [...]}.
 
   python3 floodlink_stages.py --state <dir> [--max-runs 300] [--days 30] [--warmup-days 2]      (numpy, pandas, pygrib)
@@ -38,7 +40,7 @@ EC = "https://ecmwf-forecasts.s3.eu-central-1.amazonaws.com/{d}/{c}z/ifs/0p25/op
 DELAY = {"gfs": {0: 210, 6: 210, 12: 210, 18: 210}, "ecmwf": {0: 454, 6: 387, 12: 454, 18: 387}}   # minutes, measured
 PROC = timedelta(minutes=15)
 AHEAD_H = 78                     # windows starting up to 72 h ahead, scored to their end
-WARN_H, WATCH_H, MIN_LEAD_H, HOLD_H = 24, 72, 6, 24
+WARN_H, WATCH_H, MIN_LEAD_H, HOLD_H, RATE_H = 24, 72, 6, 24, 6
 RISK_THRESHOLD, RAIN_UNIT_MM, SOIL_MIN, SOIL_MAX = 8.4, 80.0, 0.95, 1.8
 BANDS = [(24.0, 4), (12.0, 3), (6.5, 2)]                     # Extreme, High, Medium (Low/None are not kept)
 FLOOR = {2: 6.5, 3: 12.0, 4: 24.0}
@@ -140,8 +142,17 @@ def places():
     lat, lon = df["Latitude"].to_numpy(float), df["Longitude"].to_numpy(float)
     return {"frisk": df["FRisk"].to_numpy(float), "ilat": np.clip(np.rint((90 - lat) / 0.25).astype(int), 0, 720),
             "ilon_gfs": np.rint((lon % 360) / 0.25).astype(int) % 1440, "ilon_ec": np.rint((lon + 180) / 0.25).astype(int) % 1440,
-            "name": df["Name"].fillna("").tolist(), "country": df["Country"].fillna("").tolist(),
-            "region": df["region"].fillna("").tolist()}
+            "name": [fix(x) for x in df["Name"]], "country": [fix(x) for x in df["Country"]], "region": [fix(x) for x in df["region"]]}
+
+
+def fix(v):                        # as the engine's clean_text: repair names read as Latin-1 ("ParanÃ¡" → "Paraná")
+    v = "" if pd.isna(v) else str(v).strip()
+    if any(x in v for x in ("Ã", "Â")):
+        try:
+            v = v.encode("latin1").decode("utf-8") or v
+        except Exception:
+            pass
+    return v
 
 
 def simulate(variant, runs, cache, P, t_from):
@@ -212,21 +223,53 @@ def simulate(variant, runs, cache, P, t_from):
                 e["below"] = 0
             if not hits and t >= e["end"]:
                 e["drain_until"] = e["end"] + timedelta(hours=HOLD_H)
-        if t < t_from:
-            continue
+        # ---- one thread per region-event (proposal §4): place changes become at most one message per region
+        emit = t >= t_from
+        ev = defaultdict(lambda: defaultdict(list))
         for (country, region, kind), lst in out.items():
-            key = (country, region)
-            if kind == "Warning" and key not in threads:
-                threads[key] = f"{t:%Y%m%d%H%M}-{country}-{region}"
-            m = {"at": f"{t:%Y-%m-%dT%H:%MZ}", "model": model, "change": kind, "country": country, "region": region,
-                 "thread": threads.get(key), "level": LV[max(l for _, l, _ in lst)],
-                 "places": [[P["name"][i], LV[l]] for i, l, _ in lst]}
-            if kind == "Warning":
-                m["lead_h"] = round(min(ld for _, _, ld in lst), 1)
+            ev[(country, region)][kind] += lst
+        active = defaultdict(list)
+        for j, e in st.items():
+            active[(P["country"][j], P["region"][j])].append(e["lv"])
+
+        def send(key, kind, plist, lead=None):
+            th = threads[key]
+            th["last"] = t
+            if not emit:
+                return
+            m = {"at": f"{t:%Y-%m-%dT%H:%MZ}", "model": model, "change": kind, "country": key[0], "region": key[1],
+                 "thread": th["id"], "level": LV[max(l for _, l in plist)], "places": [[P["name"][i], LV[l]] for i, l in plist]}
+            if lead is not None:
+                m["lead_h"] = round(lead, 1)
                 leads.append(m["lead_h"])
             msgs.append(m)
-            if kind in ("All clear", "Withdrawn") and not any(P["country"][j] == country and P["region"][j] == region for j in st):
-                threads.pop(key, None)
+
+        for key in set(ev) | set(threads):
+            e_ = ev.get(key, {})
+            th = threads.get(key)
+            new = [(i, l) for i, l, _ in e_.get("Warning", [])]
+            if th is None:
+                if new:                                          # opens the thread
+                    threads[key] = {"id": f"{t:%Y%m%d%H%M}-{key[0]}-{key[1]}", "lv": max(l for _, l in new), "last": t,
+                                    "pending": {}, "places": dict(new), "cleared": False}
+                    send(key, "Warning", new, lead=min(ld for _, _, ld in e_["Warning"]))
+                continue
+            th["cleared"] |= bool(e_.get("All clear"))
+            for i, l, _ in e_.get("Warning", []) + e_.get("Upgrade", []):
+                th["pending"][i] = l
+                th["places"][i] = max(l, th["places"].get(i, 0))
+            if not active.get(key):                              # its last place cleared or withdrawn: closes the thread
+                send(key, "All clear" if th["cleared"] else "Withdrawn", sorted(th["places"].items(), key=lambda x: -x[1]))
+                del threads[key]
+                continue
+            lv_now = max(active[key])
+            if lv_now > th["lv"]:                                # upgrades go out at once
+                th["lv"] = lv_now
+                send(key, "Upgrade", list(th["pending"].items()) or [(i, l) for i, l in th["places"].items() if l == lv_now])
+                th["pending"] = {}
+            elif th["pending"] and t - th["last"] >= timedelta(hours=RATE_H):   # new towns: at most one update per 6 h
+                send(key, "Update", list(th["pending"].items()))
+                th["pending"] = {}
     leads.sort()
     days = max(1.0, (datetime.fromisoformat(pubs[-1][0]) - t_from).total_seconds() / 86400) if pubs else 1.0
     return msgs, {"messages": len(msgs), "per_day": round(len(msgs) / days, 1), "threads": len({m["thread"] for m in msgs if m["thread"]}),
