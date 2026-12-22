@@ -16,6 +16,7 @@ Writes <state>/ontime/: the engine's files, tweets.json ({"tweets": [...], "slot
 Each slot also keeps "mapev": what its live map showed change (floodlink_map.diff: New / Upgrade / Downgrade / Ended).
 
   python3 floodlink_ontime.py --state _alerts [--max-runs 8] [--days 30]      (needs numpy, pandas, pygrib)
+  past period: --end 2024-11-01T00:00 --days 5 --max-runs 40 --work valencia_ontime   (empty start state)
 """
 import argparse, gzip, json, os, sys, time, types, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -50,10 +51,12 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--state", required=True)
 ap.add_argument("--max-runs", type=int, default=8)
 ap.add_argument("--days", type=int, default=30)
+ap.add_argument("--end", help="replay a past period ending here (ISO UTC) instead of now; starts from an empty state")
+ap.add_argument("--work", default="ontime", help="folder under --state (another name keeps a past replay apart)")
 a = ap.parse_args()
-work = Path(a.state).resolve() / "ontime"
+work = Path(a.state).resolve() / a.work
 work.mkdir(parents=True, exist_ok=True)
-now = datetime.now(timezone.utc)
+now = datetime.fromisoformat(a.end).replace(tzinfo=timezone.utc) if a.end else datetime.now(timezone.utc)
 done_f, tw_f = work / "done.json", work / "tweets.json"
 log = json.loads(tw_f.read_text()) if tw_f.exists() else {"tweets": [], "slots": []}
 
@@ -64,6 +67,8 @@ else:                                            # seed from FloodLink's real st
     last = last.replace(hour=last.hour // 3 * 3)
     until = (last + SLOT_LAG).strftime("%Y-%m-%dT%H:%M:%SZ")
     for p in STATE_FILES:
+        if a.end:                                # a past period (before FloodLink existed): empty state
+            (work / p).write_bytes(b"{}"); continue
         c = json.loads(get(f"https://api.github.com/repos/FloodLink/FloodLink/commits?path={p}&until={until}&per_page=1"))
         (work / p).write_bytes(get(FL_RAW.format(sha=c[0]["sha"], path=p)) if c else b"{}")
         print(f"seed {p} from FloodLink {c[0]['sha'][:8] if c else '(none)'}")

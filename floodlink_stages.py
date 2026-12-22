@@ -26,6 +26,7 @@ Proposal: hydrology/floodlink/PROPOSAL_ALERT_STAGES.md (Footing repo).
 Writes <state>/stages/messages.json: {"from", "to", "variants": {name: {"messages": [...], "stats": {...}}}, "runs": [...]}.
 
   python3 floodlink_stages.py --state <dir> [--max-runs 300] [--days 30] [--warmup-days 2]      (numpy, pandas, pygrib)
+  past period: --end 2024-11-01T00:00 --days 5 --work valencia   (Valencia DANA, 29 Oct 2024)
 """
 import argparse, json, math, os, sys, tempfile, time, urllib.request, warnings
 from collections import defaultdict
@@ -36,7 +37,7 @@ import numpy as np, pandas as pd, pygrib
 
 HERE = Path(__file__).resolve().parent
 GFS = "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.{d}/{c}/atmos/gfs.t{c}z.pgrb2.0p25.f{f:03d}"
-EC = "https://ecmwf-forecasts.s3.eu-central-1.amazonaws.com/{d}/{c}z/ifs/0p25/oper/{d}{c}0000-{f}h-oper-fc"
+EC = "https://ecmwf-forecasts.s3.eu-central-1.amazonaws.com/{d}/{c}z/ifs/0p25/{s}/{d}{c}0000-{f}h-{s}-fc"
 DELAY = {"gfs": {0: 210, 6: 210, 12: 210, 18: 210}, "ecmwf": {0: 454, 6: 387, 12: 454, 18: 387}}   # minutes, measured
 PROC = timedelta(minutes=15)
 AHEAD_H = 78                     # windows starting up to 72 h ahead, scored to their end
@@ -85,8 +86,17 @@ def gfs_field(cyc, f, var, level, rng_txt=None):
 
 
 def ec_field(cyc, f, param, levelist=None):
-    base = EC.format(d=f"{cyc:%Y%m%d}", c=f"{cyc:%H}", f=f)
-    for r in map(json.loads, get(base + ".index").decode().splitlines()):
+    """Older runs (Valencia, Oct 2024): 06/18Z sit in stream scda, and soil is swvl1 (0-7 cm), not vsw level 1."""
+    for s in ("oper", "scda"):
+        base = EC.format(d=f"{cyc:%Y%m%d}", c=f"{cyc:%H}", f=f, s=s)
+        try:
+            idx = [json.loads(l) for l in get(base + ".index").decode().splitlines()]
+            break
+        except urllib.error.HTTPError:
+            if s == "scda": raise
+    if param == "vsw" and not any(r["param"] == "vsw" for r in idx):
+        param, levelist = "swvl1", None
+    for r in idx:
         if r["param"] == param and (levelist is None or r.get("levelist") == levelist):
             return decode(get(base + ".grib2", (r["_offset"], r["_offset"] + r["_length"] - 1)))
     raise KeyError(f"{param} not in {base}")
@@ -118,8 +128,14 @@ def score_run(model, cyc, P):
         il = P["ilat"], P["ilon_gfs"]
     else:
         soil = land_fill(ec_field(cyc, ends[0], "vsw", "1"))
-        tp = {n: ec_field(cyc, n, "tp") * 1000 for n in sorted({e - 6 for e in ends} | set(ends)) if n > 0}
-        tp[0] = np.zeros((721, 1440), np.float32)
+        tp = {0: np.zeros((721, 1440), np.float32)}
+        for n in sorted({e - 6 for e in ends} | set(ends)):
+            if n > 0:
+                try:
+                    tp[n] = ec_field(cyc, n, "tp") * 1000
+                except urllib.error.HTTPError:          # 2024 06/18Z (scda) runs stop at 90 h: later windows are past Watch
+                    if n <= 90: raise
+        ends = [n for n in ends if n in tp and n - 6 in tp]
         rain = {n: np.maximum(tp[n] - tp[n - 6], 0) for n in ends}
         il = P["ilat"], P["ilon_ec"]
     s = np.clip(np.nan_to_num(soil[il], nan=0.0) / 0.6, 0, 1)
@@ -292,10 +308,12 @@ ap.add_argument("--state", required=True)
 ap.add_argument("--max-runs", type=int, default=16)
 ap.add_argument("--days", type=int, default=30)
 ap.add_argument("--warmup-days", type=int, default=2)
+ap.add_argument("--end", help="replay a past period ending here (ISO UTC, e.g. 2024-11-01T00:00) instead of now")
+ap.add_argument("--work", default="stages", help="folder under --state (another name keeps a past replay apart)")
 a = ap.parse_args()
-work = Path(a.state).resolve() / "stages"
+work = Path(a.state).resolve() / a.work
 (work / "runs").mkdir(parents=True, exist_ok=True)
-now = datetime.now(timezone.utc)
+now = datetime.fromisoformat(a.end).replace(tzinfo=timezone.utc) if a.end else datetime.now(timezone.utc)
 t_from = (now - timedelta(days=a.days)).replace(minute=0, second=0, microsecond=0)
 t_from = t_from.replace(hour=t_from.hour // 3 * 3)
 P = places()
