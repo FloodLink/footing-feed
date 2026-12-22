@@ -13,6 +13,7 @@ is run once per slot of its schedule (cron "0 */3 * * *": 00, 03, … 21 UTC), w
 The first run starts from FloodLink's real state (its map, comparison and tweet log at the last commit before the first
 slot), so the 24 h cooldown and the open entries in its tweet log carry over as they were.
 Writes <state>/ontime/: the engine's files, tweets.json ({"tweets": [...], "slots": [...]}, KEEP_DAYS kept) and done.json.
+Each slot also keeps "mapev": what its live map showed change (floodlink_map.diff: New / Upgrade / Downgrade / Ended).
 
   python3 floodlink_ontime.py --state _alerts [--max-runs 8] [--days 30]      (needs numpy, pandas, pygrib)
 """
@@ -143,6 +144,7 @@ stub_tweepy()
 os.environ["TWITTER_ENABLED"] = "false"
 sys.path.insert(0, str(HERE / "floodlink_engine"))
 import livefloodengine_cluster as eng            # noqa: E402
+from floodlink_map import diff, on_map           # noqa: E402
 
 eng.datetime = SimDT
 eng.download_gfs_file = download_gfs_file
@@ -160,6 +162,7 @@ if cmp_gz.exists():
 for s in slots:
     SLOT[0], record.now = s, []
     t0 = time.time()
+    before = on_map(json.loads(Path("map_alerts.json").read_text())) if Path("map_alerts.json").exists() else {}
     try:
         eng.main()
         ok = True
@@ -172,7 +175,8 @@ for s in slots:
     m = json.loads(Path("map_alerts.json").read_text()) if Path("map_alerts.json").exists() else {}
     log["tweets"] += record.now
     log["slots"].append({"at": f"{s:%Y-%m-%dT%H:%MZ}", "ok": ok, "tweets": len(record.now),
-                         "map": sum(1 for x in m.get("alerts", []) if not x.get("resolved")), "secs": round(time.time() - t0)})
+                         "map": sum(1 for x in m.get("alerts", []) if not x.get("resolved")), "mapev": diff(before, on_map(m)),
+                         "secs": round(time.time() - t0)})
     print(f"slot {s:%Y-%m-%d %H}Z: {len(record.now)} tweets, {round(time.time() - t0)} s")
     last = s
 

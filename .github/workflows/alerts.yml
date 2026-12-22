@@ -4,7 +4,8 @@
 # replaced each run, so the repo does not grow: map_alerts.json (read as
 # https://raw.githubusercontent.com/FloodLink/footing-feed/alerts/map_alerts.json), the engine's state, runs.jsonl
 # (each run beside FloodLink's live GFS map, for the quiet-days comparison) and history/ (each run's alerts and rain, last 30
-# days, for the map's timeline) and tweets/sent.json (every tweet FloodLink actually sent, floodlink_tweets.py). The new
+# days, for the map's timeline) and tweets/sent.json (every tweet FloodLink actually sent, floodlink_tweets.py) and tweets/map.json (what its live map showed
+# change each day, floodlink_map.py). The new
 # commit is made on top of the fetched one's files, so a push sends only this run's new files, not the whole history again.
 name: floodlink alerts (ECMWF shadow)
 
@@ -44,7 +45,9 @@ jobs:
       - name: FloodLink's tweets actually sent (from its tweet log's history; a failure here never stops the shadow)
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python3 -u floodlink_tweets.py --state _alerts || echo "::warning::floodlink_tweets.py failed"
+        run: |
+          python3 -u floodlink_tweets.py --state _alerts || echo "::warning::floodlink_tweets.py failed"
+          python3 -u floodlink_map.py --state _alerts || echo "::warning::floodlink_map.py failed"
       - name: Replace branch alerts with this run
         run: |
           cd _alerts

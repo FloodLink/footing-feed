@@ -21,7 +21,7 @@ Proposal: hydrology/floodlink/PROPOSAL_ALERT_STAGES.md (Footing repo).
    - Observed rain ("Now") is not in this replay yet: there is no observed-rain source chosen.
    Messages: ONE thread per region-event (country + region, as FloodLink clusters today). It opens with "Warning" (its lead
    is the region's first), "Upgrade" when the region's level rises (at once), "Update" naming towns that joined (at most
-   one per RATE_H = 6 h), and closes with "All clear" (or "Withdrawn" if no window ever started) when its last town is
+   one per RATE_H = 6 h), and closes with "All clear" (or, if no window ever started, on the map only: Withdrawn is never tweeted) when its last town is
    clear. A single town dropping or clearing while others remain changes the map only.
 Writes <state>/stages/messages.json: {"from", "to", "variants": {name: {"messages": [...], "stats": {...}}}, "runs": [...]}.
 
@@ -161,6 +161,7 @@ def simulate(variant, runs, cache, P, t_from):
     latest = {}
     st = {}                                    # place → {"lv", "end", "below", "drain_until", "thread", "start"}
     msgs, leads, watch_days = [], [], defaultdict(set)
+    mapev = defaultdict(lambda: defaultdict(int))  # day → {kind: places}: what the live map shows change, Watch included
     threads = {}                               # (country, region) → open thread id
     for pub_s, model, cyc in pubs:
         latest[model] = cache[f"{model}_{cyc}"]
@@ -218,6 +219,8 @@ def simulate(variant, runs, cache, P, t_from):
                         del st[i]
                         continue
                     if level(cur) >= 2:
+                        if t >= t_from and level(cur) < e["lv"]:
+                            mapev[f"{t:%Y-%m-%d}"]["Downgrade"] += 1
                         e["lv"] = level(cur)            # map only
             else:
                 e["below"] = 0
@@ -225,6 +228,9 @@ def simulate(variant, runs, cache, P, t_from):
                 e["drain_until"] = e["end"] + timedelta(hours=HOLD_H)
         # ---- one thread per region-event (proposal §4): place changes become at most one message per region
         emit = t >= t_from
+        if emit:
+            for (_, _, kind), lst in out.items():
+                mapev[f"{t:%Y-%m-%d}"][kind] += len(lst)
         ev = defaultdict(lambda: defaultdict(list))
         for (country, region, kind), lst in out.items():
             ev[(country, region)][kind] += lst
@@ -235,7 +241,7 @@ def simulate(variant, runs, cache, P, t_from):
         def send(key, kind, plist, lead=None):
             th = threads[key]
             th["last"] = t
-            if not emit:
+            if not emit or kind == "Withdrawn":        # Withdrawn: on the map only, never tweeted (owner 2026-12-22)
                 return
             m = {"at": f"{t:%Y-%m-%dT%H:%MZ}", "model": model, "change": kind, "country": key[0], "region": key[1],
                  "thread": th["id"], "level": LV[max(l for _, l in plist)], "places": [[P["name"][i], LV[l]] for i, l in plist]}
@@ -259,6 +265,7 @@ def simulate(variant, runs, cache, P, t_from):
                 th["pending"][i] = l
                 th["places"][i] = max(l, th["places"].get(i, 0))
             if not active.get(key):                              # its last place cleared or withdrawn: closes the thread
+                # one closing tweet names every town, cleared or withdrawn; a thread that was only ever withdrawn closes on the map
                 send(key, "All clear" if th["cleared"] else "Withdrawn", sorted(th["places"].items(), key=lambda x: -x[1]))
                 del threads[key]
                 continue
@@ -272,7 +279,9 @@ def simulate(variant, runs, cache, P, t_from):
                 th["pending"] = {}
     leads.sort()
     days = max(1.0, (datetime.fromisoformat(pubs[-1][0]) - t_from).total_seconds() / 86400) if pubs else 1.0
-    return msgs, {"messages": len(msgs), "per_day": round(len(msgs) / days, 1), "threads": len({m["thread"] for m in msgs if m["thread"]}),
+    for d, v in watch_days.items():
+        mapev[d]["Watch"] = len(v)
+    return msgs, {k: dict(v) for k, v in sorted(mapev.items())}, {"messages": len(msgs), "per_day": round(len(msgs) / days, 1), "threads": len({m["thread"] for m in msgs if m["thread"]}),
                   "warnings": len(leads), "lead_median_h": leads[len(leads) // 2] if leads else None,
                   "late_share": round(sum(l < MIN_LEAD_H for l in leads) / len(leads), 2) if leads else None,
                   "watch_places_per_day": round(sum(len(v) for v in watch_days.values()) / max(1, len(watch_days)), 1)}
@@ -325,7 +334,7 @@ out = {"from": f"{t_from:%Y-%m-%dT%H:%MZ}", "to": f"{now:%Y-%m-%dT%H:%MZ}", "run
        "rules": {"warning_h": WARN_H, "watch_h": WATCH_H, "min_lead_h": MIN_LEAD_H, "hold_h": HOLD_H, "dead_band": DEAD_BAND},
        "variants": {}}
 for v in VARIANTS:
-    msgs, stats = simulate(v, runs, cache, P, t_from)
-    out["variants"][v] = {"messages": msgs, "stats": stats}
+    msgs, mp, stats = simulate(v, runs, cache, P, t_from)
+    out["variants"][v] = {"messages": msgs, "map": mp, "stats": stats}
     print(v, stats)
 (work / "messages.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
