@@ -37,7 +37,9 @@ import numpy as np, pandas as pd, pygrib
 
 HERE = Path(__file__).resolve().parent
 GFS = "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.{d}/{c}/atmos/gfs.t{c}z.pgrb2.0p25.f{f:03d}"
-EC = "https://ecmwf-forecasts.s3.eu-central-1.amazonaws.com/{d}/{c}z/ifs/0p25/{s}/{d}{c}0000-{f}h-{s}-fc"
+EC = "{h}/{d}/{c}z/ifs/0p25/{s}/{d}{c}0000-{f}h-{s}-fc"
+EC_HOSTS = ("https://storage.googleapis.com/ecmwf-open-data",   # Google mirror first: 00/12Z, not throttled (22 Dec)
+            "https://ecmwf-forecasts.s3.eu-central-1.amazonaws.com")   # AWS: every run, but answers 503 to most requests at busy times
 DELAY = {"gfs": {0: 210, 6: 210, 12: 210, 18: 210}, "ecmwf": {0: 454, 6: 387, 12: 454, 18: 387}}   # minutes, measured
 PROC = timedelta(minutes=15)
 AHEAD_H = 78                     # windows starting up to 72 h ahead, scored to their end
@@ -87,13 +89,14 @@ def gfs_field(cyc, f, var, level, rng_txt=None):
 
 def ec_field(cyc, f, param, levelist=None):
     """Older runs (Valencia, Oct 2024): 06/18Z sit in stream scda, and soil is swvl1 (0-7 cm), not vsw level 1."""
-    for s in ("oper", "scda"):
-        base = EC.format(d=f"{cyc:%Y%m%d}", c=f"{cyc:%H}", f=f, s=s)
+    tries = [(h, s) for h in EC_HOSTS for s in ("oper", "scda")]
+    for h, s in tries:
+        base = EC.format(h=h, d=f"{cyc:%Y%m%d}", c=f"{cyc:%H}", f=f, s=s)
         try:
             idx = [json.loads(l) for l in get(base + ".index").decode().splitlines()]
             break
         except urllib.error.HTTPError:
-            if s == "scda": raise
+            if (h, s) == tries[-1]: raise
     if param == "vsw" and not any(r["param"] == "vsw" for r in idx):
         param, levelist = "swvl1", None
     for r in idx:
