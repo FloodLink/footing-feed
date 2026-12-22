@@ -1,0 +1,258 @@
+{
+ "updated": "2026-12-22T18:05Z",
+ "floods": [
+  {
+   "id": "valencia_2024",
+   "name": "Valencia DANA",
+   "date": "2024-10-29",
+   "region": "Valencia",
+   "country": "Spain",
+   "ref": "2024-10-29T12:00Z",
+   "note": "Rain 29 Oct ~06–18 UTC; Paiporta/Torrent flooded ~14–18 UTC. FloodLink did not exist yet (no Sent).",
+   "from": "2024-10-27T00:00Z",
+   "to": "2024-11-01T00:00Z",
+   "region_towns": 40,
+   "methods": [
+    {
+     "key": "ontime",
+     "label": "Today's rules, on time (GFS)",
+     "world_per_day": 29.6,
+     "messages": [],
+     "warned_h_before": null
+    },
+    {
+     "key": "gfs",
+     "label": "New method · GFS",
+     "world_per_day": 55.6,
+     "messages": [],
+     "warned_h_before": null
+    },
+    {
+     "key": "ecmwf",
+     "label": "New method · ECMWF",
+     "world_per_day": 39.0,
+     "messages": [
+      {
+       "at": "2024-10-28T07:49Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 28.2,
+       "towns": [
+        "Picassent",
+        "Oliva",
+        "Xàtiva",
+        "Gandia",
+        "Cullera",
+        "Carlet",
+        "Carcaixent",
+        "Algemesí",
+        "Alzira",
+        "Tavernes de la Valldigna",
+        "Sueca",
+        "Silla"
+       ]
+      },
+      {
+       "at": "2024-10-28T19:49Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": 16.2,
+       "towns": [
+        "Sagunto",
+        "Ribarroja del Turia",
+        "La Pobla de Vallbona",
+        "Paterna",
+        "Paiporta",
+        "Moncada",
+        "Mislata",
+        "Manises",
+        "Llíria",
+        "L'Eliana",
+        "Quart de Poblet",
+        "Xirivella",
+        "Catarroja",
+        "Burjassot",
+        "Bétera",
+        "Benetússer",
+        "Alfafar",
+        "Aldaia",
+        "Albal",
+        "Alaquàs",
+        "Grao de Murviedro",
+        "Valencia",
+        "Torrent",
+        "Requena"
+       ]
+      },
+      {
+       "at": "2024-10-31T00:42Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -36.7,
+       "towns": [
+        "Xàtiva",
+        "Carcaixent",
+        "Picassent",
+        "Oliva",
+        "Gandia",
+        "Cullera",
+        "Carlet",
+        "Algemesí",
+        "Alzira",
+        "Tavernes de la Valldigna",
+        "Sueca",
+        "Silla",
+        "Sagunto",
+        "Ribarroja del Turia",
+        "La Pobla de Vallbona",
+        "Paterna",
+        "Paiporta",
+        "Moncada",
+        "Mislata",
+        "Manises",
+        "Llíria",
+        "L'Eliana",
+        "Quart de Poblet",
+        "Xirivella",
+        "Catarroja",
+        "Burjassot",
+        "Bétera",
+        "Benetússer",
+        "Alfafar",
+        "Aldaia",
+        "Albal",
+        "Alaquàs",
+        "Grao de Murviedro",
+        "Valencia",
+        "Torrent",
+        "Requena"
+       ]
+      }
+     ],
+     "warned_h_before": 28.2
+    },
+    {
+     "key": "either",
+     "label": "New method · either model",
+     "world_per_day": 85.8,
+     "messages": [
+      {
+       "at": "2024-10-28T07:49Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 28.2,
+       "towns": [
+        "Picassent",
+        "Oliva",
+        "Xàtiva",
+        "Gandia",
+        "Cullera",
+        "Carlet",
+        "Carcaixent",
+        "Algemesí",
+        "Alzira",
+        "Tavernes de la Valldigna",
+        "Sueca",
+        "Silla"
+       ]
+      },
+      {
+       "at": "2024-10-28T15:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": 20.2,
+       "towns": [
+        "Sagunto",
+        "Ribarroja del Turia",
+        "La Pobla de Vallbona",
+        "Paterna",
+        "Paiporta",
+        "Moncada",
+        "Mislata",
+        "Manises",
+        "Llíria",
+        "L'Eliana",
+        "Quart de Poblet",
+        "Xirivella",
+        "Catarroja",
+        "Burjassot",
+        "Bétera",
+        "Benetússer",
+        "Alfafar",
+        "Aldaia",
+        "Albal",
+        "Alaquàs",
+        "Grao de Murviedro",
+        "Valencia",
+        "Torrent"
+       ]
+      },
+      {
+       "at": "2024-10-28T21:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": 14.2,
+       "towns": [
+        "Requena",
+        "Xàtiva",
+        "Carcaixent"
+       ]
+      },
+      {
+       "at": "2024-10-31T00:42Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -36.7,
+       "towns": [
+        "Xàtiva",
+        "Carcaixent",
+        "Picassent",
+        "Oliva",
+        "Gandia",
+        "Cullera",
+        "Carlet",
+        "Algemesí",
+        "Alzira",
+        "Tavernes de la Valldigna",
+        "Sueca",
+        "Silla",
+        "Sagunto",
+        "Ribarroja del Turia",
+        "La Pobla de Vallbona",
+        "Paterna",
+        "Paiporta",
+        "Moncada",
+        "Mislata",
+        "Manises",
+        "Llíria",
+        "L'Eliana",
+        "Quart de Poblet",
+        "Xirivella",
+        "Catarroja",
+        "Burjassot",
+        "Bétera",
+        "Benetússer",
+        "Alfafar",
+        "Aldaia",
+        "Albal",
+        "Alaquàs",
+        "Grao de Murviedro",
+        "Valencia",
+        "Torrent",
+        "Requena"
+       ]
+      }
+     ],
+     "warned_h_before": 28.2
+    },
+    {
+     "key": "both",
+     "label": "New method · both must agree",
+     "world_per_day": 14.4,
+     "messages": [],
+     "warned_h_before": null
+    }
+   ]
+  }
+ ]
+}
