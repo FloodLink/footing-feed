@@ -52,7 +52,7 @@ DEAD_BAND = 0.8
 VARIANTS = ("gfs", "ecmwf", "either", "both")
 
 
-def get(url, rng=None, tries=12):      # the ECMWF bucket answers 503 to about half the requests at busy times (21 Dec)
+def get(url, rng=None, tries=int(os.environ.get("FEED_TRIES", 12))):   # the ECMWF bucket answers 503 to about half the requests at busy times (21 Dec); past-flood runs use fewer tries and a second pass
     h = {"User-Agent": "footing-feed (FloodLink stages replay)"}
     if rng: h["Range"] = f"bytes={rng[0]}-{rng[1]}"
     for k in range(tries):
