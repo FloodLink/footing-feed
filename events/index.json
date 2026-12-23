@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:42Z",
+ "updated": "2026-12-23T11:23Z",
  "floods": [
   {
    "id": "valencia_2024",
@@ -13078,6 +13078,601 @@
     53.451057,
     -8.057214,
     53.767912
+   ]
+  },
+  {
+   "id": "EMSR721",
+   "name": "Lombardy, Italy",
+   "date": "2024-05-14",
+   "country": "Italy",
+   "ref": "2024-05-14T00:00Z",
+   "note": "Copernicus EMS EMSR721 (activated 2024-05-16 15:29 UTC). Hours are counted from the EMS event date, 00 UTC.",
+   "set": "more",
+   "region": "flood area",
+   "from": "2024-05-11T00:00Z",
+   "to": "2024-05-17T00:00Z",
+   "region_towns": 67,
+   "methods": [
+    {
+     "key": "ontime",
+     "label": "Today's rules, on time (GFS)",
+     "world_per_day": 38.3,
+     "messages": [
+      {
+       "at": "2024-05-14T18:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": -18.1,
+       "towns": [
+        "Saronno"
+       ]
+      },
+      {
+       "at": "2024-05-14T18:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": -18.1,
+       "towns": [
+        "Como"
+       ]
+      }
+     ],
+     "warned_h_before": -18.1,
+     "town_first": {
+      "Saronno": -18.1,
+      "Como": -18.1
+     }
+    },
+    {
+     "key": "gfs",
+     "label": "New method · GFS",
+     "world_per_day": 75.5,
+     "messages": [
+      {
+       "at": "2024-05-13T21:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 2.2,
+       "towns": [
+        "Saronno"
+       ]
+      },
+      {
+       "at": "2024-05-13T21:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 2.2,
+       "towns": [
+        "Como"
+       ]
+      },
+      {
+       "at": "2024-05-16T03:45Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -51.8,
+       "towns": [
+        "Como"
+       ]
+      },
+      {
+       "at": "2024-05-16T15:45Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -63.8,
+       "towns": [
+        "Saronno"
+       ]
+      }
+     ],
+     "warned_h_before": 2.2,
+     "town_first": {
+      "Saronno": 2.2,
+      "Como": 2.2
+     }
+    },
+    {
+     "key": "ecmwf",
+     "label": "New method · ECMWF",
+     "world_per_day": 28.0,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "either",
+     "label": "New method · either model",
+     "world_per_day": 99.8,
+     "messages": [
+      {
+       "at": "2024-05-13T19:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 4.2,
+       "towns": [
+        "Saronno"
+       ]
+      },
+      {
+       "at": "2024-05-13T19:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 4.2,
+       "towns": [
+        "Como"
+       ]
+      },
+      {
+       "at": "2024-05-14T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -3.8,
+       "towns": [
+        "Melzo",
+        "Gorgonzola",
+        "Cassano d'Adda"
+       ]
+      },
+      {
+       "at": "2024-05-14T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -3.8,
+       "towns": [
+        "Treviglio"
+       ]
+      },
+      {
+       "at": "2024-05-14T03:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -3.8,
+       "towns": [
+        "Mariano Comense",
+        "Erba",
+        "Cantù"
+       ]
+      },
+      {
+       "at": "2024-05-14T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -3.8,
+       "towns": [
+        "Crema"
+       ]
+      },
+      {
+       "at": "2024-05-14T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -3.8,
+       "towns": [
+        "Seveso",
+        "Seregno",
+        "Meda",
+        "Giussano",
+        "Cesano Maderno",
+        "Carate Brianza",
+        "Arcore"
+       ]
+      },
+      {
+       "at": "2024-05-14T09:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -9.8,
+       "towns": [
+        "Como"
+       ]
+      },
+      {
+       "at": "2024-05-14T15:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -15.8,
+       "towns": [
+        "Saronno"
+       ]
+      },
+      {
+       "at": "2024-05-16T03:45Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -51.8,
+       "towns": [
+        "Como",
+        "Mariano Comense",
+        "Erba",
+        "Cantù"
+       ]
+      },
+      {
+       "at": "2024-05-16T19:49Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -67.8,
+       "towns": [
+        "Saronno"
+       ]
+      }
+     ],
+     "warned_h_before": 4.2,
+     "town_first": {
+      "Saronno": 4.2,
+      "Como": 4.2,
+      "Melzo": -3.8,
+      "Gorgonzola": -3.8,
+      "Cassano d'Adda": -3.8,
+      "Treviglio": -3.8,
+      "Mariano Comense": -3.8,
+      "Erba": -3.8,
+      "Cantù": -3.8,
+      "Crema": -3.8,
+      "Seveso": -3.8,
+      "Seregno": -3.8,
+      "Meda": -3.8,
+      "Giussano": -3.8,
+      "Cesano Maderno": -3.8,
+      "Carate Brianza": -3.8,
+      "Arcore": -3.8
+     }
+    },
+    {
+     "key": "both",
+     "label": "New method · both must agree",
+     "world_per_day": 7.5,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    }
+   ],
+   "runs": {
+    "gfs": 32,
+    "ecmwf": 16
+   },
+   "towns": [
+    [
+     "Arcore",
+     45.6268,
+     9.3245
+    ],
+    [
+     "Arese",
+     45.5505,
+     9.0774
+    ],
+    [
+     "Bareggio",
+     45.4793,
+     8.9979
+    ],
+    [
+     "Bergamo",
+     45.696,
+     9.6672
+    ],
+    [
+     "Bollate",
+     45.5465,
+     9.1205
+    ],
+    [
+     "Bovisio-Masciago",
+     45.6102,
+     9.153
+    ],
+    [
+     "Brera",
+     45.4715,
+     9.1876
+    ],
+    [
+     "Bresso",
+     45.5379,
+     9.1892
+    ],
+    [
+     "Brugherio",
+     45.553,
+     9.2991
+    ],
+    [
+     "Cantù",
+     45.741,
+     9.1308
+    ],
+    [
+     "Carate Brianza",
+     45.6757,
+     9.2372
+    ],
+    [
+     "Caronno Pertusella",
+     45.5978,
+     9.0463
+    ],
+    [
+     "Carugate",
+     45.5498,
+     9.3404
+    ],
+    [
+     "Cassano d'Adda",
+     45.5264,
+     9.5153
+    ],
+    [
+     "Cernusco sul Naviglio",
+     45.5253,
+     9.333
+    ],
+    [
+     "Cesano Boscone",
+     45.4421,
+     9.0945
+    ],
+    [
+     "Cesano Maderno",
+     45.6292,
+     9.1519
+    ],
+    [
+     "Chinatown",
+     45.4817,
+     9.1752
+    ],
+    [
+     "Cinisello Balsamo",
+     45.5582,
+     9.2149
+    ],
+    [
+     "Cologno Monzese",
+     45.53,
+     9.278
+    ],
+    [
+     "Como",
+     45.8082,
+     9.0832
+    ],
+    [
+     "Cormano",
+     45.5492,
+     9.1596
+    ],
+    [
+     "Cornaredo",
+     45.5013,
+     9.0268
+    ],
+    [
+     "Corsico",
+     45.431,
+     9.1109
+    ],
+    [
+     "Crema",
+     45.3626,
+     9.6818
+    ],
+    [
+     "Cusano",
+     45.5519,
+     9.1837
+    ],
+    [
+     "Dalmine",
+     45.6493,
+     9.6062
+    ],
+    [
+     "Desio",
+     45.6183,
+     9.2025
+    ],
+    [
+     "Erba",
+     45.8088,
+     9.2261
+    ],
+    [
+     "Garbagnate Milanese",
+     45.5744,
+     9.0754
+    ],
+    [
+     "Giussano",
+     45.7,
+     9.2089
+    ],
+    [
+     "Gorgonzola",
+     45.5307,
+     9.4053
+    ],
+    [
+     "Lainate",
+     45.5718,
+     9.0268
+    ],
+    [
+     "Limbiate",
+     45.5995,
+     9.1251
+    ],
+    [
+     "Lissone",
+     45.6124,
+     9.2399
+    ],
+    [
+     "Lodi",
+     45.3099,
+     9.5008
+    ],
+    [
+     "Mariano Comense",
+     45.6965,
+     9.1818
+    ],
+    [
+     "Meda",
+     45.6612,
+     9.1534
+    ],
+    [
+     "Melegnano",
+     45.3578,
+     9.3236
+    ],
+    [
+     "Melzo",
+     45.4981,
+     9.4204
+    ],
+    [
+     "Milan",
+     45.4643,
+     9.1895
+    ],
+    [
+     "Monza",
+     45.58,
+     9.2725
+    ],
+    [
+     "Muggiò",
+     45.5888,
+     9.2278
+    ],
+    [
+     "Nerviano",
+     45.5534,
+     8.9792
+    ],
+    [
+     "Nova Milanese",
+     45.5888,
+     9.1979
+    ],
+    [
+     "Novate Milanese",
+     45.5305,
+     9.1395
+    ],
+    [
+     "Paderno Dugnano",
+     45.569,
+     9.1648
+    ],
+    [
+     "Pavia",
+     45.1921,
+     9.1592
+    ],
+    [
+     "Pioltello",
+     45.5015,
+     9.3305
+    ],
+    [
+     "Quarto Oggiaro",
+     45.5131,
+     9.1434
+    ],
+    [
+     "Rho",
+     45.5324,
+     9.0402
+    ],
+    [
+     "Romano Banco",
+     45.4231,
+     9.1071
+    ],
+    [
+     "Romano di Lombardia",
+     45.5208,
+     9.7544
+    ],
+    [
+     "Rozzano",
+     45.3819,
+     9.1559
+    ],
+    [
+     "San Donato Milanese",
+     45.4105,
+     9.2684
+    ],
+    [
+     "San Giuliano Milanese",
+     45.394,
+     9.2911
+    ],
+    [
+     "Saronno",
+     45.6251,
+     9.0352
+    ],
+    [
+     "Segrate",
+     45.4918,
+     9.2981
+    ],
+    [
+     "Senago",
+     45.5756,
+     9.1262
+    ],
+    [
+     "Seregno",
+     45.65,
+     9.2055
+    ],
+    [
+     "Seriate",
+     45.6853,
+     9.7249
+    ],
+    [
+     "Sesto San Giovanni",
+     45.5333,
+     9.2258
+    ],
+    [
+     "Seveso",
+     45.6467,
+     9.143
+    ],
+    [
+     "Treviglio",
+     45.5208,
+     9.591
+    ],
+    [
+     "Trezzano sul Naviglio",
+     45.4221,
+     9.0634
+    ],
+    [
+     "Vimercate",
+     45.6155,
+     9.368
+    ],
+    [
+     "Vimodrone",
+     45.5146,
+     9.2877
+    ]
+   ],
+   "box": [
+    9.227597,
+    45.424734,
+    9.517869,
+    45.593553
    ]
   }
  ]
