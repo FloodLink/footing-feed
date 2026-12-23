@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:47Z",
+ "updated": "2026-12-23T18:13Z",
  "floods": [
   {
    "id": "valencia_2024",
@@ -21353,6 +21353,128 @@
     45.164671,
     19.447356,
     45.92181
+   ]
+  },
+  {
+   "id": "EMSR768",
+   "name": "Croatia and Slovenia",
+   "date": "2024-10-04",
+   "country": "Slovenia / Croatia",
+   "ref": "2024-10-04T00:00Z",
+   "note": "Copernicus EMS EMSR768 (activated 2024-10-04 09:35 UTC). Hours are counted from the EMS event date, 00 UTC.",
+   "set": "more",
+   "region": "flood area",
+   "from": "2024-10-01T00:00Z",
+   "to": "2024-10-07T00:00Z",
+   "region_towns": 11,
+   "methods": [
+    {
+     "key": "ontime",
+     "label": "Today's rules, on time (GFS)",
+     "world_per_day": 45.0,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "gfs",
+     "label": "New method · GFS",
+     "world_per_day": 89.0,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "ecmwf",
+     "label": "New method · ECMWF",
+     "world_per_day": 54.7,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "either",
+     "label": "New method · either model",
+     "world_per_day": 140.5,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "both",
+     "label": "New method · both must agree",
+     "world_per_day": 10.5,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    }
+   ],
+   "runs": {
+    "gfs": 32,
+    "ecmwf": 31
+   },
+   "towns": [
+    [
+     "Cazin",
+     44.9669,
+     15.9431
+    ],
+    [
+     "Centar",
+     45.8131,
+     15.9775
+    ],
+    [
+     "Karlovac",
+     45.4917,
+     15.55
+    ],
+    [
+     "Novo Mesto",
+     45.804,
+     15.1689
+    ],
+    [
+     "Samobor",
+     45.8031,
+     15.7181
+    ],
+    [
+     "Sesvete",
+     45.8311,
+     16.1164
+    ],
+    [
+     "Sisak",
+     45.4661,
+     16.3775
+    ],
+    [
+     "Velika Gorica",
+     45.7125,
+     16.0756
+    ],
+    [
+     "Velika Kladuša",
+     45.185,
+     15.8058
+    ],
+    [
+     "Zagreb",
+     45.8144,
+     15.978
+    ],
+    [
+     "Zaprešić",
+     45.8564,
+     15.8078
+    ]
+   ],
+   "box": [
+    14.988557,
+    45.204322,
+    16.415345,
+    45.655409
    ]
   }
  ]
