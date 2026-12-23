@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:47Z",
+ "updated": "2026-12-23T15:16Z",
  "floods": [
   {
    "id": "valencia_2024",
@@ -20067,6 +20067,347 @@
     51.577284,
     14.772969,
     52.15739
+   ]
+  },
+  {
+   "id": "EMSR757",
+   "name": "March, Morava Basins, Slovakia",
+   "date": "2024-09-13",
+   "country": "Slovakia",
+   "ref": "2024-09-13T00:00Z",
+   "note": "Copernicus EMS EMSR757 (activated 2024-09-13 15:59 UTC). Hours are counted from the EMS event date, 00 UTC.",
+   "set": "more",
+   "region": "flood area",
+   "from": "2024-09-10T00:00Z",
+   "to": "2024-09-16T00:00Z",
+   "region_towns": 27,
+   "methods": [
+    {
+     "key": "ontime",
+     "label": "Today's rules, on time (GFS)",
+     "world_per_day": 50.8,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "gfs",
+     "label": "New method · GFS",
+     "world_per_day": 95.0,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "ecmwf",
+     "label": "New method · ECMWF",
+     "world_per_day": 79.7,
+     "messages": [
+      {
+       "at": "2024-09-12T19:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 4.2,
+       "towns": [
+        "Trnava"
+       ]
+      },
+      {
+       "at": "2024-09-12T19:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 4.2,
+       "towns": [
+        "Břeclav"
+       ]
+      },
+      {
+       "at": "2024-09-13T07:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -7.8,
+       "towns": [
+        "Uherské Hradiště"
+       ]
+      },
+      {
+       "at": "2024-09-13T07:49Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -7.8,
+       "towns": [
+        "Skalica",
+        "Senica"
+       ]
+      },
+      {
+       "at": "2024-09-13T07:49Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -7.8,
+       "towns": [
+        "Hodonín"
+       ]
+      },
+      {
+       "at": "2024-09-14T19:49Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -43.8,
+       "towns": [
+        "Trnava",
+        "Skalica",
+        "Senica"
+       ]
+      },
+      {
+       "at": "2024-09-15T12:42Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -60.7,
+       "towns": [
+        "Břeclav",
+        "Hodonín"
+       ]
+      }
+     ],
+     "warned_h_before": 4.2,
+     "town_first": {
+      "Trnava": 4.2,
+      "Břeclav": 4.2,
+      "Uherské Hradiště": -7.8,
+      "Skalica": -7.8,
+      "Senica": -7.8,
+      "Hodonín": -7.8
+     }
+    },
+    {
+     "key": "either",
+     "label": "New method · either model",
+     "world_per_day": 161.8,
+     "messages": [
+      {
+       "at": "2024-09-12T19:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 4.2,
+       "towns": [
+        "Trnava"
+       ]
+      },
+      {
+       "at": "2024-09-12T19:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 4.2,
+       "towns": [
+        "Břeclav"
+       ]
+      },
+      {
+       "at": "2024-09-13T07:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -7.8,
+       "towns": [
+        "Uherské Hradiště"
+       ]
+      },
+      {
+       "at": "2024-09-13T07:49Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -7.8,
+       "towns": [
+        "Skalica",
+        "Senica"
+       ]
+      },
+      {
+       "at": "2024-09-13T07:49Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -7.8,
+       "towns": [
+        "Hodonín"
+       ]
+      },
+      {
+       "at": "2024-09-15T12:42Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -60.7,
+       "towns": [
+        "Břeclav",
+        "Hodonín"
+       ]
+      }
+     ],
+     "warned_h_before": 4.2,
+     "town_first": {
+      "Trnava": 4.2,
+      "Břeclav": 4.2,
+      "Uherské Hradiště": -7.8,
+      "Skalica": -7.8,
+      "Senica": -7.8,
+      "Hodonín": -7.8
+     }
+    },
+    {
+     "key": "both",
+     "label": "New method · both must agree",
+     "world_per_day": 22.3,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    }
+   ],
+   "runs": {
+    "gfs": 32,
+    "ecmwf": 31
+   },
+   "towns": [
+    [
+     "Bratislava",
+     48.1482,
+     17.1067
+    ],
+    [
+     "Břeclav",
+     48.759,
+     16.882
+    ],
+    [
+     "Devínska Nová Ves",
+     48.2071,
+     16.9786
+    ],
+    [
+     "Dlhé diely",
+     48.1545,
+     17.0461
+    ],
+    [
+     "Dunajská Streda",
+     47.9927,
+     17.6121
+    ],
+    [
+     "Dúbravka",
+     48.1887,
+     17.0352
+    ],
+    [
+     "Galanta",
+     48.19,
+     17.7275
+    ],
+    [
+     "Hlohovec",
+     48.4317,
+     17.8031
+    ],
+    [
+     "Hodonín",
+     48.8489,
+     17.1324
+    ],
+    [
+     "Karlova Ves",
+     48.1534,
+     17.0552
+    ],
+    [
+     "Malacky",
+     48.436,
+     17.0219
+    ],
+    [
+     "Mosonmagyaróvár",
+     47.8679,
+     17.2699
+    ],
+    [
+     "Nové Mesto nad Váhom",
+     48.7576,
+     17.8309
+    ],
+    [
+     "Petržalka",
+     48.1233,
+     17.1287
+    ],
+    [
+     "Pezinok",
+     48.2899,
+     17.2666
+    ],
+    [
+     "Piešťany",
+     48.5948,
+     17.8259
+    ],
+    [
+     "Podunajské Biskupice",
+     48.1325,
+     17.2096
+    ],
+    [
+     "Senec",
+     48.2195,
+     17.4004
+    ],
+    [
+     "Senica",
+     48.6792,
+     17.367
+    ],
+    [
+     "Sereď",
+     48.2912,
+     17.7333
+    ],
+    [
+     "Skalica",
+     48.8449,
+     17.2264
+    ],
+    [
+     "Staré Mesto",
+     48.1504,
+     17.09
+    ],
+    [
+     "Trnava",
+     48.3777,
+     17.586
+    ],
+    [
+     "Uherské Hradiště",
+     49.0697,
+     17.4597
+    ],
+    [
+     "Uherský Brod",
+     49.0251,
+     17.6471
+    ],
+    [
+     "Vrakuňa",
+     48.1383,
+     17.2087
+    ],
+    [
+     "Šaľa",
+     48.1513,
+     17.8806
+    ]
+   ],
+   "box": [
+    16.817283,
+    48.039548,
+    17.635384,
+    48.902049
    ]
   }
  ]
