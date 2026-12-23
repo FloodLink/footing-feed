@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:13Z",
+ "updated": "2026-12-23T13:42Z",
  "floods": [
   {
    "id": "valencia_2024",
@@ -15308,6 +15308,78 @@
     47.681185,
     13.78735,
     49.853404
+   ]
+  },
+  {
+   "id": "EMSR753",
+   "name": "Borno, Nigeria",
+   "date": "2024-09-10",
+   "country": "Nigeria",
+   "ref": "2024-09-10T00:00Z",
+   "note": "Copernicus EMS EMSR753 (activated 2024-09-10 15:04 UTC). Hours are counted from the EMS event date, 00 UTC.",
+   "set": "more",
+   "region": "flood area",
+   "from": "2024-09-07T00:00Z",
+   "to": "2024-09-13T00:00Z",
+   "region_towns": 1,
+   "methods": [
+    {
+     "key": "ontime",
+     "label": "Today's rules, on time (GFS)",
+     "world_per_day": 58.2,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "gfs",
+     "label": "New method · GFS",
+     "world_per_day": 102.3,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "ecmwf",
+     "label": "New method · ECMWF",
+     "world_per_day": 73.0,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "either",
+     "label": "New method · either model",
+     "world_per_day": 162.8,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "both",
+     "label": "New method · both must agree",
+     "world_per_day": 19.2,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    }
+   ],
+   "runs": {
+    "gfs": 32,
+    "ecmwf": 25
+   },
+   "towns": [
+    [
+     "Maiduguri",
+     11.8469,
+     13.1571
+    ]
+   ],
+   "box": [
+    13.115377,
+    11.716951,
+    13.296228,
+    11.89568
    ]
   }
  ]
