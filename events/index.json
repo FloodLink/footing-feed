@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:23Z",
+ "updated": "2026-12-23T12:05Z",
  "floods": [
   {
    "id": "valencia_2024",
@@ -13673,6 +13673,298 @@
     45.424734,
     9.517869,
     45.593553
+   ]
+  },
+  {
+   "id": "EMSR722",
+   "name": "Saarland region, Germany",
+   "date": "2024-05-17",
+   "country": "Germany",
+   "ref": "2024-05-17T00:00Z",
+   "note": "Copernicus EMS EMSR722 (activated 2024-05-17 16:37 UTC). Hours are counted from the EMS event date, 00 UTC.",
+   "set": "more",
+   "region": "flood area",
+   "from": "2024-05-14T00:00Z",
+   "to": "2024-05-20T00:00Z",
+   "region_towns": 33,
+   "methods": [
+    {
+     "key": "ontime",
+     "label": "Today's rules, on time (GFS)",
+     "world_per_day": 37.8,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "gfs",
+     "label": "New method · GFS",
+     "world_per_day": 80.2,
+     "messages": [
+      {
+       "at": "2024-05-17T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -9.8,
+       "towns": [
+        "Merzig",
+        "Losheim",
+        "Beckingen",
+        "Schmelz"
+       ]
+      },
+      {
+       "at": "2024-05-18T21:45Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -45.8,
+       "towns": [
+        "Merzig",
+        "Losheim",
+        "Beckingen",
+        "Schmelz"
+       ]
+      }
+     ],
+     "warned_h_before": -9.8,
+     "town_first": {
+      "Merzig": -9.8,
+      "Losheim": -9.8,
+      "Beckingen": -9.8,
+      "Schmelz": -9.8
+     }
+    },
+    {
+     "key": "ecmwf",
+     "label": "New method · ECMWF",
+     "world_per_day": 28.2,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "either",
+     "label": "New method · either model",
+     "world_per_day": 107.5,
+     "messages": [
+      {
+       "at": "2024-05-17T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -9.8,
+       "towns": [
+        "Merzig",
+        "Losheim",
+        "Beckingen",
+        "Schmelz"
+       ]
+      },
+      {
+       "at": "2024-05-18T19:49Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -43.8,
+       "towns": [
+        "Merzig",
+        "Losheim",
+        "Beckingen",
+        "Schmelz"
+       ]
+      }
+     ],
+     "warned_h_before": -9.8,
+     "town_first": {
+      "Merzig": -9.8,
+      "Losheim": -9.8,
+      "Beckingen": -9.8,
+      "Schmelz": -9.8
+     }
+    },
+    {
+     "key": "both",
+     "label": "New method · both must agree",
+     "world_per_day": 6.2,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    }
+   ],
+   "runs": {
+    "gfs": 32,
+    "ecmwf": 17
+   },
+   "towns": [
+    [
+     "Beckingen",
+     49.4,
+     6.7
+    ],
+    [
+     "Bexbach",
+     49.3462,
+     7.2553
+    ],
+    [
+     "Blieskastel",
+     49.2372,
+     7.2562
+    ],
+    [
+     "Dillingen",
+     49.3556,
+     6.7278
+    ],
+    [
+     "Eppelborn",
+     49.4,
+     6.9667
+    ],
+    [
+     "Forbach",
+     49.1885,
+     6.8925
+    ],
+    [
+     "Heusweiler",
+     49.3363,
+     6.9304
+    ],
+    [
+     "Homburg",
+     49.3264,
+     7.3387
+    ],
+    [
+     "Idar-Oberstein",
+     49.7144,
+     7.3078
+    ],
+    [
+     "Illingen",
+     49.3736,
+     7.0476
+    ],
+    [
+     "Konz",
+     49.7004,
+     6.5765
+    ],
+    [
+     "Lebach",
+     49.4112,
+     6.9099
+    ],
+    [
+     "Losheim",
+     49.5099,
+     6.7455
+    ],
+    [
+     "Merzig",
+     49.4433,
+     6.6387
+    ],
+    [
+     "Neunkirchen",
+     49.3445,
+     7.1805
+    ],
+    [
+     "Ottweiler",
+     49.4013,
+     7.1642
+    ],
+    [
+     "Püttlingen",
+     49.2855,
+     6.8872
+    ],
+    [
+     "Riegelsberg",
+     49.3,
+     6.9333
+    ],
+    [
+     "Saarbrücken",
+     49.2326,
+     7.0098
+    ],
+    [
+     "Saarlouis",
+     49.3137,
+     6.7515
+    ],
+    [
+     "Saint-Avold",
+     49.1046,
+     6.704
+    ],
+    [
+     "Sankt Ingbert",
+     49.277,
+     7.1167
+    ],
+    [
+     "Sankt Wendel",
+     49.4663,
+     7.1681
+    ],
+    [
+     "Sarreguemines",
+     49.1099,
+     7.0675
+    ],
+    [
+     "Schiffweiler",
+     49.3667,
+     7.1333
+    ],
+    [
+     "Schmelz",
+     49.4333,
+     6.85
+    ],
+    [
+     "Schwalbach",
+     49.3,
+     6.8167
+    ],
+    [
+     "Sulzbach",
+     49.2988,
+     7.057
+    ],
+    [
+     "Trier",
+     49.7557,
+     6.6394
+    ],
+    [
+     "Völklingen",
+     49.2516,
+     6.8587
+    ],
+    [
+     "Wadern",
+     49.5412,
+     6.8877
+    ],
+    [
+     "Wadgassen",
+     49.2667,
+     6.7833
+    ],
+    [
+     "Zweibrücken",
+     49.2469,
+     7.3698
+    ]
+   ],
+   "box": [
+    6.538903,
+    49.11228,
+    7.328994,
+    49.571674
    ]
   }
  ]
