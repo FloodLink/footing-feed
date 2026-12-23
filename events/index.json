@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:10Z",
+ "updated": "2026-12-23T16:36Z",
  "floods": [
   {
    "id": "valencia_2024",
@@ -20882,6 +20882,168 @@
     47.602257,
     19.208957,
     47.853872
+   ]
+  },
+  {
+   "id": "EMSR761",
+   "name": "Dresden, Germany",
+   "date": "2024-09-18",
+   "country": "Germany",
+   "ref": "2024-09-18T00:00Z",
+   "note": "Copernicus EMS EMSR761 (activated 2024-09-18 13:00 UTC). Hours are counted from the EMS event date, 00 UTC.",
+   "set": "more",
+   "region": "flood area",
+   "from": "2024-09-15T00:00Z",
+   "to": "2024-09-21T00:00Z",
+   "region_towns": 19,
+   "methods": [
+    {
+     "key": "ontime",
+     "label": "Today's rules, on time (GFS)",
+     "world_per_day": 46.2,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "gfs",
+     "label": "New method · GFS",
+     "world_per_day": 99.7,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "ecmwf",
+     "label": "New method · ECMWF",
+     "world_per_day": 58.0,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "either",
+     "label": "New method · either model",
+     "world_per_day": 150.8,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "both",
+     "label": "New method · both must agree",
+     "world_per_day": 21.3,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    }
+   ],
+   "runs": {
+    "gfs": 32,
+    "ecmwf": 30
+   },
+   "towns": [
+    [
+     "Blasewitz",
+     51.053,
+     13.7983
+    ],
+    [
+     "Coswig",
+     51.132,
+     13.5831
+    ],
+    [
+     "Dresden",
+     51.0509,
+     13.7383
+    ],
+    [
+     "Děčín",
+     50.7822,
+     14.2148
+    ],
+    [
+     "Freiberg",
+     50.9109,
+     13.3388
+    ],
+    [
+     "Freital",
+     51.0017,
+     13.6488
+    ],
+    [
+     "Gorbitz",
+     51.0455,
+     13.6611
+    ],
+    [
+     "Großenhain",
+     51.2895,
+     13.5335
+    ],
+    [
+     "Heidenau",
+     50.9722,
+     13.8674
+    ],
+    [
+     "Kamenz",
+     51.268,
+     14.0937
+    ],
+    [
+     "Klotzsche",
+     51.1105,
+     13.7686
+    ],
+    [
+     "Leuben",
+     51.0112,
+     13.8203
+    ],
+    [
+     "Loschwitz",
+     51.0539,
+     13.8139
+    ],
+    [
+     "Löbtau",
+     51.0436,
+     13.6944
+    ],
+    [
+     "Meissen",
+     51.1616,
+     13.4737
+    ],
+    [
+     "Pirna",
+     50.9584,
+     13.937
+    ],
+    [
+     "Radeberg",
+     51.1111,
+     13.912
+    ],
+    [
+     "Radebeul",
+     51.1065,
+     13.6605
+    ],
+    [
+     "Äußere Neustadt",
+     51.0686,
+     13.7559
+    ]
+   ],
+   "box": [
+    13.547458,
+    50.937858,
+    13.98981,
+    51.181229
    ]
   }
  ]
