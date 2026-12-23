@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:13Z",
+ "updated": "2026-12-23T18:39Z",
  "floods": [
   {
    "id": "valencia_2024",
@@ -21475,6 +21475,877 @@
     45.204322,
     16.415345,
     45.655409
+   ]
+  },
+  {
+   "id": "EMSR771",
+   "name": "Emilia- Romagna, Italy",
+   "date": "2024-10-20",
+   "country": "Italy",
+   "ref": "2024-10-20T00:00Z",
+   "note": "Copernicus EMS EMSR771 (activated 2024-10-20 08:24 UTC). Hours are counted from the EMS event date, 00 UTC.",
+   "set": "more",
+   "region": "flood area",
+   "from": "2024-10-17T00:00Z",
+   "to": "2024-10-23T00:00Z",
+   "region_towns": 39,
+   "methods": [
+    {
+     "key": "ontime",
+     "label": "Today's rules, on time (GFS)",
+     "world_per_day": 46.3,
+     "messages": [
+      {
+       "at": "2024-10-17T18:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": 53.9,
+       "towns": [
+        "Zola Predosa",
+        "San Lazzaro",
+        "San Giovanni in Persiceto",
+        "Castel Maggiore",
+        "Casalecchio di Reno",
+        "Bologna"
+       ]
+      },
+      {
+       "at": "2024-10-17T18:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": 53.9,
+       "towns": [
+        "Vignola",
+        "Castelfranco Emilia"
+       ]
+      },
+      {
+       "at": "2024-10-17T18:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": 53.9,
+       "towns": [
+        "Ferrara",
+        "Cento"
+       ]
+      },
+      {
+       "at": "2024-10-19T09:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": 14.9,
+       "towns": [
+        "Legnago"
+       ]
+      },
+      {
+       "at": "2024-10-19T09:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": 14.9,
+       "towns": [
+        "Mirandola"
+       ]
+      },
+      {
+       "at": "2024-10-19T12:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": 11.9,
+       "towns": [
+        "Rovigo"
+       ]
+      }
+     ],
+     "warned_h_before": 53.9,
+     "town_first": {
+      "Zola Predosa": 53.9,
+      "San Lazzaro": 53.9,
+      "San Giovanni in Persiceto": 53.9,
+      "Castel Maggiore": 53.9,
+      "Casalecchio di Reno": 53.9,
+      "Bologna": 53.9,
+      "Vignola": 53.9,
+      "Castelfranco Emilia": 53.9,
+      "Ferrara": 53.9,
+      "Cento": 53.9,
+      "Legnago": 14.9,
+      "Mirandola": 14.9,
+      "Rovigo": 11.9
+     }
+    },
+    {
+     "key": "gfs",
+     "label": "New method · GFS",
+     "world_per_day": 85.8,
+     "messages": [
+      {
+       "at": "2024-10-17T15:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 56.2,
+       "towns": [
+        "San Lazzaro",
+        "San Giovanni in Persiceto",
+        "Castel Maggiore",
+        "Casalecchio di Reno",
+        "Bologna",
+        "Zola Predosa"
+       ]
+      },
+      {
+       "at": "2024-10-17T15:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 56.2,
+       "towns": [
+        "Ferrara",
+        "Cento"
+       ]
+      },
+      {
+       "at": "2024-10-17T15:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 56.2,
+       "towns": [
+        "Castelfranco Emilia",
+        "Vignola"
+       ]
+      },
+      {
+       "at": "2024-10-18T21:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 26.2,
+       "towns": [
+        "Viadana",
+        "Suzzara"
+       ]
+      },
+      {
+       "at": "2024-10-18T21:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": 26.2,
+       "towns": [
+        "San Lazzaro"
+       ]
+      },
+      {
+       "at": "2024-10-19T03:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": 20.2,
+       "towns": [
+        "San Giovanni in Persiceto"
+       ]
+      },
+      {
+       "at": "2024-10-19T03:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": 20.2,
+       "towns": [
+        "Ferrara",
+        "Cento"
+       ]
+      },
+      {
+       "at": "2024-10-19T03:45Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": 20.2,
+       "towns": [
+        "Castelfranco Emilia",
+        "Vignola"
+       ]
+      },
+      {
+       "at": "2024-10-19T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 20.2,
+       "towns": [
+        "Legnago"
+       ]
+      },
+      {
+       "at": "2024-10-19T09:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": 14.2,
+       "towns": [
+        "Mantova"
+       ]
+      },
+      {
+       "at": "2024-10-19T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 14.2,
+       "towns": [
+        "Mirandola"
+       ]
+      },
+      {
+       "at": "2024-10-19T09:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": 14.2,
+       "towns": [
+        "Villafranca di Verona"
+       ]
+      },
+      {
+       "at": "2024-10-20T15:45Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -15.8,
+       "towns": [
+        "San Lazzaro",
+        "San Giovanni in Persiceto",
+        "Castel Maggiore",
+        "Casalecchio di Reno",
+        "Bologna",
+        "Zola Predosa"
+       ]
+      },
+      {
+       "at": "2024-10-20T15:45Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -15.8,
+       "towns": [
+        "Ferrara",
+        "Cento"
+       ]
+      },
+      {
+       "at": "2024-10-20T21:45Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -21.8,
+       "towns": [
+        "Viadana",
+        "Suzzara",
+        "Mantova"
+       ]
+      },
+      {
+       "at": "2024-10-20T21:45Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -21.8,
+       "towns": [
+        "Mirandola"
+       ]
+      },
+      {
+       "at": "2024-10-20T21:45Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -21.8,
+       "towns": [
+        "Legnago",
+        "Villafranca di Verona"
+       ]
+      }
+     ],
+     "warned_h_before": 56.2,
+     "town_first": {
+      "San Lazzaro": 56.2,
+      "San Giovanni in Persiceto": 56.2,
+      "Castel Maggiore": 56.2,
+      "Casalecchio di Reno": 56.2,
+      "Bologna": 56.2,
+      "Zola Predosa": 56.2,
+      "Ferrara": 56.2,
+      "Cento": 56.2,
+      "Castelfranco Emilia": 56.2,
+      "Vignola": 56.2,
+      "Viadana": 26.2,
+      "Suzzara": 26.2,
+      "Legnago": 20.2,
+      "Mantova": 14.2,
+      "Mirandola": 14.2,
+      "Villafranca di Verona": 14.2
+     }
+    },
+    {
+     "key": "ecmwf",
+     "label": "New method · ECMWF",
+     "world_per_day": 47.7,
+     "messages": [
+      {
+       "at": "2024-10-18T19:49Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": 28.2,
+       "towns": [
+        "Sarzana",
+        "La Spezia"
+       ]
+      },
+      {
+       "at": "2024-10-19T12:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 11.3,
+       "towns": [
+        "Forlì"
+       ]
+      },
+      {
+       "at": "2024-10-19T12:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 11.3,
+       "towns": [
+        "Parma"
+       ]
+      },
+      {
+       "at": "2024-10-19T12:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 11.3,
+       "towns": [
+        "Faenza"
+       ]
+      },
+      {
+       "at": "2024-10-21T00:42Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -24.7,
+       "towns": [
+        "Forlì"
+       ]
+      },
+      {
+       "at": "2024-10-21T00:42Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -24.7,
+       "towns": [
+        "Parma"
+       ]
+      },
+      {
+       "at": "2024-10-21T00:42Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -24.7,
+       "towns": [
+        "Faenza"
+       ]
+      }
+     ],
+     "warned_h_before": 11.3,
+     "town_first": {
+      "Forlì": 11.3,
+      "Parma": 11.3,
+      "Faenza": 11.3
+     }
+    },
+    {
+     "key": "either",
+     "label": "New method · either model",
+     "world_per_day": 130.2,
+     "messages": [
+      {
+       "at": "2024-10-17T15:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 56.2,
+       "towns": [
+        "Zola Predosa",
+        "San Lazzaro",
+        "San Giovanni in Persiceto",
+        "Castel Maggiore",
+        "Casalecchio di Reno",
+        "Bologna"
+       ]
+      },
+      {
+       "at": "2024-10-17T15:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 56.2,
+       "towns": [
+        "Ferrara",
+        "Cento"
+       ]
+      },
+      {
+       "at": "2024-10-17T15:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 56.2,
+       "towns": [
+        "Vignola",
+        "Castelfranco Emilia"
+       ]
+      },
+      {
+       "at": "2024-10-18T07:49Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": 40.2,
+       "towns": [
+        "Ferrara"
+       ]
+      },
+      {
+       "at": "2024-10-18T19:49Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": 28.2,
+       "towns": [
+        "Sarzana",
+        "La Spezia"
+       ]
+      },
+      {
+       "at": "2024-10-18T21:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 26.2,
+       "towns": [
+        "Viadana",
+        "Suzzara"
+       ]
+      },
+      {
+       "at": "2024-10-18T21:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": 26.2,
+       "towns": [
+        "San Lazzaro"
+       ]
+      },
+      {
+       "at": "2024-10-19T00:42Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": 23.3,
+       "towns": [
+        "Ferrara",
+        "Cento"
+       ]
+      },
+      {
+       "at": "2024-10-19T00:42Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": 23.3,
+       "towns": [
+        "Vignola",
+        "Castelfranco Emilia"
+       ]
+      },
+      {
+       "at": "2024-10-19T03:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": 20.2,
+       "towns": [
+        "San Giovanni in Persiceto"
+       ]
+      },
+      {
+       "at": "2024-10-19T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 20.2,
+       "towns": [
+        "Ferrara",
+        "Cento"
+       ]
+      },
+      {
+       "at": "2024-10-19T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 20.2,
+       "towns": [
+        "Legnago"
+       ]
+      },
+      {
+       "at": "2024-10-19T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 14.2,
+       "towns": [
+        "Mantova"
+       ]
+      },
+      {
+       "at": "2024-10-19T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 14.2,
+       "towns": [
+        "Mirandola"
+       ]
+      },
+      {
+       "at": "2024-10-19T09:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": 14.2,
+       "towns": [
+        "Villafranca di Verona"
+       ]
+      },
+      {
+       "at": "2024-10-19T12:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 11.3,
+       "towns": [
+        "Forlì"
+       ]
+      },
+      {
+       "at": "2024-10-19T12:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 11.3,
+       "towns": [
+        "Parma"
+       ]
+      },
+      {
+       "at": "2024-10-19T12:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 11.3,
+       "towns": [
+        "Faenza"
+       ]
+      },
+      {
+       "at": "2024-10-20T12:42Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -12.7,
+       "towns": [
+        "Zola Predosa",
+        "San Lazzaro",
+        "San Giovanni in Persiceto",
+        "Castel Maggiore",
+        "Casalecchio di Reno",
+        "Bologna"
+       ]
+      },
+      {
+       "at": "2024-10-20T12:42Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -12.7,
+       "towns": [
+        "Ferrara",
+        "Cento"
+       ]
+      },
+      {
+       "at": "2024-10-20T19:49Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -19.8,
+       "towns": [
+        "Mantova"
+       ]
+      },
+      {
+       "at": "2024-10-20T19:49Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -19.8,
+       "towns": [
+        "Mirandola"
+       ]
+      },
+      {
+       "at": "2024-10-20T19:49Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -19.8,
+       "towns": [
+        "Legnago",
+        "Villafranca di Verona"
+       ]
+      },
+      {
+       "at": "2024-10-21T00:42Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -24.7,
+       "towns": [
+        "Forlì"
+       ]
+      },
+      {
+       "at": "2024-10-21T00:42Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -24.7,
+       "towns": [
+        "Parma"
+       ]
+      },
+      {
+       "at": "2024-10-21T00:42Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -24.7,
+       "towns": [
+        "Faenza"
+       ]
+      }
+     ],
+     "warned_h_before": 56.2,
+     "town_first": {
+      "Zola Predosa": 56.2,
+      "San Lazzaro": 56.2,
+      "San Giovanni in Persiceto": 56.2,
+      "Castel Maggiore": 56.2,
+      "Casalecchio di Reno": 56.2,
+      "Bologna": 56.2,
+      "Ferrara": 56.2,
+      "Cento": 56.2,
+      "Vignola": 56.2,
+      "Castelfranco Emilia": 56.2,
+      "Viadana": 26.2,
+      "Suzzara": 26.2,
+      "Legnago": 20.2,
+      "Mantova": 14.2,
+      "Mirandola": 14.2,
+      "Villafranca di Verona": 14.2,
+      "Forlì": 11.3,
+      "Parma": 11.3,
+      "Faenza": 11.3
+     }
+    },
+    {
+     "key": "both",
+     "label": "New method · both must agree",
+     "world_per_day": 10.5,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    }
+   ],
+   "runs": {
+    "gfs": 32,
+    "ecmwf": 31
+   },
+   "towns": [
+    [
+     "Abano Terme",
+     45.3575,
+     11.7873
+    ],
+    [
+     "Albignasego",
+     45.3471,
+     11.8678
+    ],
+    [
+     "Bologna",
+     44.4938,
+     11.3387
+    ],
+    [
+     "Carpi Centro",
+     44.7824,
+     10.8777
+    ],
+    [
+     "Casalecchio di Reno",
+     44.4756,
+     11.275
+    ],
+    [
+     "Castel Maggiore",
+     44.5771,
+     11.3607
+    ],
+    [
+     "Castelfranco Emilia",
+     44.5945,
+     11.0498
+    ],
+    [
+     "Cento",
+     44.731,
+     11.2872
+    ],
+    [
+     "Correggio",
+     44.7674,
+     10.7835
+    ],
+    [
+     "Cremona",
+     45.1332,
+     10.0213
+    ],
+    [
+     "Este",
+     45.2234,
+     11.6638
+    ],
+    [
+     "Faenza",
+     44.2901,
+     11.8795
+    ],
+    [
+     "Ferrara",
+     44.838,
+     11.6206
+    ],
+    [
+     "Fidenza",
+     44.8669,
+     10.0604
+    ],
+    [
+     "Fiorano",
+     44.5389,
+     10.8117
+    ],
+    [
+     "Forlì",
+     44.2218,
+     12.0414
+    ],
+    [
+     "Formigine",
+     44.5727,
+     10.8474
+    ],
+    [
+     "Imola",
+     44.3592,
+     11.7132
+    ],
+    [
+     "La Spezia",
+     44.103,
+     9.8238
+    ],
+    [
+     "Legnago",
+     45.1936,
+     11.3023
+    ],
+    [
+     "Lugo",
+     44.4214,
+     11.9109
+    ],
+    [
+     "Mantova",
+     45.1603,
+     10.7978
+    ],
+    [
+     "Mirandola",
+     44.8852,
+     11.069
+    ],
+    [
+     "Modena",
+     44.6478,
+     10.9254
+    ],
+    [
+     "Monselice",
+     45.239,
+     11.7498
+    ],
+    [
+     "Parma",
+     44.7993,
+     10.3262
+    ],
+    [
+     "Reggio nell'Emilia",
+     44.6983,
+     10.6312
+    ],
+    [
+     "Rovigo",
+     45.0698,
+     11.7902
+    ],
+    [
+     "Salsomaggiore Terme",
+     44.8159,
+     9.9864
+    ],
+    [
+     "San Giovanni in Persiceto",
+     44.6384,
+     11.1842
+    ],
+    [
+     "San Lazzaro",
+     44.4705,
+     11.4085
+    ],
+    [
+     "Sarzana",
+     44.1118,
+     9.9622
+    ],
+    [
+     "Sassuolo",
+     44.5432,
+     10.7848
+    ],
+    [
+     "Scandiano",
+     44.5983,
+     10.6956
+    ],
+    [
+     "Suzzara",
+     44.9924,
+     10.7441
+    ],
+    [
+     "Viadana",
+     44.9355,
+     10.519
+    ],
+    [
+     "Vignola",
+     44.4838,
+     11.011
+    ],
+    [
+     "Villafranca di Verona",
+     45.3541,
+     10.8446
+    ],
+    [
+     "Zola Predosa",
+     44.4897,
+     11.2183
+    ]
+   ],
+   "box": [
+    10.022329,
+    44.336664,
+    11.907853,
+    45.127723
    ]
   }
  ]
