@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:05Z",
+ "updated": "2026-12-23T12:38Z",
  "floods": [
   {
    "id": "valencia_2024",
@@ -13965,6 +13965,78 @@
     49.11228,
     7.328994,
     49.571674
+   ]
+  },
+  {
+   "id": "EMSR725",
+   "name": "Sweden",
+   "date": "2024-05-20",
+   "country": "Sweden",
+   "ref": "2024-05-20T00:00Z",
+   "note": "Copernicus EMS EMSR725 (activated 2024-05-20 15:08 UTC). Hours are counted from the EMS event date, 00 UTC.",
+   "set": "more",
+   "region": "flood area",
+   "from": "2024-05-17T00:00Z",
+   "to": "2024-05-23T00:00Z",
+   "region_towns": 1,
+   "methods": [
+    {
+     "key": "ontime",
+     "label": "Today's rules, on time (GFS)",
+     "world_per_day": 42.2,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "gfs",
+     "label": "New method · GFS",
+     "world_per_day": 91.2,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "ecmwf",
+     "label": "New method · ECMWF",
+     "world_per_day": 26.3,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "either",
+     "label": "New method · either model",
+     "world_per_day": 118.7,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "both",
+     "label": "New method · both must agree",
+     "world_per_day": 2.8,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    }
+   ],
+   "runs": {
+    "gfs": 32,
+    "ecmwf": 16
+   },
+   "towns": [
+    [
+     "Tornio",
+     65.8481,
+     24.1466
+    ]
+   ],
+   "box": [
+    22.797217,
+    65.811402,
+    24.204017,
+    67.241015
    ]
   }
  ]
