@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:12Z",
+ "updated": "2026-12-23T17:47Z",
  "floods": [
   {
    "id": "valencia_2024",
@@ -21221,6 +21221,138 @@
     51.973113,
     14.767076,
     53.28058
+   ]
+  },
+  {
+   "id": "EMSR766",
+   "name": "Croatia",
+   "date": "2024-09-25",
+   "country": "Croatia",
+   "ref": "2024-09-25T00:00Z",
+   "note": "Copernicus EMS EMSR766 (activated 2024-09-24 11:53 UTC). Hours are counted from the EMS event date, 00 UTC.",
+   "set": "more",
+   "region": "flood area",
+   "from": "2024-09-22T00:00Z",
+   "to": "2024-09-28T00:00Z",
+   "region_towns": 13,
+   "methods": [
+    {
+     "key": "ontime",
+     "label": "Today's rules, on time (GFS)",
+     "world_per_day": 60.8,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "gfs",
+     "label": "New method · GFS",
+     "world_per_day": 112.7,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "ecmwf",
+     "label": "New method · ECMWF",
+     "world_per_day": 68.5,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "either",
+     "label": "New method · either model",
+     "world_per_day": 165.5,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "both",
+     "label": "New method · both must agree",
+     "world_per_day": 20.2,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    }
+   ],
+   "runs": {
+    "gfs": 32,
+    "ecmwf": 22
+   },
+   "towns": [
+    [
+     "Apatin",
+     45.6726,
+     18.978
+    ],
+    [
+     "Bačka Palanka",
+     45.2497,
+     19.3966
+    ],
+    [
+     "Bačka Topola",
+     45.8152,
+     19.6318
+    ],
+    [
+     "Liberpolis",
+     45.7747,
+     18.8801
+    ],
+    [
+     "Mohács",
+     45.9902,
+     18.6862
+    ],
+    [
+     "Osijek",
+     45.5507,
+     18.6942
+    ],
+    [
+     "Sombor",
+     45.7742,
+     19.1122
+    ],
+    [
+     "Sremska Mitrovica",
+     44.9764,
+     19.6122
+    ],
+    [
+     "Subotica",
+     46.1,
+     19.6667
+    ],
+    [
+     "Vinkovci",
+     45.2883,
+     18.8047
+    ],
+    [
+     "Vrbas",
+     45.5714,
+     19.6408
+    ],
+    [
+     "Vukovar",
+     45.3516,
+     19.0023
+    ],
+    [
+     "Đakovo",
+     45.3083,
+     18.4106
+    ]
+   ],
+   "box": [
+    18.591672,
+    45.164671,
+    19.447356,
+    45.92181
    ]
   }
  ]
