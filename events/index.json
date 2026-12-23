@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:39Z",
+ "updated": "2026-12-23T19:03Z",
  "floods": [
   {
    "id": "valencia_2024",
@@ -22346,6 +22346,183 @@
     44.336664,
     11.907853,
     45.127723
+   ]
+  },
+  {
+   "id": "EMSR772",
+   "name": "Cameroon",
+   "date": "2024-10-25",
+   "country": "Cameroon",
+   "ref": "2024-10-25T00:00Z",
+   "note": "Copernicus EMS EMSR772 (activated 2024-10-25 15:23 UTC). Hours are counted from the EMS event date, 00 UTC.",
+   "set": "more",
+   "region": "flood area",
+   "from": "2024-10-22T00:00Z",
+   "to": "2024-10-28T00:00Z",
+   "region_towns": 22,
+   "methods": [
+    {
+     "key": "ontime",
+     "label": "Today's rules, on time (GFS)",
+     "world_per_day": 42.3,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "gfs",
+     "label": "New method · GFS",
+     "world_per_day": 77.8,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "ecmwf",
+     "label": "New method · ECMWF",
+     "world_per_day": 48.2,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "either",
+     "label": "New method · either model",
+     "world_per_day": 113.5,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "both",
+     "label": "New method · both must agree",
+     "world_per_day": 16.7,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    }
+   ],
+   "runs": {
+    "gfs": 32,
+    "ecmwf": 31
+   },
+   "towns": [
+    [
+     "Blangwa",
+     12.7752,
+     14.5533
+    ],
+    [
+     "Bogo",
+     10.7336,
+     14.6093
+    ],
+    [
+     "Bongor",
+     10.2809,
+     15.3742
+    ],
+    [
+     "Dikwa",
+     12.0361,
+     13.9182
+    ],
+    [
+     "Dourbali",
+     11.8062,
+     15.8669
+    ],
+    [
+     "Fianga",
+     9.9146,
+     15.1399
+    ],
+    [
+     "Figuil",
+     9.7557,
+     13.9647
+    ],
+    [
+     "Gamboru",
+     12.373,
+     14.2069
+    ],
+    [
+     "Guelendeng",
+     10.9176,
+     15.5501
+    ],
+    [
+     "Guider",
+     9.9333,
+     13.9467
+    ],
+    [
+     "Guidiguis",
+     10.1337,
+     14.7075
+    ],
+    [
+     "Kaélé",
+     10.1092,
+     14.4508
+    ],
+    [
+     "Kousséri",
+     12.0769,
+     15.0306
+    ],
+    [
+     "Maga",
+     10.8434,
+     14.9396
+    ],
+    [
+     "Mandelia",
+     11.7302,
+     15.2447
+    ],
+    [
+     "Maroua",
+     10.5909,
+     14.3159
+    ],
+    [
+     "Massaguet",
+     12.4755,
+     15.4365
+    ],
+    [
+     "Massakory",
+     12.9981,
+     15.7319
+    ],
+    [
+     "Mboursou Léré",
+     9.7639,
+     14.1539
+    ],
+    [
+     "Mora",
+     11.0461,
+     14.1401
+    ],
+    [
+     "N'Djamena",
+     12.1067,
+     15.0444
+    ],
+    [
+     "Yagoua",
+     10.3411,
+     15.2329
+    ]
+   ],
+   "box": [
+    14.083333,
+    9.93622,
+    15.681755,
+    13.083333
    ]
   }
  ]
