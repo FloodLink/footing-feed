@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:36Z",
+ "updated": "2026-12-23T17:12Z",
  "floods": [
   {
    "id": "valencia_2024",
@@ -21044,6 +21044,183 @@
     50.937858,
     13.98981,
     51.181229
+   ]
+  },
+  {
+   "id": "EMSR763",
+   "name": "Germany",
+   "date": "2024-09-22",
+   "country": "Germany",
+   "ref": "2024-09-22T00:00Z",
+   "note": "Copernicus EMS EMSR763 (activated 2024-09-20 13:01 UTC). Hours are counted from the EMS event date, 00 UTC.",
+   "set": "more",
+   "region": "flood area",
+   "from": "2024-09-19T00:00Z",
+   "to": "2024-09-25T00:00Z",
+   "region_towns": 22,
+   "methods": [
+    {
+     "key": "ontime",
+     "label": "Today's rules, on time (GFS)",
+     "world_per_day": 54.8,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "gfs",
+     "label": "New method · GFS",
+     "world_per_day": 120.7,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "ecmwf",
+     "label": "New method · ECMWF",
+     "world_per_day": 71.5,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "either",
+     "label": "New method · either model",
+     "world_per_day": 187.5,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "both",
+     "label": "New method · both must agree",
+     "world_per_day": 19.8,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    }
+   ],
+   "runs": {
+    "gfs": 32,
+    "ecmwf": 30
+   },
+   "towns": [
+    [
+     "Angermünde",
+     53.015,
+     13.9992
+    ],
+    [
+     "Cottbus",
+     51.7577,
+     14.3289
+    ],
+    [
+     "Drzetowo-Grabowo",
+     53.4489,
+     14.5792
+    ],
+    [
+     "Eberswalde",
+     52.8349,
+     13.8195
+    ],
+    [
+     "Eisenhüttenstadt",
+     52.15,
+     14.65
+    ],
+    [
+     "Forst",
+     51.7354,
+     14.6397
+    ],
+    [
+     "Frankfurt (Oder)",
+     52.3471,
+     14.5506
+    ],
+    [
+     "Friedrichshagen",
+     52.4505,
+     13.6246
+    ],
+    [
+     "Fürstenwalde",
+     52.3607,
+     14.0618
+    ],
+    [
+     "Gryfino",
+     53.2524,
+     14.4883
+    ],
+    [
+     "Guben",
+     51.9499,
+     14.7055
+    ],
+    [
+     "Gubin",
+     51.9496,
+     14.7284
+    ],
+    [
+     "Kostrzyn nad Odrą",
+     52.5871,
+     14.6495
+    ],
+    [
+     "Königs Wusterhausen",
+     52.3014,
+     13.633
+    ],
+    [
+     "Lubnjow",
+     51.8622,
+     13.9517
+    ],
+    [
+     "Neuenhagen",
+     52.5299,
+     13.6891
+    ],
+    [
+     "Prenzlau",
+     53.3162,
+     13.8626
+    ],
+    [
+     "Schwedt (Oder)",
+     53.0596,
+     14.2815
+    ],
+    [
+     "Strausberg",
+     52.5786,
+     13.8874
+    ],
+    [
+     "Szczecin",
+     53.4289,
+     14.553
+    ],
+    [
+     "Słubice",
+     52.3509,
+     14.5607
+    ],
+    [
+     "Świerczewo",
+     53.4273,
+     14.513
+    ]
+   ],
+   "box": [
+    13.869769,
+    51.973113,
+    14.767076,
+    53.28058
    ]
   }
  ]
