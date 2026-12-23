@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:42Z",
+ "updated": "2026-12-23T14:15Z",
  "floods": [
   {
    "id": "valencia_2024",
@@ -15380,6 +15380,4586 @@
     11.716951,
     13.296228,
     11.89568
+   ]
+  },
+  {
+   "id": "EMSR754",
+   "name": "Viet Nam",
+   "date": "2024-09-09",
+   "country": "Viet Nam",
+   "ref": "2024-09-09T00:00Z",
+   "note": "Copernicus EMS EMSR754 (activated 2024-09-11 16:00 UTC). Hours are counted from the EMS event date, 00 UTC.",
+   "set": "more",
+   "region": "flood area",
+   "from": "2024-09-06T00:00Z",
+   "to": "2024-09-12T00:00Z",
+   "region_towns": 73,
+   "methods": [
+    {
+     "key": "ontime",
+     "label": "Today's rules, on time (GFS)",
+     "world_per_day": 56.2,
+     "messages": [
+      {
+       "at": "2024-09-06T21:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": 50.9,
+       "towns": [
+        "Cát Bà",
+        "Cẩm Phả Mines",
+        "Cẩm Phả"
+       ]
+      },
+      {
+       "at": "2024-09-07T00:05Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 47.9,
+       "towns": [
+        "Thành Phố Uông Bí",
+        "Hạ Long",
+        "Cát Bà",
+        "Cẩm Phả Mines",
+        "Cẩm Phả"
+       ]
+      },
+      {
+       "at": "2024-09-07T00:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": 47.9,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-07T03:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": 44.9,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-07T03:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": 44.9,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-07T03:05Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 44.9,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-07T06:05Z",
+       "change": "New",
+       "level": "High",
+       "h_before": 41.9,
+       "towns": [
+        "Yên Phụ",
+        "Vĩnh Tuy",
+        "Trung Phụng",
+        "Long Bien",
+        "Thượng Cát",
+        "Thanh Liệt",
+        "Tây Hồ",
+        "Phú Đô",
+        "Nghĩa Đô",
+        "Mai Dịch",
+        "Liễu Giai",
+        "Hanoi",
+        "Hà Đông",
+        "Dịch Vọng",
+        "Đan Phượng",
+        "Dại Mỗ",
+        "Cổ Lóa",
+        "Bạch Mai",
+        "Ba Dinh",
+        "Cầu Diễn",
+        "Trâu Quỳ",
+        "Cầu Giấy",
+        "Thanh Xuân",
+        "Hoàn Kiếm",
+        "Hai Bà Trưng",
+        "Tây Mỗ",
+        "Cửa Nam",
+        "Ô Chợ Dừa",
+        "Láng Thượng",
+        "Bắc Từ Liêm",
+        "Vinhomes Ocean Park",
+        "Vinhomes Smart City",
+        "Vinhomes Times City",
+        "Vinhomes Royal City",
+        "Yên Hòa"
+       ]
+      },
+      {
+       "at": "2024-09-07T06:05Z",
+       "change": "New",
+       "level": "High",
+       "h_before": 41.9,
+       "towns": [
+        "Thuận Thanh",
+        "Gia Lâm"
+       ]
+      },
+      {
+       "at": "2024-09-07T06:05Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 41.9,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-07T06:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": 41.9,
+       "towns": [
+        "Phủ Lý"
+       ]
+      },
+      {
+       "at": "2024-09-07T06:05Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 41.9,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-07T06:05Z",
+       "change": "New",
+       "level": "High",
+       "h_before": 41.9,
+       "towns": [
+        "Mỹ Hào",
+        "Hưng Yên",
+        "Ecopark"
+       ]
+      },
+      {
+       "at": "2024-09-07T06:05Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 41.9,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-07T06:05Z",
+       "change": "New",
+       "level": "High",
+       "h_before": 41.9,
+       "towns": [
+        "Hải Dương",
+        "Chí Linh"
+       ]
+      },
+      {
+       "at": "2024-09-07T06:05Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 41.9,
+       "towns": [
+        "Thành Phố Uông Bí",
+        "Hạ Long",
+        "Thị Trấn Đông Triều",
+        "Cát Bà",
+        "Cẩm Phả Mines",
+        "Cẩm Phả"
+       ]
+      },
+      {
+       "at": "2024-09-07T09:05Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 38.9,
+       "towns": [
+        "Yên Phụ",
+        "Xuân Mai",
+        "Vĩnh Tuy",
+        "Trung Phụng",
+        "Long Bien",
+        "Thượng Cát",
+        "Thanh Liệt",
+        "Tây Hồ",
+        "Sơn Tây",
+        "Phú Đô",
+        "Nghĩa Đô",
+        "Mai Dịch",
+        "Liễu Giai",
+        "Hanoi",
+        "Hà Đông",
+        "Dịch Vọng",
+        "Đan Phượng",
+        "Dại Mỗ",
+        "Cổ Lóa",
+        "Bạch Mai",
+        "Ba Dinh",
+        "Cầu Diễn",
+        "Trâu Quỳ",
+        "Cầu Giấy",
+        "Thanh Xuân",
+        "Hoàn Kiếm",
+        "Hai Bà Trưng",
+        "Tây Mỗ",
+        "Cửa Nam",
+        "Ô Chợ Dừa",
+        "Láng Thượng",
+        "Bắc Từ Liêm",
+        "Vinhomes Ocean Park",
+        "Vinhomes Smart City",
+        "Vinhomes Times City",
+        "Vinhomes Royal City",
+        "Yên Hòa"
+       ]
+      },
+      {
+       "at": "2024-09-07T09:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": 38.9,
+       "towns": [
+        "Vĩnh Yên"
+       ]
+      },
+      {
+       "at": "2024-09-07T09:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": 38.9,
+       "towns": [
+        "Việt Trì"
+       ]
+      },
+      {
+       "at": "2024-09-07T09:05Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 38.9,
+       "towns": [
+        "Thuận Thanh",
+        "Gia Lâm"
+       ]
+      },
+      {
+       "at": "2024-09-07T09:05Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 38.9,
+       "towns": [
+        "Phủ Lý"
+       ]
+      },
+      {
+       "at": "2024-09-07T09:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": 38.9,
+       "towns": [
+        "Ninh Bình"
+       ]
+      },
+      {
+       "at": "2024-09-07T09:05Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 38.9,
+       "towns": [
+        "Mỹ Hào",
+        "Hưng Yên",
+        "Ecopark"
+       ]
+      },
+      {
+       "at": "2024-09-07T09:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": 38.9,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-07T12:05Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 35.9,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-08T06:05Z",
+       "change": "Downgrade",
+       "level": "Low",
+       "h_before": 17.9,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-08T06:05Z",
+       "change": "Downgrade",
+       "level": "Low",
+       "h_before": 17.9,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-08T06:05Z",
+       "change": "Downgrade",
+       "level": "Low",
+       "h_before": 17.9,
+       "towns": [
+        "Thành Phố Uông Bí",
+        "Hạ Long",
+        "Thị Trấn Đông Triều",
+        "Cát Bà",
+        "Cẩm Phả Mines",
+        "Cẩm Phả"
+       ]
+      },
+      {
+       "at": "2024-09-08T06:05Z",
+       "change": "Downgrade",
+       "level": "Low",
+       "h_before": 17.9,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-08T06:05Z",
+       "change": "Downgrade",
+       "level": "Low",
+       "h_before": 17.9,
+       "towns": [
+        "Hải Dương",
+        "Chí Linh"
+       ]
+      },
+      {
+       "at": "2024-09-08T09:05Z",
+       "change": "Downgrade",
+       "level": "Low",
+       "h_before": 14.9,
+       "towns": [
+        "Phủ Lý"
+       ]
+      },
+      {
+       "at": "2024-09-08T09:05Z",
+       "change": "Downgrade",
+       "level": "Low",
+       "h_before": 14.9,
+       "towns": [
+        "Hưng Yên"
+       ]
+      },
+      {
+       "at": "2024-09-08T09:05Z",
+       "change": "Downgrade",
+       "level": "Low",
+       "h_before": 14.9,
+       "towns": [
+        "Yên Phụ",
+        "Xuân Mai",
+        "Vĩnh Tuy",
+        "Trung Phụng",
+        "Long Bien",
+        "Thượng Cát",
+        "Thanh Liệt",
+        "Tây Hồ",
+        "Sơn Tây",
+        "Phú Đô",
+        "Nghĩa Đô",
+        "Mai Dịch",
+        "Liễu Giai",
+        "Hanoi",
+        "Hà Đông",
+        "Dịch Vọng",
+        "Đan Phượng",
+        "Dại Mỗ",
+        "Cổ Lóa",
+        "Bạch Mai",
+        "Ba Dinh",
+        "Cầu Diễn",
+        "Trâu Quỳ",
+        "Cầu Giấy",
+        "Thanh Xuân",
+        "Hoàn Kiếm",
+        "Hai Bà Trưng",
+        "Tây Mỗ",
+        "Cửa Nam",
+        "Ô Chợ Dừa",
+        "Láng Thượng",
+        "Bắc Từ Liêm",
+        "Vinhomes Ocean Park",
+        "Vinhomes Smart City",
+        "Vinhomes Times City",
+        "Vinhomes Royal City",
+        "Yên Hòa"
+       ]
+      },
+      {
+       "at": "2024-09-08T09:05Z",
+       "change": "Downgrade",
+       "level": "Low",
+       "h_before": 14.9,
+       "towns": [
+        "Thuận Thanh",
+        "Gia Lâm"
+       ]
+      },
+      {
+       "at": "2024-09-08T09:05Z",
+       "change": "Downgrade",
+       "level": "Low",
+       "h_before": 14.9,
+       "towns": [
+        "Mỹ Hào",
+        "Hưng Yên",
+        "Ecopark"
+       ]
+      },
+      {
+       "at": "2024-09-08T12:05Z",
+       "change": "Downgrade",
+       "level": "Low",
+       "h_before": 11.9,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-09T18:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": -18.1,
+       "towns": [
+        "Thái Nguyên",
+        "Thành phố Sông Công"
+       ]
+      },
+      {
+       "at": "2024-09-09T18:05Z",
+       "change": "New",
+       "level": "High",
+       "h_before": -18.1,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-09T18:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": -18.1,
+       "towns": [
+        "Sóc Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-09T21:05Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": -21.1,
+       "towns": [
+        "Vĩnh Yên",
+        "Phúc Yên",
+        "Quang Minh"
+       ]
+      },
+      {
+       "at": "2024-09-09T21:05Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": -21.1,
+       "towns": [
+        "Việt Trì",
+        "Phú Thọ"
+       ]
+      },
+      {
+       "at": "2024-09-09T21:05Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": -21.1,
+       "towns": [
+        "Thái Nguyên",
+        "Thành phố Sông Công"
+       ]
+      },
+      {
+       "at": "2024-09-09T21:05Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": -21.1,
+       "towns": [
+        "Sơn Tây",
+        "Sóc Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-09T21:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": -21.1,
+       "towns": [
+        "Bắc Ninh"
+       ]
+      },
+      {
+       "at": "2024-09-10T00:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": -24.1,
+       "towns": [
+        "Mỹ Hào",
+        "Hưng Yên",
+        "Ecopark"
+       ]
+      },
+      {
+       "at": "2024-09-10T03:05Z",
+       "change": "New",
+       "level": "High",
+       "h_before": -27.1,
+       "towns": [
+        "Thành Phố Uông Bí",
+        "Hạ Long",
+        "Thị Trấn Đông Triều",
+        "Cát Bà",
+        "Cẩm Phả Mines",
+        "Cẩm Phả"
+       ]
+      },
+      {
+       "at": "2024-09-10T03:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": -27.1,
+       "towns": [
+        "Chũ"
+       ]
+      },
+      {
+       "at": "2024-09-10T06:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": -30.1,
+       "towns": [
+        "Hải Dương",
+        "Chí Linh"
+       ]
+      },
+      {
+       "at": "2024-09-10T12:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": -36.1,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-10T18:05Z",
+       "change": "Downgrade",
+       "level": "Low",
+       "h_before": -42.1,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-10T21:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": -45.1,
+       "towns": [
+        "Xuân Mai"
+       ]
+      },
+      {
+       "at": "2024-09-10T21:05Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": -45.1,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-10T21:05Z",
+       "change": "Downgrade",
+       "level": "Low",
+       "h_before": -45.1,
+       "towns": [
+        "Phú Thọ"
+       ]
+      },
+      {
+       "at": "2024-09-10T21:05Z",
+       "change": "Downgrade",
+       "level": "Low",
+       "h_before": -45.1,
+       "towns": [
+        "Vĩnh Yên",
+        "Phúc Yên",
+        "Quang Minh"
+       ]
+      },
+      {
+       "at": "2024-09-10T21:05Z",
+       "change": "Downgrade",
+       "level": "Low",
+       "h_before": -45.1,
+       "towns": [
+        "Việt Trì",
+        "Phú Thọ"
+       ]
+      },
+      {
+       "at": "2024-09-10T21:05Z",
+       "change": "Downgrade",
+       "level": "Low",
+       "h_before": -45.1,
+       "towns": [
+        "Thái Nguyên",
+        "Thành phố Sông Công"
+       ]
+      },
+      {
+       "at": "2024-09-10T21:05Z",
+       "change": "Downgrade",
+       "level": "Medium",
+       "h_before": -45.1,
+       "towns": [
+        "Xuân Mai",
+        "Sơn Tây",
+        "Sóc Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-11T00:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": -48.1,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-11T03:05Z",
+       "change": "New",
+       "level": "Medium",
+       "h_before": -51.1,
+       "towns": [
+        "Phủ Lý"
+       ]
+      },
+      {
+       "at": "2024-09-11T03:05Z",
+       "change": "Downgrade",
+       "level": "Medium",
+       "h_before": -51.1,
+       "towns": [
+        "Thành Phố Uông Bí",
+        "Hạ Long",
+        "Thị Trấn Đông Triều",
+        "Cát Bà",
+        "Cẩm Phả Mines",
+        "Cẩm Phả"
+       ]
+      },
+      {
+       "at": "2024-09-11T21:05Z",
+       "change": "Downgrade",
+       "level": "Low",
+       "h_before": -69.1,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      }
+     ],
+     "warned_h_before": 50.9,
+     "town_first": {
+      "Cát Bà": 50.9,
+      "Cẩm Phả Mines": 50.9,
+      "Cẩm Phả": 50.9,
+      "Thành Phố Uông Bí": 47.9,
+      "Hạ Long": 47.9,
+      "Haiphong": 47.9,
+      "Đố Sơn": 47.9,
+      "Thái Bình": 44.9,
+      "Nam Định": 44.9,
+      "Yên Phụ": 41.9,
+      "Vĩnh Tuy": 41.9,
+      "Trung Phụng": 41.9,
+      "Long Bien": 41.9,
+      "Thượng Cát": 41.9,
+      "Thanh Liệt": 41.9,
+      "Tây Hồ": 41.9,
+      "Phú Đô": 41.9,
+      "Nghĩa Đô": 41.9,
+      "Mai Dịch": 41.9,
+      "Liễu Giai": 41.9,
+      "Hanoi": 41.9,
+      "Hà Đông": 41.9,
+      "Dịch Vọng": 41.9,
+      "Đan Phượng": 41.9,
+      "Dại Mỗ": 41.9,
+      "Cổ Lóa": 41.9,
+      "Bạch Mai": 41.9,
+      "Ba Dinh": 41.9,
+      "Cầu Diễn": 41.9,
+      "Trâu Quỳ": 41.9,
+      "Cầu Giấy": 41.9,
+      "Thanh Xuân": 41.9,
+      "Hoàn Kiếm": 41.9,
+      "Hai Bà Trưng": 41.9,
+      "Tây Mỗ": 41.9,
+      "Cửa Nam": 41.9,
+      "Ô Chợ Dừa": 41.9,
+      "Láng Thượng": 41.9,
+      "Bắc Từ Liêm": 41.9,
+      "Vinhomes Ocean Park": 41.9,
+      "Vinhomes Smart City": 41.9,
+      "Vinhomes Times City": 41.9,
+      "Vinhomes Royal City": 41.9,
+      "Yên Hòa": 41.9,
+      "Thuận Thanh": 41.9,
+      "Gia Lâm": 41.9,
+      "Phủ Lý": 41.9,
+      "Mỹ Hào": 41.9,
+      "Hưng Yên": 41.9,
+      "Ecopark": 41.9,
+      "Hải Dương": 41.9,
+      "Chí Linh": 41.9,
+      "Thị Trấn Đông Triều": 41.9,
+      "Xuân Mai": 38.9,
+      "Sơn Tây": 38.9,
+      "Vĩnh Yên": 38.9,
+      "Việt Trì": 38.9,
+      "Ninh Bình": 38.9,
+      "Hòa Bình": 38.9,
+      "Thái Nguyên": -18.1,
+      "Thành phố Sông Công": -18.1,
+      "Sóc Sơn": -18.1,
+      "Phúc Yên": -21.1,
+      "Quang Minh": -21.1,
+      "Phú Thọ": -21.1,
+      "Bắc Ninh": -21.1,
+      "Chũ": -27.1
+     }
+    },
+    {
+     "key": "gfs",
+     "label": "New method · GFS",
+     "world_per_day": 104.0,
+     "messages": [
+      {
+       "at": "2024-09-06T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 68.2,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-06T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 68.2,
+       "towns": [
+        "Hạ Long",
+        "Thị Trấn Đông Triều",
+        "Cát Bà",
+        "Cẩm Phả Mines",
+        "Cẩm Phả"
+       ]
+      },
+      {
+       "at": "2024-09-06T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 62.2,
+       "towns": [
+        "Cung Kiệm"
+       ]
+      },
+      {
+       "at": "2024-09-06T09:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 62.2,
+       "towns": [
+        "Hải Dương",
+        "Chí Linh"
+       ]
+      },
+      {
+       "at": "2024-09-06T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 62.2,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-06T09:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 62.2,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-06T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 62.2,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-06T09:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 62.2,
+       "towns": [
+        "Việt Yên",
+        "Chũ",
+        "Bắc Giang"
+       ]
+      },
+      {
+       "at": "2024-09-06T09:45Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 62.2,
+       "towns": [
+        "Thành Phố Uông Bí",
+        "Hạ Long",
+        "Thị Trấn Đông Triều",
+        "Cát Bà"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Yên Phụ",
+        "Xuân Mai",
+        "Vĩnh Tuy",
+        "Trung Phụng",
+        "Long Bien",
+        "Thượng Cát",
+        "Thanh Liệt",
+        "Tây Hồ",
+        "Sơn Tây",
+        "Phú Đô",
+        "Nghĩa Đô",
+        "Mai Dịch",
+        "Liễu Giai",
+        "Hanoi",
+        "Hà Đông",
+        "Dịch Vọng",
+        "Đan Phượng",
+        "Dại Mỗ",
+        "Cổ Lóa",
+        "Bạch Mai",
+        "Ba Dinh",
+        "Sóc Sơn",
+        "Cầu Diễn",
+        "Trâu Quỳ",
+        "Cầu Giấy",
+        "Thanh Xuân",
+        "Hoàn Kiếm",
+        "Hai Bà Trưng",
+        "Tây Mỗ",
+        "Cửa Nam",
+        "Ô Chợ Dừa",
+        "Láng Thượng",
+        "Bắc Từ Liêm",
+        "Vinhomes Ocean Park",
+        "Vinhomes Smart City",
+        "Vinhomes Times City",
+        "Vinhomes Royal City",
+        "Yên Hòa"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Thuận Thanh",
+        "Bắc Ninh",
+        "Gia Lâm"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Việt Trì",
+        "Phú Thọ"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 56.2,
+       "towns": [
+        "Hải Dương",
+        "Chí Linh"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 56.2,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Mỹ Hào",
+        "Hưng Yên",
+        "Ecopark"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 56.2,
+       "towns": [
+        "Ninh Bình"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Update",
+       "level": "Extreme",
+       "h_before": 56.2,
+       "towns": [
+        "Thị Trấn Đông Triều"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 56.2,
+       "towns": [
+        "Phủ Lý"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Vĩnh Yên",
+        "Phúc Yên",
+        "Quang Minh"
+       ]
+      },
+      {
+       "at": "2024-09-06T21:45Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 50.2,
+       "towns": [
+        "Yên Phụ",
+        "Trung Phụng",
+        "Thượng Cát",
+        "Thanh Liệt",
+        "Tây Hồ",
+        "Phú Đô",
+        "Nghĩa Đô",
+        "Mai Dịch",
+        "Liễu Giai",
+        "Hanoi",
+        "Hà Đông",
+        "Dịch Vọng",
+        "Đan Phượng",
+        "Dại Mỗ",
+        "Cổ Lóa",
+        "Bạch Mai",
+        "Ba Dinh",
+        "Cầu Diễn",
+        "Cầu Giấy",
+        "Thanh Xuân",
+        "Hoàn Kiếm",
+        "Hai Bà Trưng",
+        "Tây Mỗ",
+        "Cửa Nam",
+        "Ô Chợ Dừa",
+        "Láng Thượng",
+        "Bắc Từ Liêm",
+        "Vinhomes Smart City",
+        "Vinhomes Royal City",
+        "Vinhomes Times City",
+        "Yên Hòa"
+       ]
+      },
+      {
+       "at": "2024-09-06T21:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 50.2,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-06T21:45Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": 50.2,
+       "towns": [
+        "Hưng Yên"
+       ]
+      },
+      {
+       "at": "2024-09-07T03:45Z",
+       "change": "Update",
+       "level": "Extreme",
+       "h_before": 44.2,
+       "towns": [
+        "Xuân Mai"
+       ]
+      },
+      {
+       "at": "2024-09-07T03:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 44.2,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-07T03:45Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": 44.2,
+       "towns": [
+        "Thành Phố Uông Bí"
+       ]
+      },
+      {
+       "at": "2024-09-08T21:45Z",
+       "change": "All clear",
+       "level": "Extreme",
+       "h_before": 2.2,
+       "towns": [
+        "Yên Phụ",
+        "Xuân Mai",
+        "Trung Phụng",
+        "Thượng Cát",
+        "Thanh Liệt",
+        "Tây Hồ",
+        "Phú Đô",
+        "Nghĩa Đô",
+        "Mai Dịch",
+        "Liễu Giai",
+        "Hanoi",
+        "Hà Đông",
+        "Dịch Vọng",
+        "Đan Phượng",
+        "Dại Mỗ",
+        "Cổ Lóa",
+        "Bạch Mai",
+        "Ba Dinh",
+        "Cầu Diễn",
+        "Cầu Giấy",
+        "Thanh Xuân",
+        "Hoàn Kiếm",
+        "Hai Bà Trưng",
+        "Tây Mỗ",
+        "Cửa Nam",
+        "Ô Chợ Dừa",
+        "Láng Thượng",
+        "Bắc Từ Liêm",
+        "Vinhomes Smart City",
+        "Vinhomes Times City",
+        "Vinhomes Royal City",
+        "Yên Hòa",
+        "Vĩnh Tuy",
+        "Long Bien",
+        "Sơn Tây",
+        "Sóc Sơn",
+        "Trâu Quỳ",
+        "Vinhomes Ocean Park"
+       ]
+      },
+      {
+       "at": "2024-09-08T21:45Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": 2.2,
+       "towns": [
+        "Thuận Thanh",
+        "Bắc Ninh",
+        "Gia Lâm",
+        "Cung Kiệm"
+       ]
+      },
+      {
+       "at": "2024-09-08T21:45Z",
+       "change": "All clear",
+       "level": "Extreme",
+       "h_before": 2.2,
+       "towns": [
+        "Hải Dương",
+        "Chí Linh"
+       ]
+      },
+      {
+       "at": "2024-09-08T21:45Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": 2.2,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-08T21:45Z",
+       "change": "All clear",
+       "level": "Extreme",
+       "h_before": 2.2,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-08T21:45Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": 2.2,
+       "towns": [
+        "Mỹ Hào",
+        "Hưng Yên",
+        "Ecopark"
+       ]
+      },
+      {
+       "at": "2024-09-08T21:45Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": 2.2,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-08T21:45Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": 2.2,
+       "towns": [
+        "Ninh Bình"
+       ]
+      },
+      {
+       "at": "2024-09-08T21:45Z",
+       "change": "All clear",
+       "level": "Extreme",
+       "h_before": 2.2,
+       "towns": [
+        "Thị Trấn Đông Triều",
+        "Cát Bà",
+        "Thành Phố Uông Bí",
+        "Hạ Long",
+        "Cẩm Phả Mines",
+        "Cẩm Phả"
+       ]
+      },
+      {
+       "at": "2024-09-08T21:45Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": 2.2,
+       "towns": [
+        "Phủ Lý"
+       ]
+      },
+      {
+       "at": "2024-09-09T03:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": -3.8,
+       "towns": [
+        "Yên Phụ",
+        "Vĩnh Tuy",
+        "Trung Phụng",
+        "Long Bien",
+        "Thượng Cát",
+        "Thanh Liệt",
+        "Tây Hồ",
+        "Sơn Tây",
+        "Phú Đô",
+        "Nghĩa Đô",
+        "Mai Dịch",
+        "Liễu Giai",
+        "Hanoi",
+        "Hà Đông",
+        "Dịch Vọng",
+        "Đan Phượng",
+        "Dại Mỗ",
+        "Cổ Lóa",
+        "Bạch Mai",
+        "Ba Dinh",
+        "Sóc Sơn",
+        "Cầu Diễn",
+        "Trâu Quỳ",
+        "Cầu Giấy",
+        "Thanh Xuân",
+        "Hoàn Kiếm",
+        "Hai Bà Trưng",
+        "Tây Mỗ",
+        "Cửa Nam",
+        "Ô Chợ Dừa",
+        "Láng Thượng",
+        "Bắc Từ Liêm",
+        "Vinhomes Ocean Park",
+        "Vinhomes Smart City",
+        "Vinhomes Times City",
+        "Vinhomes Royal City",
+        "Yên Hòa"
+       ]
+      },
+      {
+       "at": "2024-09-09T03:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": -3.8,
+       "towns": [
+        "Thuận Thanh",
+        "Bắc Ninh",
+        "Gia Lâm"
+       ]
+      },
+      {
+       "at": "2024-09-09T03:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": -3.8,
+       "towns": [
+        "Việt Trì"
+       ]
+      },
+      {
+       "at": "2024-09-09T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -3.8,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-09T03:45Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -3.8,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-09T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -3.8,
+       "towns": [
+        "Mỹ Hào",
+        "Ecopark"
+       ]
+      },
+      {
+       "at": "2024-09-09T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -3.8,
+       "towns": [
+        "Thái Nguyên",
+        "Thành phố Sông Công"
+       ]
+      },
+      {
+       "at": "2024-09-09T03:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": -3.8,
+       "towns": [
+        "Vĩnh Yên",
+        "Phúc Yên",
+        "Quang Minh"
+       ]
+      },
+      {
+       "at": "2024-09-09T09:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -9.8,
+       "towns": [
+        "Xuân Mai"
+       ]
+      },
+      {
+       "at": "2024-09-09T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -9.8,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-09T09:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": -9.8,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-09T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -9.8,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-09T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -9.8,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-09T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -9.8,
+       "towns": [
+        "Cát Bà"
+       ]
+      },
+      {
+       "at": "2024-09-09T15:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -15.8,
+       "towns": [
+        "Phú Thọ"
+       ]
+      },
+      {
+       "at": "2024-09-09T15:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": -15.8,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-09T15:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -15.8,
+       "towns": [
+        "Hưng Yên"
+       ]
+      },
+      {
+       "at": "2024-09-09T15:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -15.8,
+       "towns": [
+        "Hải Dương",
+        "Chí Linh"
+       ]
+      },
+      {
+       "at": "2024-09-09T15:45Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": -15.8,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-09T15:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": -15.8,
+       "towns": [
+        "Thái Nguyên",
+        "Thành phố Sông Công"
+       ]
+      },
+      {
+       "at": "2024-09-09T15:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": -15.8,
+       "towns": [
+        "Thành Phố Uông Bí",
+        "Hạ Long",
+        "Thị Trấn Đông Triều",
+        "Cẩm Phả Mines",
+        "Cẩm Phả",
+        "Cát Bà"
+       ]
+      },
+      {
+       "at": "2024-09-09T21:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -21.8,
+       "towns": [
+        "Chũ"
+       ]
+      },
+      {
+       "at": "2024-09-09T21:45Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": -21.8,
+       "towns": [
+        "Thành Phố Uông Bí",
+        "Hạ Long",
+        "Thị Trấn Đông Triều"
+       ]
+      },
+      {
+       "at": "2024-09-10T03:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -27.8,
+       "towns": [
+        "Cung Kiệm"
+       ]
+      },
+      {
+       "at": "2024-09-10T03:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -27.8,
+       "towns": [
+        "Việt Yên",
+        "Bắc Giang"
+       ]
+      },
+      {
+       "at": "2024-09-10T21:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -45.8,
+       "towns": [
+        "Hưng Yên"
+       ]
+      },
+      {
+       "at": "2024-09-11T09:45Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -57.8,
+       "towns": [
+        "Thái Nguyên",
+        "Thành phố Sông Công"
+       ]
+      },
+      {
+       "at": "2024-09-11T15:45Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -63.8,
+       "towns": [
+        "Bắc Ninh",
+        "Thuận Thanh",
+        "Gia Lâm",
+        "Cung Kiệm"
+       ]
+      },
+      {
+       "at": "2024-09-11T15:45Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -63.8,
+       "towns": [
+        "Việt Trì",
+        "Phú Thọ"
+       ]
+      },
+      {
+       "at": "2024-09-11T15:45Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -63.8,
+       "towns": [
+        "Vĩnh Yên",
+        "Phúc Yên",
+        "Quang Minh"
+       ]
+      },
+      {
+       "at": "2024-09-11T21:45Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -69.8,
+       "towns": [
+        "Hải Dương",
+        "Chí Linh"
+       ]
+      },
+      {
+       "at": "2024-09-11T21:45Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -69.8,
+       "towns": [
+        "Chũ",
+        "Việt Yên",
+        "Bắc Giang"
+       ]
+      }
+     ],
+     "warned_h_before": 68.2,
+     "town_first": {
+      "Haiphong": 68.2,
+      "Đố Sơn": 68.2,
+      "Hạ Long": 68.2,
+      "Thị Trấn Đông Triều": 68.2,
+      "Cát Bà": 68.2,
+      "Cẩm Phả Mines": 68.2,
+      "Cẩm Phả": 68.2,
+      "Cung Kiệm": 62.2,
+      "Hải Dương": 62.2,
+      "Chí Linh": 62.2,
+      "Thái Bình": 62.2,
+      "Nam Định": 62.2,
+      "Việt Yên": 62.2,
+      "Chũ": 62.2,
+      "Bắc Giang": 62.2,
+      "Thành Phố Uông Bí": 62.2,
+      "Yên Phụ": 56.2,
+      "Xuân Mai": 56.2,
+      "Vĩnh Tuy": 56.2,
+      "Trung Phụng": 56.2,
+      "Long Bien": 56.2,
+      "Thượng Cát": 56.2,
+      "Thanh Liệt": 56.2,
+      "Tây Hồ": 56.2,
+      "Sơn Tây": 56.2,
+      "Phú Đô": 56.2,
+      "Nghĩa Đô": 56.2,
+      "Mai Dịch": 56.2,
+      "Liễu Giai": 56.2,
+      "Hanoi": 56.2,
+      "Hà Đông": 56.2,
+      "Dịch Vọng": 56.2,
+      "Đan Phượng": 56.2,
+      "Dại Mỗ": 56.2,
+      "Cổ Lóa": 56.2,
+      "Bạch Mai": 56.2,
+      "Ba Dinh": 56.2,
+      "Sóc Sơn": 56.2,
+      "Cầu Diễn": 56.2,
+      "Trâu Quỳ": 56.2,
+      "Cầu Giấy": 56.2,
+      "Thanh Xuân": 56.2,
+      "Hoàn Kiếm": 56.2,
+      "Hai Bà Trưng": 56.2,
+      "Tây Mỗ": 56.2,
+      "Cửa Nam": 56.2,
+      "Ô Chợ Dừa": 56.2,
+      "Láng Thượng": 56.2,
+      "Bắc Từ Liêm": 56.2,
+      "Vinhomes Ocean Park": 56.2,
+      "Vinhomes Smart City": 56.2,
+      "Vinhomes Times City": 56.2,
+      "Vinhomes Royal City": 56.2,
+      "Yên Hòa": 56.2,
+      "Thuận Thanh": 56.2,
+      "Bắc Ninh": 56.2,
+      "Gia Lâm": 56.2,
+      "Việt Trì": 56.2,
+      "Phú Thọ": 56.2,
+      "Mỹ Hào": 56.2,
+      "Hưng Yên": 56.2,
+      "Ecopark": 56.2,
+      "Ninh Bình": 56.2,
+      "Phủ Lý": 56.2,
+      "Vĩnh Yên": 56.2,
+      "Phúc Yên": 56.2,
+      "Quang Minh": 56.2,
+      "Hòa Bình": 50.2,
+      "Thái Nguyên": -3.8,
+      "Thành phố Sông Công": -3.8
+     }
+    },
+    {
+     "key": "ecmwf",
+     "label": "New method · ECMWF",
+     "world_per_day": 69.5,
+     "messages": [
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 64.2,
+       "towns": [
+        "Vĩnh Tuy",
+        "Long Bien",
+        "Trâu Quỳ",
+        "Vinhomes Ocean Park"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 64.2,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 64.2,
+       "towns": [
+        "Mỹ Hào",
+        "Ecopark"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 64.2,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 64.2,
+       "towns": [
+        "Thuận Thanh",
+        "Bắc Ninh",
+        "Cung Kiệm",
+        "Gia Lâm"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 64.2,
+       "towns": [
+        "Việt Yên",
+        "Chũ",
+        "Bắc Giang"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 64.2,
+       "towns": [
+        "Thành Phố Uông Bí",
+        "Hạ Long",
+        "Thị Trấn Đông Triều",
+        "Cát Bà",
+        "Cẩm Phả Mines",
+        "Cẩm Phả"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 64.2,
+       "towns": [
+        "Hải Dương",
+        "Chí Linh"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 64.2,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 52.2,
+       "towns": [
+        "Yên Phụ",
+        "Xuân Mai",
+        "Trung Phụng",
+        "Thượng Cát",
+        "Thanh Liệt",
+        "Tây Hồ",
+        "Sơn Tây",
+        "Phú Đô",
+        "Nghĩa Đô",
+        "Mai Dịch",
+        "Liễu Giai",
+        "Hanoi",
+        "Hà Đông",
+        "Dịch Vọng",
+        "Đan Phượng",
+        "Dại Mỗ",
+        "Cổ Lóa",
+        "Bạch Mai",
+        "Ba Dinh",
+        "Sóc Sơn",
+        "Cầu Diễn",
+        "Cầu Giấy",
+        "Thanh Xuân",
+        "Hoàn Kiếm",
+        "Hai Bà Trưng",
+        "Tây Mỗ",
+        "Cửa Nam",
+        "Ô Chợ Dừa",
+        "Láng Thượng",
+        "Bắc Từ Liêm",
+        "Vinhomes Smart City",
+        "Vinhomes Times City",
+        "Vinhomes Royal City",
+        "Yên Hòa",
+        "Vĩnh Tuy",
+        "Long Bien",
+        "Trâu Quỳ",
+        "Vinhomes Ocean Park"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 52.2,
+       "towns": [
+        "Thuận Thanh",
+        "Gia Lâm"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 52.2,
+       "towns": [
+        "Việt Trì",
+        "Phú Thọ"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 52.2,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 52.2,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 52.2,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 52.2,
+       "towns": [
+        "Hưng Yên",
+        "Mỹ Hào",
+        "Ecopark"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 52.2,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 52.2,
+       "towns": [
+        "Ninh Bình"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 52.2,
+       "towns": [
+        "Thái Nguyên",
+        "Thành phố Sông Công"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 52.2,
+       "towns": [
+        "Cát Bà"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 52.2,
+       "towns": [
+        "Phủ Lý"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 52.2,
+       "towns": [
+        "Vĩnh Yên",
+        "Phúc Yên",
+        "Quang Minh"
+       ]
+      },
+      {
+       "at": "2024-09-07T07:49Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 40.2,
+       "towns": [
+        "Vĩnh Tuy",
+        "Long Bien",
+        "Trâu Quỳ",
+        "Vinhomes Ocean Park"
+       ]
+      },
+      {
+       "at": "2024-09-07T07:49Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 40.2,
+       "towns": [
+        "Thuận Thanh",
+        "Gia Lâm"
+       ]
+      },
+      {
+       "at": "2024-09-07T07:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 40.2,
+       "towns": [
+        "Thanh Hóa",
+        "Bỉm Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-07T07:49Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 40.2,
+       "towns": [
+        "Mỹ Hào",
+        "Ecopark"
+       ]
+      },
+      {
+       "at": "2024-09-08T19:49Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": 4.2,
+       "towns": [
+        "Việt Trì",
+        "Phú Thọ"
+       ]
+      },
+      {
+       "at": "2024-09-08T19:49Z",
+       "change": "All clear",
+       "level": "Extreme",
+       "h_before": 4.2,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "Extreme",
+       "h_before": -0.7,
+       "towns": [
+        "Vĩnh Tuy",
+        "Long Bien",
+        "Trâu Quỳ",
+        "Vinhomes Ocean Park",
+        "Yên Phụ",
+        "Xuân Mai",
+        "Trung Phụng",
+        "Thượng Cát",
+        "Thanh Liệt",
+        "Tây Hồ",
+        "Sơn Tây",
+        "Phú Đô",
+        "Nghĩa Đô",
+        "Mai Dịch",
+        "Liễu Giai",
+        "Hanoi",
+        "Hà Đông",
+        "Dịch Vọng",
+        "Đan Phượng",
+        "Dại Mỗ",
+        "Cổ Lóa",
+        "Bạch Mai",
+        "Ba Dinh",
+        "Sóc Sơn",
+        "Cầu Diễn",
+        "Cầu Giấy",
+        "Thanh Xuân",
+        "Hoàn Kiếm",
+        "Hai Bà Trưng",
+        "Tây Mỗ",
+        "Cửa Nam",
+        "Ô Chợ Dừa",
+        "Láng Thượng",
+        "Bắc Từ Liêm",
+        "Vinhomes Smart City",
+        "Vinhomes Times City",
+        "Vinhomes Royal City",
+        "Yên Hòa"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -0.7,
+       "towns": [
+        "Thanh Hóa",
+        "Bỉm Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -0.7,
+       "towns": [
+        "Hải Dương",
+        "Chí Linh"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -0.7,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -0.7,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "Extreme",
+       "h_before": -0.7,
+       "towns": [
+        "Mỹ Hào",
+        "Ecopark",
+        "Hưng Yên"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -0.7,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -0.7,
+       "towns": [
+        "Ninh Bình"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -0.7,
+       "towns": [
+        "Thái Nguyên",
+        "Thành phố Sông Công"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -0.7,
+       "towns": [
+        "Phủ Lý"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -0.7,
+       "towns": [
+        "Vĩnh Yên",
+        "Phúc Yên",
+        "Quang Minh"
+       ]
+      },
+      {
+       "at": "2024-09-09T07:49Z",
+       "change": "Update",
+       "level": "Extreme",
+       "h_before": -7.8,
+       "towns": [
+        "Thành Phố Uông Bí",
+        "Hạ Long",
+        "Cát Bà"
+       ]
+      },
+      {
+       "at": "2024-09-09T19:49Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": -19.8,
+       "towns": [
+        "Cung Kiệm"
+       ]
+      },
+      {
+       "at": "2024-09-09T19:49Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": -19.8,
+       "towns": [
+        "Việt Yên",
+        "Chũ",
+        "Bắc Giang"
+       ]
+      },
+      {
+       "at": "2024-09-09T19:49Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": -19.8,
+       "towns": [
+        "Cẩm Phả Mines",
+        "Cẩm Phả",
+        "Thị Trấn Đông Triều",
+        "Thành Phố Uông Bí",
+        "Cát Bà"
+       ]
+      },
+      {
+       "at": "2024-09-10T00:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -24.7,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-10T00:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -24.7,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-10T00:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -24.7,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-10T00:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -24.7,
+       "towns": [
+        "Phủ Lý"
+       ]
+      },
+      {
+       "at": "2024-09-10T07:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -31.8,
+       "towns": [
+        "Thái Nguyên",
+        "Thành phố Sông Công"
+       ]
+      },
+      {
+       "at": "2024-09-10T07:49Z",
+       "change": "Update",
+       "level": "Extreme",
+       "h_before": -31.8,
+       "towns": [
+        "Thành Phố Uông Bí",
+        "Thị Trấn Đông Triều"
+       ]
+      },
+      {
+       "at": "2024-09-10T12:42Z",
+       "change": "All clear",
+       "level": "Extreme",
+       "h_before": -36.7,
+       "towns": [
+        "Thuận Thanh",
+        "Gia Lâm",
+        "Cung Kiệm",
+        "Bắc Ninh"
+       ]
+      },
+      {
+       "at": "2024-09-10T12:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -36.7,
+       "towns": [
+        "Thanh Hóa"
+       ]
+      },
+      {
+       "at": "2024-09-10T19:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -43.8,
+       "towns": [
+        "Chũ"
+       ]
+      },
+      {
+       "at": "2024-09-10T19:49Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": -43.8,
+       "towns": [
+        "Cẩm Phả Mines",
+        "Cẩm Phả",
+        "Hạ Long"
+       ]
+      },
+      {
+       "at": "2024-09-11T00:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -48.7,
+       "towns": [
+        "Yên Phụ",
+        "Xuân Mai",
+        "Trung Phụng",
+        "Thượng Cát",
+        "Thanh Liệt",
+        "Tây Hồ",
+        "Phú Đô",
+        "Nghĩa Đô",
+        "Mai Dịch",
+        "Liễu Giai",
+        "Hanoi",
+        "Hà Đông",
+        "Dịch Vọng",
+        "Đan Phượng",
+        "Dại Mỗ",
+        "Cổ Lóa",
+        "Bạch Mai",
+        "Ba Dinh",
+        "Cầu Diễn",
+        "Cầu Giấy",
+        "Thanh Xuân",
+        "Hoàn Kiếm",
+        "Hai Bà Trưng",
+        "Tây Mỗ",
+        "Cửa Nam",
+        "Ô Chợ Dừa",
+        "Láng Thượng",
+        "Bắc Từ Liêm",
+        "Vinhomes Smart City",
+        "Vinhomes Times City",
+        "Vinhomes Royal City",
+        "Yên Hòa"
+       ]
+      },
+      {
+       "at": "2024-09-11T00:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -48.7,
+       "towns": [
+        "Hải Dương",
+        "Chí Linh"
+       ]
+      },
+      {
+       "at": "2024-09-11T07:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -55.8,
+       "towns": [
+        "Hưng Yên"
+       ]
+      },
+      {
+       "at": "2024-09-11T19:49Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -67.8,
+       "towns": [
+        "Thái Nguyên",
+        "Thành phố Sông Công"
+       ]
+      }
+     ],
+     "warned_h_before": 64.2,
+     "town_first": {
+      "Vĩnh Tuy": 64.2,
+      "Long Bien": 64.2,
+      "Trâu Quỳ": 64.2,
+      "Vinhomes Ocean Park": 64.2,
+      "Haiphong": 64.2,
+      "Đố Sơn": 64.2,
+      "Mỹ Hào": 64.2,
+      "Ecopark": 64.2,
+      "Nam Định": 64.2,
+      "Thuận Thanh": 64.2,
+      "Bắc Ninh": 64.2,
+      "Cung Kiệm": 64.2,
+      "Gia Lâm": 64.2,
+      "Việt Yên": 64.2,
+      "Chũ": 64.2,
+      "Bắc Giang": 64.2,
+      "Thành Phố Uông Bí": 64.2,
+      "Hạ Long": 64.2,
+      "Thị Trấn Đông Triều": 64.2,
+      "Cát Bà": 64.2,
+      "Cẩm Phả Mines": 64.2,
+      "Cẩm Phả": 64.2,
+      "Hải Dương": 64.2,
+      "Chí Linh": 64.2,
+      "Thái Bình": 64.2,
+      "Yên Phụ": 52.2,
+      "Xuân Mai": 52.2,
+      "Trung Phụng": 52.2,
+      "Thượng Cát": 52.2,
+      "Thanh Liệt": 52.2,
+      "Tây Hồ": 52.2,
+      "Sơn Tây": 52.2,
+      "Phú Đô": 52.2,
+      "Nghĩa Đô": 52.2,
+      "Mai Dịch": 52.2,
+      "Liễu Giai": 52.2,
+      "Hanoi": 52.2,
+      "Hà Đông": 52.2,
+      "Dịch Vọng": 52.2,
+      "Đan Phượng": 52.2,
+      "Dại Mỗ": 52.2,
+      "Cổ Lóa": 52.2,
+      "Bạch Mai": 52.2,
+      "Ba Dinh": 52.2,
+      "Sóc Sơn": 52.2,
+      "Cầu Diễn": 52.2,
+      "Cầu Giấy": 52.2,
+      "Thanh Xuân": 52.2,
+      "Hoàn Kiếm": 52.2,
+      "Hai Bà Trưng": 52.2,
+      "Tây Mỗ": 52.2,
+      "Cửa Nam": 52.2,
+      "Ô Chợ Dừa": 52.2,
+      "Láng Thượng": 52.2,
+      "Bắc Từ Liêm": 52.2,
+      "Vinhomes Smart City": 52.2,
+      "Vinhomes Times City": 52.2,
+      "Vinhomes Royal City": 52.2,
+      "Yên Hòa": 52.2,
+      "Việt Trì": 52.2,
+      "Phú Thọ": 52.2,
+      "Hòa Bình": 52.2,
+      "Hưng Yên": 52.2,
+      "Ninh Bình": 52.2,
+      "Thái Nguyên": 52.2,
+      "Thành phố Sông Công": 52.2,
+      "Phủ Lý": 52.2,
+      "Vĩnh Yên": 52.2,
+      "Phúc Yên": 52.2,
+      "Quang Minh": 52.2,
+      "Thanh Hóa": 40.2,
+      "Bỉm Sơn": 40.2
+     }
+    },
+    {
+     "key": "either",
+     "label": "New method · either model",
+     "world_per_day": 155.8,
+     "messages": [
+      {
+       "at": "2024-09-06T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 68.2,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-06T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 68.2,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-06T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 68.2,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-06T03:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 68.2,
+       "towns": [
+        "Thành Phố Uông Bí",
+        "Hạ Long",
+        "Thị Trấn Đông Triều",
+        "Cát Bà",
+        "Cẩm Phả Mines",
+        "Cẩm Phả"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 64.2,
+       "towns": [
+        "Vĩnh Tuy",
+        "Long Bien",
+        "Trâu Quỳ",
+        "Vinhomes Ocean Park"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 64.2,
+       "towns": [
+        "Mỹ Hào",
+        "Ecopark"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 64.2,
+       "towns": [
+        "Việt Yên",
+        "Chũ",
+        "Bắc Giang"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 64.2,
+       "towns": [
+        "Thuận Thanh",
+        "Bắc Ninh",
+        "Cung Kiệm",
+        "Gia Lâm"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 64.2,
+       "towns": [
+        "Hải Dương",
+        "Chí Linh"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 64.2,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 64.2,
+       "towns": [
+        "Thành Phố Uông Bí",
+        "Hạ Long",
+        "Thị Trấn Đông Triều",
+        "Cát Bà",
+        "Cẩm Phả Mines",
+        "Cẩm Phả"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Yên Phụ",
+        "Xuân Mai",
+        "Trung Phụng",
+        "Thượng Cát",
+        "Thanh Liệt",
+        "Tây Hồ",
+        "Sơn Tây",
+        "Phú Đô",
+        "Nghĩa Đô",
+        "Mai Dịch",
+        "Liễu Giai",
+        "Hanoi",
+        "Hà Đông",
+        "Dịch Vọng",
+        "Đan Phượng",
+        "Dại Mỗ",
+        "Cổ Lóa",
+        "Bạch Mai",
+        "Ba Dinh",
+        "Sóc Sơn",
+        "Cầu Diễn",
+        "Cầu Giấy",
+        "Thanh Xuân",
+        "Hoàn Kiếm",
+        "Hai Bà Trưng",
+        "Tây Mỗ",
+        "Cửa Nam",
+        "Ô Chợ Dừa",
+        "Láng Thượng",
+        "Bắc Từ Liêm",
+        "Vinhomes Smart City",
+        "Vinhomes Times City",
+        "Vinhomes Royal City",
+        "Yên Hòa",
+        "Vĩnh Tuy",
+        "Long Bien",
+        "Trâu Quỳ",
+        "Vinhomes Ocean Park"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Việt Trì",
+        "Phú Thọ"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 56.2,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Hưng Yên",
+        "Mỹ Hào",
+        "Ecopark"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 56.2,
+       "towns": [
+        "Ninh Bình"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 56.2,
+       "towns": [
+        "Phủ Lý"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Vĩnh Yên",
+        "Phúc Yên",
+        "Quang Minh"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Thuận Thanh",
+        "Bắc Ninh",
+        "Gia Lâm"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 56.2,
+       "towns": [
+        "Hải Dương",
+        "Chí Linh"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 56.2,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Thái Nguyên",
+        "Thành phố Sông Công"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Update",
+       "level": "Extreme",
+       "h_before": 56.2,
+       "towns": [
+        "Thành Phố Uông Bí",
+        "Cát Bà",
+        "Thị Trấn Đông Triều"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 52.2,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 52.2,
+       "towns": [
+        "Phủ Lý"
+       ]
+      },
+      {
+       "at": "2024-09-06T21:45Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 50.2,
+       "towns": [
+        "Yên Phụ",
+        "Trung Phụng",
+        "Thượng Cát",
+        "Thanh Liệt",
+        "Tây Hồ",
+        "Phú Đô",
+        "Nghĩa Đô",
+        "Mai Dịch",
+        "Liễu Giai",
+        "Hanoi",
+        "Hà Đông",
+        "Dịch Vọng",
+        "Đan Phượng",
+        "Dại Mỗ",
+        "Cổ Lóa",
+        "Bạch Mai",
+        "Ba Dinh",
+        "Cầu Diễn",
+        "Cầu Giấy",
+        "Thanh Xuân",
+        "Hoàn Kiếm",
+        "Hai Bà Trưng",
+        "Tây Mỗ",
+        "Cửa Nam",
+        "Ô Chợ Dừa",
+        "Láng Thượng",
+        "Bắc Từ Liêm",
+        "Vinhomes Smart City",
+        "Vinhomes Times City",
+        "Vinhomes Royal City",
+        "Yên Hòa"
+       ]
+      },
+      {
+       "at": "2024-09-07T03:45Z",
+       "change": "Update",
+       "level": "Extreme",
+       "h_before": 44.2,
+       "towns": [
+        "Xuân Mai"
+       ]
+      },
+      {
+       "at": "2024-09-07T07:49Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 40.2,
+       "towns": [
+        "Thuận Thanh",
+        "Gia Lâm"
+       ]
+      },
+      {
+       "at": "2024-09-07T07:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 40.2,
+       "towns": [
+        "Thanh Hóa",
+        "Bỉm Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-07T07:49Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 40.2,
+       "towns": [
+        "Mỹ Hào",
+        "Ecopark"
+       ]
+      },
+      {
+       "at": "2024-09-07T09:45Z",
+       "change": "Update",
+       "level": "Extreme",
+       "h_before": 38.2,
+       "towns": [
+        "Vĩnh Tuy",
+        "Long Bien",
+        "Trâu Quỳ",
+        "Vinhomes Ocean Park"
+       ]
+      },
+      {
+       "at": "2024-09-08T07:49Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": 16.2,
+       "towns": [
+        "Phú Thọ"
+       ]
+      },
+      {
+       "at": "2024-09-08T07:49Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": 16.2,
+       "towns": [
+        "Hạ Long"
+       ]
+      },
+      {
+       "at": "2024-09-08T19:49Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": 4.2,
+       "towns": [
+        "Việt Trì",
+        "Phú Thọ"
+       ]
+      },
+      {
+       "at": "2024-09-08T19:49Z",
+       "change": "All clear",
+       "level": "Extreme",
+       "h_before": 4.2,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-08T19:49Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": 4.2,
+       "towns": [
+        "Cát Bà",
+        "Hạ Long"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "Extreme",
+       "h_before": -0.7,
+       "towns": [
+        "Vĩnh Tuy",
+        "Long Bien",
+        "Trâu Quỳ",
+        "Vinhomes Ocean Park",
+        "Yên Phụ",
+        "Xuân Mai",
+        "Trung Phụng",
+        "Thượng Cát",
+        "Thanh Liệt",
+        "Tây Hồ",
+        "Phú Đô",
+        "Nghĩa Đô",
+        "Mai Dịch",
+        "Liễu Giai",
+        "Hanoi",
+        "Hà Đông",
+        "Dịch Vọng",
+        "Đan Phượng",
+        "Dại Mỗ",
+        "Cổ Lóa",
+        "Bạch Mai",
+        "Ba Dinh",
+        "Cầu Diễn",
+        "Cầu Giấy",
+        "Thanh Xuân",
+        "Hoàn Kiếm",
+        "Hai Bà Trưng",
+        "Tây Mỗ",
+        "Cửa Nam",
+        "Ô Chợ Dừa",
+        "Láng Thượng",
+        "Bắc Từ Liêm",
+        "Vinhomes Smart City",
+        "Vinhomes Times City",
+        "Vinhomes Royal City",
+        "Yên Hòa",
+        "Sơn Tây",
+        "Sóc Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -0.7,
+       "towns": [
+        "Thanh Hóa",
+        "Bỉm Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -0.7,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "Extreme",
+       "h_before": -0.7,
+       "towns": [
+        "Mỹ Hào",
+        "Ecopark",
+        "Hưng Yên"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -0.7,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -0.7,
+       "towns": [
+        "Ninh Bình"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -0.7,
+       "towns": [
+        "Phủ Lý"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -0.7,
+       "towns": [
+        "Vĩnh Yên",
+        "Phúc Yên",
+        "Quang Minh"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "Extreme",
+       "h_before": -0.7,
+       "towns": [
+        "Hải Dương",
+        "Chí Linh"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -0.7,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-09T03:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": -3.8,
+       "towns": [
+        "Yên Phụ",
+        "Vĩnh Tuy",
+        "Trung Phụng",
+        "Long Bien",
+        "Thượng Cát",
+        "Thanh Liệt",
+        "Tây Hồ",
+        "Sơn Tây",
+        "Phú Đô",
+        "Nghĩa Đô",
+        "Mai Dịch",
+        "Liễu Giai",
+        "Hanoi",
+        "Hà Đông",
+        "Dịch Vọng",
+        "Đan Phượng",
+        "Dại Mỗ",
+        "Cổ Lóa",
+        "Bạch Mai",
+        "Ba Dinh",
+        "Sóc Sơn",
+        "Cầu Diễn",
+        "Trâu Quỳ",
+        "Cầu Giấy",
+        "Thanh Xuân",
+        "Hoàn Kiếm",
+        "Hai Bà Trưng",
+        "Tây Mỗ",
+        "Cửa Nam",
+        "Ô Chợ Dừa",
+        "Láng Thượng",
+        "Bắc Từ Liêm",
+        "Vinhomes Ocean Park",
+        "Vinhomes Smart City",
+        "Vinhomes Times City",
+        "Vinhomes Royal City",
+        "Yên Hòa"
+       ]
+      },
+      {
+       "at": "2024-09-09T03:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": -3.8,
+       "towns": [
+        "Việt Trì"
+       ]
+      },
+      {
+       "at": "2024-09-09T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -3.8,
+       "towns": [
+        "Mỹ Hào",
+        "Ecopark"
+       ]
+      },
+      {
+       "at": "2024-09-09T03:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": -3.8,
+       "towns": [
+        "Vĩnh Yên",
+        "Phúc Yên",
+        "Quang Minh"
+       ]
+      },
+      {
+       "at": "2024-09-09T03:45Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": -3.8,
+       "towns": [
+        "Thuận Thanh",
+        "Bắc Ninh",
+        "Gia Lâm"
+       ]
+      },
+      {
+       "at": "2024-09-09T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -3.8,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-09T03:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -3.8,
+       "towns": [
+        "Thái Nguyên",
+        "Thành phố Sông Công"
+       ]
+      },
+      {
+       "at": "2024-09-09T07:49Z",
+       "change": "Update",
+       "level": "Extreme",
+       "h_before": -7.8,
+       "towns": [
+        "Hạ Long"
+       ]
+      },
+      {
+       "at": "2024-09-09T09:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -9.8,
+       "towns": [
+        "Xuân Mai"
+       ]
+      },
+      {
+       "at": "2024-09-09T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -9.8,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-09T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -9.8,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-09T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -9.8,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-09T09:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": -9.8,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-09T12:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -12.7,
+       "towns": [
+        "Ninh Bình"
+       ]
+      },
+      {
+       "at": "2024-09-09T15:45Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": -15.8,
+       "towns": [
+        "Sơn Tây"
+       ]
+      },
+      {
+       "at": "2024-09-09T15:45Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": -15.8,
+       "towns": [
+        "Phú Thọ",
+        "Việt Trì"
+       ]
+      },
+      {
+       "at": "2024-09-09T15:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": -15.8,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-09T15:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -15.8,
+       "towns": [
+        "Hưng Yên"
+       ]
+      },
+      {
+       "at": "2024-09-09T15:45Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": -15.8,
+       "towns": [
+        "Vĩnh Yên"
+       ]
+      },
+      {
+       "at": "2024-09-09T15:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -15.8,
+       "towns": [
+        "Hải Dương",
+        "Chí Linh"
+       ]
+      },
+      {
+       "at": "2024-09-09T15:45Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": -15.8,
+       "towns": [
+        "Haiphong",
+        "Đố Sơn"
+       ]
+      },
+      {
+       "at": "2024-09-09T15:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": -15.8,
+       "towns": [
+        "Thái Nguyên",
+        "Thành phố Sông Công"
+       ]
+      },
+      {
+       "at": "2024-09-09T15:45Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": -15.8,
+       "towns": [
+        "Cẩm Phả Mines",
+        "Cẩm Phả",
+        "Thị Trấn Đông Triều",
+        "Cát Bà"
+       ]
+      },
+      {
+       "at": "2024-09-09T19:49Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": -19.8,
+       "towns": [
+        "Việt Yên",
+        "Bắc Giang"
+       ]
+      },
+      {
+       "at": "2024-09-09T19:49Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": -19.8,
+       "towns": [
+        "Cung Kiệm"
+       ]
+      },
+      {
+       "at": "2024-09-09T21:45Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": -21.8,
+       "towns": [
+        "Thành Phố Uông Bí",
+        "Hạ Long",
+        "Thị Trấn Đông Triều"
+       ]
+      },
+      {
+       "at": "2024-09-10T00:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -24.7,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-10T00:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -24.7,
+       "towns": [
+        "Phủ Lý"
+       ]
+      },
+      {
+       "at": "2024-09-10T00:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -24.7,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-10T03:45Z",
+       "change": "Update",
+       "level": "Extreme",
+       "h_before": -27.8,
+       "towns": [
+        "Thành Phố Uông Bí"
+       ]
+      },
+      {
+       "at": "2024-09-10T12:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -36.7,
+       "towns": [
+        "Thanh Hóa"
+       ]
+      },
+      {
+       "at": "2024-09-10T19:49Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -43.8,
+       "towns": [
+        "Hưng Yên"
+       ]
+      },
+      {
+       "at": "2024-09-10T19:49Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": -43.8,
+       "towns": [
+        "Phủ Lý"
+       ]
+      },
+      {
+       "at": "2024-09-10T21:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -45.8,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-11T00:42Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -48.7,
+       "towns": [
+        "Yên Phụ",
+        "Trung Phụng",
+        "Thượng Cát",
+        "Thanh Liệt",
+        "Tây Hồ",
+        "Phú Đô",
+        "Nghĩa Đô",
+        "Mai Dịch",
+        "Liễu Giai",
+        "Hanoi",
+        "Hà Đông",
+        "Dịch Vọng",
+        "Đan Phượng",
+        "Dại Mỗ",
+        "Cổ Lóa",
+        "Bạch Mai",
+        "Ba Dinh",
+        "Cầu Diễn",
+        "Cầu Giấy",
+        "Thanh Xuân",
+        "Hoàn Kiếm",
+        "Hai Bà Trưng",
+        "Tây Mỗ",
+        "Cửa Nam",
+        "Ô Chợ Dừa",
+        "Láng Thượng",
+        "Bắc Từ Liêm",
+        "Vinhomes Smart City",
+        "Vinhomes Times City",
+        "Vinhomes Royal City",
+        "Yên Hòa"
+       ]
+      },
+      {
+       "at": "2024-09-11T00:42Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -48.7,
+       "towns": [
+        "Ninh Bình"
+       ]
+      },
+      {
+       "at": "2024-09-11T00:42Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -48.7,
+       "towns": [
+        "Hải Dương",
+        "Chí Linh"
+       ]
+      },
+      {
+       "at": "2024-09-11T12:42Z",
+       "change": "All clear",
+       "level": "Extreme",
+       "h_before": -60.7,
+       "towns": [
+        "Thuận Thanh",
+        "Gia Lâm",
+        "Bắc Ninh",
+        "Cung Kiệm"
+       ]
+      },
+      {
+       "at": "2024-09-11T12:42Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -60.7,
+       "towns": [
+        "Việt Trì",
+        "Phú Thọ"
+       ]
+      },
+      {
+       "at": "2024-09-11T12:42Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -60.7,
+       "towns": [
+        "Vĩnh Yên",
+        "Phúc Yên",
+        "Quang Minh"
+       ]
+      },
+      {
+       "at": "2024-09-11T15:45Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -63.8,
+       "towns": [
+        "Mỹ Hào",
+        "Ecopark",
+        "Hưng Yên"
+       ]
+      },
+      {
+       "at": "2024-09-11T19:49Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -67.8,
+       "towns": [
+        "Thái Nguyên",
+        "Thành phố Sông Công"
+       ]
+      }
+     ],
+     "warned_h_before": 68.2,
+     "town_first": {
+      "Thái Bình": 68.2,
+      "Haiphong": 68.2,
+      "Đố Sơn": 68.2,
+      "Nam Định": 68.2,
+      "Thành Phố Uông Bí": 68.2,
+      "Hạ Long": 68.2,
+      "Thị Trấn Đông Triều": 68.2,
+      "Cát Bà": 68.2,
+      "Cẩm Phả Mines": 68.2,
+      "Cẩm Phả": 68.2,
+      "Vĩnh Tuy": 64.2,
+      "Long Bien": 64.2,
+      "Trâu Quỳ": 64.2,
+      "Vinhomes Ocean Park": 64.2,
+      "Mỹ Hào": 64.2,
+      "Ecopark": 64.2,
+      "Việt Yên": 64.2,
+      "Chũ": 64.2,
+      "Bắc Giang": 64.2,
+      "Thuận Thanh": 64.2,
+      "Bắc Ninh": 64.2,
+      "Cung Kiệm": 64.2,
+      "Gia Lâm": 64.2,
+      "Hải Dương": 64.2,
+      "Chí Linh": 64.2,
+      "Yên Phụ": 56.2,
+      "Xuân Mai": 56.2,
+      "Trung Phụng": 56.2,
+      "Thượng Cát": 56.2,
+      "Thanh Liệt": 56.2,
+      "Tây Hồ": 56.2,
+      "Sơn Tây": 56.2,
+      "Phú Đô": 56.2,
+      "Nghĩa Đô": 56.2,
+      "Mai Dịch": 56.2,
+      "Liễu Giai": 56.2,
+      "Hanoi": 56.2,
+      "Hà Đông": 56.2,
+      "Dịch Vọng": 56.2,
+      "Đan Phượng": 56.2,
+      "Dại Mỗ": 56.2,
+      "Cổ Lóa": 56.2,
+      "Bạch Mai": 56.2,
+      "Ba Dinh": 56.2,
+      "Sóc Sơn": 56.2,
+      "Cầu Diễn": 56.2,
+      "Cầu Giấy": 56.2,
+      "Thanh Xuân": 56.2,
+      "Hoàn Kiếm": 56.2,
+      "Hai Bà Trưng": 56.2,
+      "Tây Mỗ": 56.2,
+      "Cửa Nam": 56.2,
+      "Ô Chợ Dừa": 56.2,
+      "Láng Thượng": 56.2,
+      "Bắc Từ Liêm": 56.2,
+      "Vinhomes Smart City": 56.2,
+      "Vinhomes Times City": 56.2,
+      "Vinhomes Royal City": 56.2,
+      "Yên Hòa": 56.2,
+      "Việt Trì": 56.2,
+      "Phú Thọ": 56.2,
+      "Hòa Bình": 56.2,
+      "Hưng Yên": 56.2,
+      "Ninh Bình": 56.2,
+      "Phủ Lý": 56.2,
+      "Vĩnh Yên": 56.2,
+      "Phúc Yên": 56.2,
+      "Quang Minh": 56.2,
+      "Thái Nguyên": 56.2,
+      "Thành phố Sông Công": 56.2,
+      "Thanh Hóa": 40.2,
+      "Bỉm Sơn": 40.2
+     }
+    },
+    {
+     "key": "both",
+     "label": "New method · both must agree",
+     "world_per_day": 20.5,
+     "messages": [
+      {
+       "at": "2024-09-06T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 68.2,
+       "towns": [
+        "Thị Trấn Đông Triều",
+        "Cát Bà",
+        "Cẩm Phả Mines",
+        "Cẩm Phả",
+        "Hạ Long"
+       ]
+      },
+      {
+       "at": "2024-09-06T03:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 68.2,
+       "towns": [
+        "Đố Sơn",
+        "Haiphong"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 64.2,
+       "towns": [
+        "Chũ",
+        "Bắc Giang",
+        "Việt Yên"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 64.2,
+       "towns": [
+        "Bắc Ninh",
+        "Cung Kiệm"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 64.2,
+       "towns": [
+        "Chí Linh",
+        "Hải Dương"
+       ]
+      },
+      {
+       "at": "2024-09-06T07:49Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 64.2,
+       "towns": [
+        "Thành Phố Uông Bí",
+        "Thị Trấn Đông Triều",
+        "Cát Bà",
+        "Hạ Long"
+       ]
+      },
+      {
+       "at": "2024-09-06T09:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 62.2,
+       "towns": [
+        "Đố Sơn",
+        "Haiphong"
+       ]
+      },
+      {
+       "at": "2024-09-06T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 62.2,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-06T09:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 62.2,
+       "towns": [
+        "Chí Linh",
+        "Hải Dương"
+       ]
+      },
+      {
+       "at": "2024-09-06T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 62.2,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Hà Đông",
+        "Dịch Vọng",
+        "Đan Phượng",
+        "Dại Mỗ",
+        "Cổ Lóa",
+        "Bạch Mai",
+        "Ba Dinh",
+        "Sóc Sơn",
+        "Cầu Diễn",
+        "Trâu Quỳ",
+        "Cầu Giấy",
+        "Thanh Xuân",
+        "Hoàn Kiếm",
+        "Hai Bà Trưng",
+        "Tây Mỗ",
+        "Cửa Nam",
+        "Ô Chợ Dừa",
+        "Láng Thượng",
+        "Bắc Từ Liêm",
+        "Vinhomes Ocean Park",
+        "Vinhomes Smart City",
+        "Vinhomes Times City",
+        "Vinhomes Royal City",
+        "Yên Hòa",
+        "Yên Phụ",
+        "Xuân Mai",
+        "Vĩnh Tuy",
+        "Trung Phụng",
+        "Long Bien",
+        "Thượng Cát",
+        "Thanh Liệt",
+        "Tây Hồ",
+        "Sơn Tây",
+        "Phú Đô",
+        "Nghĩa Đô",
+        "Mai Dịch",
+        "Liễu Giai",
+        "Hanoi"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Ecopark",
+        "Mỹ Hào",
+        "Hưng Yên"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Gia Lâm",
+        "Thuận Thanh",
+        "Bắc Ninh"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Việt Trì",
+        "Phú Thọ"
+       ]
+      },
+      {
+       "at": "2024-09-06T15:45Z",
+       "change": "Warning",
+       "level": "High",
+       "h_before": 56.2,
+       "towns": [
+        "Quang Minh",
+        "Vĩnh Yên",
+        "Phúc Yên"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 52.2,
+       "towns": [
+        "Đố Sơn",
+        "Haiphong"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 52.2,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 52.2,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-06T19:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 52.2,
+       "towns": [
+        "Phủ Lý"
+       ]
+      },
+      {
+       "at": "2024-09-06T21:45Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": 50.2,
+       "towns": [
+        "Xuân Mai"
+       ]
+      },
+      {
+       "at": "2024-09-06T21:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 50.2,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-06T21:45Z",
+       "change": "Update",
+       "level": "High",
+       "h_before": 50.2,
+       "towns": [
+        "Hưng Yên"
+       ]
+      },
+      {
+       "at": "2024-09-06T21:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": 50.2,
+       "towns": [
+        "Ninh Bình"
+       ]
+      },
+      {
+       "at": "2024-09-07T03:45Z",
+       "change": "Upgrade",
+       "level": "Extreme",
+       "h_before": 44.2,
+       "towns": [
+        "Cát Bà"
+       ]
+      },
+      {
+       "at": "2024-09-07T03:45Z",
+       "change": "Upgrade",
+       "level": "High",
+       "h_before": 44.2,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-08T19:49Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": 4.2,
+       "towns": [
+        "Hà Đông",
+        "Dịch Vọng",
+        "Đan Phượng",
+        "Dại Mỗ",
+        "Cổ Lóa",
+        "Bạch Mai",
+        "Ba Dinh",
+        "Sóc Sơn",
+        "Cầu Diễn",
+        "Trâu Quỳ",
+        "Cầu Giấy",
+        "Thanh Xuân",
+        "Hoàn Kiếm",
+        "Hai Bà Trưng",
+        "Tây Mỗ",
+        "Cửa Nam",
+        "Ô Chợ Dừa",
+        "Láng Thượng",
+        "Bắc Từ Liêm",
+        "Vinhomes Ocean Park",
+        "Vinhomes Smart City",
+        "Vinhomes Times City",
+        "Vinhomes Royal City",
+        "Yên Hòa",
+        "Yên Phụ",
+        "Xuân Mai",
+        "Vĩnh Tuy",
+        "Trung Phụng",
+        "Long Bien",
+        "Thượng Cát",
+        "Thanh Liệt",
+        "Tây Hồ",
+        "Sơn Tây",
+        "Phú Đô",
+        "Nghĩa Đô",
+        "Mai Dịch",
+        "Liễu Giai",
+        "Hanoi"
+       ]
+      },
+      {
+       "at": "2024-09-08T19:49Z",
+       "change": "All clear",
+       "level": "Extreme",
+       "h_before": 4.2,
+       "towns": [
+        "Đố Sơn",
+        "Haiphong"
+       ]
+      },
+      {
+       "at": "2024-09-08T19:49Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": 4.2,
+       "towns": [
+        "Ecopark",
+        "Mỹ Hào",
+        "Hưng Yên"
+       ]
+      },
+      {
+       "at": "2024-09-08T19:49Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": 4.2,
+       "towns": [
+        "Nam Định"
+       ]
+      },
+      {
+       "at": "2024-09-08T19:49Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": 4.2,
+       "towns": [
+        "Bắc Ninh",
+        "Gia Lâm",
+        "Thuận Thanh",
+        "Cung Kiệm"
+       ]
+      },
+      {
+       "at": "2024-09-08T19:49Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": 4.2,
+       "towns": [
+        "Việt Trì",
+        "Phú Thọ"
+       ]
+      },
+      {
+       "at": "2024-09-08T19:49Z",
+       "change": "All clear",
+       "level": "Extreme",
+       "h_before": 4.2,
+       "towns": [
+        "Cát Bà",
+        "Thị Trấn Đông Triều",
+        "Hạ Long",
+        "Thành Phố Uông Bí",
+        "Cẩm Phả Mines",
+        "Cẩm Phả"
+       ]
+      },
+      {
+       "at": "2024-09-08T19:49Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": 4.2,
+       "towns": [
+        "Chí Linh",
+        "Hải Dương"
+       ]
+      },
+      {
+       "at": "2024-09-08T19:49Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": 4.2,
+       "towns": [
+        "Thái Bình"
+       ]
+      },
+      {
+       "at": "2024-09-08T19:49Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": 4.2,
+       "towns": [
+        "Phủ Lý"
+       ]
+      },
+      {
+       "at": "2024-09-08T19:49Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": 4.2,
+       "towns": [
+        "Quang Minh",
+        "Vĩnh Yên",
+        "Phúc Yên"
+       ]
+      },
+      {
+       "at": "2024-09-09T00:42Z",
+       "change": "All clear",
+       "level": "High",
+       "h_before": -0.7,
+       "towns": [
+        "Hòa Bình"
+       ]
+      },
+      {
+       "at": "2024-09-09T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -9.8,
+       "towns": [
+        "Cát Bà"
+       ]
+      },
+      {
+       "at": "2024-09-09T15:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -15.8,
+       "towns": [
+        "Thành Phố Uông Bí"
+       ]
+      },
+      {
+       "at": "2024-09-09T21:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -21.8,
+       "towns": [
+        "Cát Bà"
+       ]
+      },
+      {
+       "at": "2024-09-10T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -33.8,
+       "towns": [
+        "Thành Phố Uông Bí",
+        "Hạ Long"
+       ]
+      },
+      {
+       "at": "2024-09-10T09:45Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -33.8,
+       "towns": [
+        "Đố Sơn",
+        "Haiphong"
+       ]
+      },
+      {
+       "at": "2024-09-10T15:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -39.8,
+       "towns": [
+        "Cẩm Phả Mines",
+        "Cẩm Phả"
+       ]
+      },
+      {
+       "at": "2024-09-10T21:45Z",
+       "change": "Update",
+       "level": "Medium",
+       "h_before": -45.8,
+       "towns": [
+        "Cát Bà"
+       ]
+      },
+      {
+       "at": "2024-09-11T07:49Z",
+       "change": "Warning",
+       "level": "Medium",
+       "h_before": -55.8,
+       "towns": [
+        "Hưng Yên"
+       ]
+      },
+      {
+       "at": "2024-09-11T19:49Z",
+       "change": "All clear",
+       "level": "Medium",
+       "h_before": -67.8,
+       "towns": [
+        "Đố Sơn",
+        "Haiphong"
+       ]
+      }
+     ],
+     "warned_h_before": 68.2,
+     "town_first": {
+      "Thị Trấn Đông Triều": 68.2,
+      "Cát Bà": 68.2,
+      "Cẩm Phả Mines": 68.2,
+      "Cẩm Phả": 68.2,
+      "Hạ Long": 68.2,
+      "Đố Sơn": 68.2,
+      "Haiphong": 68.2,
+      "Chũ": 64.2,
+      "Bắc Giang": 64.2,
+      "Việt Yên": 64.2,
+      "Bắc Ninh": 64.2,
+      "Cung Kiệm": 64.2,
+      "Chí Linh": 64.2,
+      "Hải Dương": 64.2,
+      "Thành Phố Uông Bí": 64.2,
+      "Nam Định": 62.2,
+      "Thái Bình": 62.2,
+      "Hà Đông": 56.2,
+      "Dịch Vọng": 56.2,
+      "Đan Phượng": 56.2,
+      "Dại Mỗ": 56.2,
+      "Cổ Lóa": 56.2,
+      "Bạch Mai": 56.2,
+      "Ba Dinh": 56.2,
+      "Sóc Sơn": 56.2,
+      "Cầu Diễn": 56.2,
+      "Trâu Quỳ": 56.2,
+      "Cầu Giấy": 56.2,
+      "Thanh Xuân": 56.2,
+      "Hoàn Kiếm": 56.2,
+      "Hai Bà Trưng": 56.2,
+      "Tây Mỗ": 56.2,
+      "Cửa Nam": 56.2,
+      "Ô Chợ Dừa": 56.2,
+      "Láng Thượng": 56.2,
+      "Bắc Từ Liêm": 56.2,
+      "Vinhomes Ocean Park": 56.2,
+      "Vinhomes Smart City": 56.2,
+      "Vinhomes Times City": 56.2,
+      "Vinhomes Royal City": 56.2,
+      "Yên Hòa": 56.2,
+      "Yên Phụ": 56.2,
+      "Xuân Mai": 56.2,
+      "Vĩnh Tuy": 56.2,
+      "Trung Phụng": 56.2,
+      "Long Bien": 56.2,
+      "Thượng Cát": 56.2,
+      "Thanh Liệt": 56.2,
+      "Tây Hồ": 56.2,
+      "Sơn Tây": 56.2,
+      "Phú Đô": 56.2,
+      "Nghĩa Đô": 56.2,
+      "Mai Dịch": 56.2,
+      "Liễu Giai": 56.2,
+      "Hanoi": 56.2,
+      "Ecopark": 56.2,
+      "Mỹ Hào": 56.2,
+      "Hưng Yên": 56.2,
+      "Gia Lâm": 56.2,
+      "Thuận Thanh": 56.2,
+      "Việt Trì": 56.2,
+      "Phú Thọ": 56.2,
+      "Quang Minh": 56.2,
+      "Vĩnh Yên": 56.2,
+      "Phúc Yên": 56.2,
+      "Phủ Lý": 52.2,
+      "Hòa Bình": 50.2,
+      "Ninh Bình": 50.2
+     }
+    }
+   ],
+   "runs": {
+    "gfs": 32,
+    "ecmwf": 24
+   },
+   "towns": [
+    [
+     "Ba Dinh",
+     21.0365,
+     105.8268
+    ],
+    [
+     "Bạch Mai",
+     20.9833,
+     105.8333
+    ],
+    [
+     "Bắc Giang",
+     21.2731,
+     106.1946
+    ],
+    [
+     "Bắc Ninh",
+     21.1861,
+     106.0763
+    ],
+    [
+     "Bắc Từ Liêm",
+     21.0653,
+     105.7466
+    ],
+    [
+     "Bỉm Sơn",
+     20.0781,
+     105.8603
+    ],
+    [
+     "Chí Linh",
+     21.0667,
+     106.3167
+    ],
+    [
+     "Chũ",
+     21.3738,
+     106.5665
+    ],
+    [
+     "Cung Kiệm",
+     21.187,
+     106.1608
+    ],
+    [
+     "Cát Bà",
+     20.7278,
+     107.0482
+    ],
+    [
+     "Cầu Diễn",
+     21.0393,
+     105.7666
+    ],
+    [
+     "Cầu Giấy",
+     21.0323,
+     105.8007
+    ],
+    [
+     "Cẩm Phả",
+     21.01,
+     107.2734
+    ],
+    [
+     "Cẩm Phả Mines",
+     21.0167,
+     107.3
+    ],
+    [
+     "Cổ Lóa",
+     21.1167,
+     105.8667
+    ],
+    [
+     "Cửa Nam",
+     21.0211,
+     105.8523
+    ],
+    [
+     "Dại Mỗ",
+     20.9833,
+     105.7667
+    ],
+    [
+     "Dịch Vọng",
+     21.0333,
+     105.8
+    ],
+    [
+     "Ecopark",
+     20.9621,
+     105.9318
+    ],
+    [
+     "Gia Lâm",
+     21.0535,
+     106.0071
+    ],
+    [
+     "Hai Bà Trưng",
+     21.0134,
+     105.8477
+    ],
+    [
+     "Haiphong",
+     20.8648,
+     106.6834
+    ],
+    [
+     "Hanoi",
+     21.0245,
+     105.8412
+    ],
+    [
+     "Hoàn Kiếm",
+     21.0286,
+     105.8506
+    ],
+    [
+     "Hà Đông",
+     20.9714,
+     105.7788
+    ],
+    [
+     "Hòa Bình",
+     20.8172,
+     105.3376
+    ],
+    [
+     "Hưng Yên",
+     20.6464,
+     106.0511
+    ],
+    [
+     "Hạ Long",
+     20.9505,
+     107.0734
+    ],
+    [
+     "Hải Dương",
+     20.941,
+     106.333
+    ],
+    [
+     "Liễu Giai",
+     21.0333,
+     105.8167
+    ],
+    [
+     "Long Bien",
+     21.0333,
+     105.9
+    ],
+    [
+     "Láng Thượng",
+     21.0237,
+     105.8036
+    ],
+    [
+     "Mai Dịch",
+     21.0333,
+     105.7833
+    ],
+    [
+     "Mỹ Hào",
+     20.9167,
+     106.0833
+    ],
+    [
+     "Nam Định",
+     20.4339,
+     106.1773
+    ],
+    [
+     "Nghĩa Đô",
+     21.05,
+     105.8
+    ],
+    [
+     "Ninh Bình",
+     20.2581,
+     105.9797
+    ],
+    [
+     "Phú Thọ",
+     21.3996,
+     105.2222
+    ],
+    [
+     "Phú Đô",
+     21.0167,
+     105.7667
+    ],
+    [
+     "Phúc Yên",
+     21.237,
+     105.7048
+    ],
+    [
+     "Phủ Lý",
+     20.5453,
+     105.9122
+    ],
+    [
+     "Quang Minh",
+     21.1888,
+     105.7727
+    ],
+    [
+     "Sóc Sơn",
+     21.2578,
+     105.8489
+    ],
+    [
+     "Sơn Tây",
+     21.1405,
+     105.5069
+    ],
+    [
+     "Sầm Sơn",
+     19.7333,
+     105.9
+    ],
+    [
+     "Thanh Hóa",
+     19.8,
+     105.7667
+    ],
+    [
+     "Thanh Liệt",
+     20.9667,
+     105.8167
+    ],
+    [
+     "Thanh Xuân",
+     20.9947,
+     105.7998
+    ],
+    [
+     "Thuận Thanh",
+     21.046,
+     106.079
+    ],
+    [
+     "Thành Phố Uông Bí",
+     21.0343,
+     106.7705
+    ],
+    [
+     "Thành phố Sông Công",
+     21.4772,
+     105.8414
+    ],
+    [
+     "Thái Bình",
+     20.45,
+     106.34
+    ],
+    [
+     "Thái Nguyên",
+     21.5942,
+     105.8482
+    ],
+    [
+     "Thượng Cát",
+     21.0934,
+     105.7319
+    ],
+    [
+     "Thị Trấn Đông Triều",
+     21.0824,
+     106.5138
+    ],
+    [
+     "Trung Phụng",
+     21.0,
+     105.8333
+    ],
+    [
+     "Trâu Quỳ",
+     21.0195,
+     105.9369
+    ],
+    [
+     "Tây Hồ",
+     21.069,
+     105.8105
+    ],
+    [
+     "Tây Mỗ",
+     21.0025,
+     105.7457
+    ],
+    [
+     "Vinhomes Ocean Park",
+     20.9948,
+     105.9465
+    ],
+    [
+     "Vinhomes Royal City",
+     21.0028,
+     105.8151
+    ],
+    [
+     "Vinhomes Smart City",
+     21.0045,
+     105.7404
+    ],
+    [
+     "Vinhomes Times City",
+     20.9945,
+     105.8677
+    ],
+    [
+     "Việt Trì",
+     21.3227,
+     105.402
+    ],
+    [
+     "Việt Yên",
+     21.2667,
+     106.1333
+    ],
+    [
+     "Vĩnh Tuy",
+     21.0,
+     105.8833
+    ],
+    [
+     "Vĩnh Yên",
+     21.3089,
+     105.6049
+    ],
+    [
+     "Xuân Mai",
+     20.9,
+     105.5833
+    ],
+    [
+     "Yên Hòa",
+     21.0219,
+     105.7915
+    ],
+    [
+     "Yên Phụ",
+     21.0333,
+     105.8333
+    ],
+    [
+     "Ô Chợ Dừa",
+     21.0215,
+     105.8246
+    ],
+    [
+     "Đan Phượng",
+     21.0892,
+     105.6625
+    ],
+    [
+     "Đố Sơn",
+     20.7136,
+     106.7894
+    ]
+   ],
+   "box": [
+    105.227676,
+    19.757348,
+    107.186164,
+    21.411561
    ]
   }
  ]
