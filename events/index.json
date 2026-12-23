@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:46Z",
+ "updated": "2026-12-23T16:10Z",
  "floods": [
   {
    "id": "valencia_2024",
@@ -20500,6 +20500,388 @@
     45.460724,
     27.96578,
     46.126901
+   ]
+  },
+  {
+   "id": "EMSR759",
+   "name": "Flood on the Danube in Hungary, Austria, and Slovakia",
+   "date": "2024-09-13",
+   "country": "Hungary / Austria / Slovakia",
+   "ref": "2024-09-13T00:00Z",
+   "note": "Copernicus EMS EMSR759 (activated 2024-09-14 15:59 UTC). Hours are counted from the EMS event date, 00 UTC.",
+   "set": "more",
+   "region": "flood area",
+   "from": "2024-09-10T00:00Z",
+   "to": "2024-09-16T00:00Z",
+   "region_towns": 63,
+   "methods": [
+    {
+     "key": "ontime",
+     "label": "Today's rules, on time (GFS)",
+     "world_per_day": 50.8,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "gfs",
+     "label": "New method · GFS",
+     "world_per_day": 95.0,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "ecmwf",
+     "label": "New method · ECMWF",
+     "world_per_day": 79.7,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "either",
+     "label": "New method · either model",
+     "world_per_day": 161.8,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "both",
+     "label": "New method · both must agree",
+     "world_per_day": 22.3,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    }
+   ],
+   "runs": {
+    "gfs": 32,
+    "ecmwf": 31
+   },
+   "towns": [
+    [
+     "Angyalföld",
+     47.5476,
+     19.0797
+    ],
+    [
+     "Budafok",
+     47.4239,
+     19.0363
+    ],
+    [
+     "Budapest",
+     47.4984,
+     19.0404
+    ],
+    [
+     "Budapest I. kerület",
+     47.4971,
+     19.0396
+    ],
+    [
+     "Budapest II. kerület",
+     47.5198,
+     19.0222
+    ],
+    [
+     "Budapest III. kerület",
+     47.5416,
+     19.045
+    ],
+    [
+     "Budapest IV. kerület",
+     47.5618,
+     19.0891
+    ],
+    [
+     "Budapest V. kerület",
+     47.4996,
+     19.0511
+    ],
+    [
+     "Budapest VI. kerület",
+     47.5037,
+     19.0658
+    ],
+    [
+     "Budapest VIII. kerület",
+     47.4892,
+     19.0701
+    ],
+    [
+     "Budapest XI. kerület",
+     47.476,
+     19.036
+    ],
+    [
+     "Budapest XII. kerület",
+     47.4919,
+     19.0149
+    ],
+    [
+     "Budapest XIII. kerület",
+     47.5298,
+     19.0807
+    ],
+    [
+     "Budapest XIX. kerület",
+     47.4529,
+     19.1494
+    ],
+    [
+     "Budapest XV. kerület",
+     47.5626,
+     19.1168
+    ],
+    [
+     "Budapest XVI. kerület",
+     47.5148,
+     19.1703
+    ],
+    [
+     "Budapest XVII. kerület",
+     47.48,
+     19.2539
+    ],
+    [
+     "Budapest XVIII. kerület",
+     47.4442,
+     19.176
+    ],
+    [
+     "Budapest XX. kerület",
+     47.4367,
+     19.1009
+    ],
+    [
+     "Budapest XXI. kerület",
+     47.4222,
+     19.0664
+    ],
+    [
+     "Budapest XXII. kerület",
+     47.427,
+     19.0402
+    ],
+    [
+     "Budapest XXIII. kerület",
+     47.3979,
+     19.1149
+    ],
+    [
+     "Budaörs",
+     47.4618,
+     18.9584
+    ],
+    [
+     "Csepel-Csillagtelep",
+     47.4092,
+     19.0594
+    ],
+    [
+     "Csepel-Királyerdő",
+     47.4025,
+     19.0918
+    ],
+    [
+     "Dunaharaszti",
+     47.3545,
+     19.0982
+    ],
+    [
+     "Dunajská Streda",
+     47.9927,
+     17.6121
+    ],
+    [
+     "Dunakeszi",
+     47.6364,
+     19.1386
+    ],
+    [
+     "Erzsébetváros",
+     47.5021,
+     19.0722
+    ],
+    [
+     "Esztergom",
+     47.7928,
+     18.7415
+    ],
+    [
+     "Ferencváros",
+     47.4775,
+     19.0908
+    ],
+    [
+     "Fót",
+     47.6177,
+     19.1887
+    ],
+    [
+     "Gyál",
+     47.3845,
+     19.2214
+    ],
+    [
+     "Győr",
+     47.6833,
+     17.6351
+    ],
+    [
+     "Göd",
+     47.6832,
+     19.1342
+    ],
+    [
+     "Gödöllő",
+     47.5966,
+     19.3551
+    ],
+    [
+     "Józsefváros",
+     47.4894,
+     19.0729
+    ],
+    [
+     "Kispest",
+     47.4515,
+     19.1402
+    ],
+    [
+     "Komárno",
+     47.7636,
+     18.1226
+    ],
+    [
+     "Komárom",
+     47.7432,
+     18.1191
+    ],
+    [
+     "Középső-Ferencváros",
+     47.4731,
+     19.0797
+    ],
+    [
+     "Kőbánya",
+     47.4843,
+     19.1391
+    ],
+    [
+     "Lágymányos",
+     47.4724,
+     19.0581
+    ],
+    [
+     "Mátyásföld",
+     47.5095,
+     19.2113
+    ],
+    [
+     "Nové Zámky",
+     47.9854,
+     18.162
+    ],
+    [
+     "Oroszlány",
+     47.4867,
+     18.3122
+    ],
+    [
+     "Pesterzsébet",
+     47.4333,
+     19.1167
+    ],
+    [
+     "Pestlőrinc",
+     47.4298,
+     19.2159
+    ],
+    [
+     "Rákoskeresztúr",
+     47.4732,
+     19.2618
+    ],
+    [
+     "Rákospalota",
+     47.5645,
+     19.1221
+    ],
+    [
+     "Rákosszentmihály",
+     47.5246,
+     19.155
+    ],
+    [
+     "Sashalom",
+     47.5153,
+     19.1706
+    ],
+    [
+     "Szentendre",
+     47.6694,
+     19.0756
+    ],
+    [
+     "Tata",
+     47.6529,
+     18.3184
+    ],
+    [
+     "Tatabánya",
+     47.5925,
+     18.381
+    ],
+    [
+     "Vecsés",
+     47.407,
+     19.2865
+    ],
+    [
+     "Veresegyház",
+     47.6459,
+     19.2954
+    ],
+    [
+     "Vác",
+     47.7759,
+     19.1361
+    ],
+    [
+     "Zugló",
+     47.5176,
+     19.1055
+    ],
+    [
+     "Érd",
+     47.3949,
+     18.9136
+    ],
+    [
+     "Óhegy",
+     47.478,
+     19.1479
+    ],
+    [
+     "Újpalota",
+     47.5373,
+     19.1441
+    ],
+    [
+     "Újpest",
+     47.5686,
+     19.0846
+    ]
+   ],
+   "box": [
+    17.748063,
+    47.602257,
+    19.208957,
+    47.853872
    ]
   }
  ]
