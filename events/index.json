@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:16Z",
+ "updated": "2026-12-23T15:46Z",
  "floods": [
   {
    "id": "valencia_2024",
@@ -20408,6 +20408,98 @@
     48.039548,
     17.635384,
     48.902049
+   ]
+  },
+  {
+   "id": "EMSR758",
+   "name": "Galati and Vaslui counties, Romania",
+   "date": "2024-09-14",
+   "country": "Romania",
+   "ref": "2024-09-14T00:00Z",
+   "note": "Copernicus EMS EMSR758 (activated 2024-09-14 13:44 UTC). Hours are counted from the EMS event date, 00 UTC.",
+   "set": "more",
+   "region": "flood area",
+   "from": "2024-09-11T00:00Z",
+   "to": "2024-09-17T00:00Z",
+   "region_towns": 5,
+   "methods": [
+    {
+     "key": "ontime",
+     "label": "Today's rules, on time (GFS)",
+     "world_per_day": 52.3,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "gfs",
+     "label": "New method · GFS",
+     "world_per_day": 99.2,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "ecmwf",
+     "label": "New method · ECMWF",
+     "world_per_day": 77.7,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "either",
+     "label": "New method · either model",
+     "world_per_day": 165.2,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    },
+    {
+     "key": "both",
+     "label": "New method · both must agree",
+     "world_per_day": 22.5,
+     "messages": [],
+     "warned_h_before": null,
+     "town_first": {}
+    }
+   ],
+   "runs": {
+    "gfs": 32,
+    "ecmwf": 31
+   },
+   "towns": [
+    [
+     "Brăila",
+     45.2715,
+     27.9743
+    ],
+    [
+     "Bârlad",
+     46.2317,
+     27.6691
+    ],
+    [
+     "Cahul",
+     45.9046,
+     28.1952
+    ],
+    [
+     "Galaţi",
+     45.4369,
+     28.0503
+    ],
+    [
+     "Tecuci",
+     45.8497,
+     27.4344
+    ]
+   ],
+   "box": [
+    27.44548,
+    45.460724,
+    27.96578,
+    46.126901
    ]
   }
  ]
